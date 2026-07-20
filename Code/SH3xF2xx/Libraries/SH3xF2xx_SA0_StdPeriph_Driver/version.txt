@@ -1,0 +1,15 @@
+[LastVersion]
+V1.2
+
+[V1.0]
+2020.3.7
+First Version
+MT ARM Star Based Standard Peripheral Library.
+
+[V1.1]
+2021.5.24
+remove bitband operations.
+
+[V1.2]
+2021.9.28
+modify sh3xf2xx_sa0_gpt.c

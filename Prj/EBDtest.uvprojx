@@ -1,0 +1,839 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<Project xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="project_projx.xsd">
+
+  <SchemaVersion>2.1</SchemaVersion>
+
+  <Header>### uVision Project, (C) Keil Software</Header>
+
+  <Targets>
+    <Target>
+      <TargetName>Target 1</TargetName>
+      <ToolsetNumber>0x4</ToolsetNumber>
+      <ToolsetName>ARM-ADS</ToolsetName>
+      <pCCUsed>6160000::V6.16::ARMCLANG</pCCUsed>
+      <uAC6>1</uAC6>
+      <TargetOption>
+        <TargetCommonOption>
+          <Device>SH33F2811</Device>
+          <Vendor>Sinowealth</Vendor>
+          <PackID>Sinowealth.SH3xF2xx_DFP.2.5.0</PackID>
+          <PackURL>http://www.sinowealth.com/Tools/ARM32/</PackURL>
+          <Cpu>IRAM(0x20000000,0x4000) IROM(0x00000000,0x20000) CPUTYPE("ARMV8MML") FPU3(SFPU) DSP CLOCK(12000000) ELITTLE</Cpu>
+          <FlashUtilSpec></FlashUtilSpec>
+          <StartupFile></StartupFile>
+          <FlashDriverDll>UL2V8M(-S0 -C0 -P0 -FD20000000 -FC4000 -FN1 -FF0SH33F2811 -FS00 -FL010000000 -FP0($$Device:SH33F2811$Flash\SH33F2811.FLM))</FlashDriverDll>
+          <DeviceId>0</DeviceId>
+          <RegisterFile>$$Device:SH33F2811$Device\SH3xF2xx_SB0\Include\sh33f2811.h</RegisterFile>
+          <MemoryEnv></MemoryEnv>
+          <Cmp></Cmp>
+          <Asm></Asm>
+          <Linker></Linker>
+          <OHString></OHString>
+          <InfinionOptionDll></InfinionOptionDll>
+          <SLE66CMisc></SLE66CMisc>
+          <SLE66AMisc></SLE66AMisc>
+          <SLE66LinkerMisc></SLE66LinkerMisc>
+          <SFDFile>$$Device:SH33F2811$SVD\sh33f2811.svd</SFDFile>
+          <bCustSvd>0</bCustSvd>
+          <UseEnv>0</UseEnv>
+          <BinPath></BinPath>
+          <IncludePath></IncludePath>
+          <LibPath></LibPath>
+          <RegisterFilePath></RegisterFilePath>
+          <DBRegisterFilePath></DBRegisterFilePath>
+          <TargetStatus>
+            <Error>0</Error>
+            <ExitCodeStop>0</ExitCodeStop>
+            <ButtonStop>0</ButtonStop>
+            <NotGenerated>0</NotGenerated>
+            <InvalidFlash>1</InvalidFlash>
+          </TargetStatus>
+          <OutputDirectory>.\Objects\</OutputDirectory>
+          <OutputName>EBDtest</OutputName>
+          <CreateExecutable>1</CreateExecutable>
+          <CreateLib>0</CreateLib>
+          <CreateHexFile>0</CreateHexFile>
+          <DebugInformation>1</DebugInformation>
+          <BrowseInformation>1</BrowseInformation>
+          <ListingPath>.\Listings\</ListingPath>
+          <HexFormatSelection>1</HexFormatSelection>
+          <Merge32K>0</Merge32K>
+          <CreateBatchFile>0</CreateBatchFile>
+          <BeforeCompile>
+            <RunUserProg1>0</RunUserProg1>
+            <RunUserProg2>0</RunUserProg2>
+            <UserProg1Name></UserProg1Name>
+            <UserProg2Name></UserProg2Name>
+            <UserProg1Dos16Mode>0</UserProg1Dos16Mode>
+            <UserProg2Dos16Mode>0</UserProg2Dos16Mode>
+            <nStopU1X>0</nStopU1X>
+            <nStopU2X>0</nStopU2X>
+          </BeforeCompile>
+          <BeforeMake>
+            <RunUserProg1>0</RunUserProg1>
+            <RunUserProg2>0</RunUserProg2>
+            <UserProg1Name></UserProg1Name>
+            <UserProg2Name></UserProg2Name>
+            <UserProg1Dos16Mode>0</UserProg1Dos16Mode>
+            <UserProg2Dos16Mode>0</UserProg2Dos16Mode>
+            <nStopB1X>0</nStopB1X>
+            <nStopB2X>0</nStopB2X>
+          </BeforeMake>
+          <AfterMake>
+            <RunUserProg1>0</RunUserProg1>
+            <RunUserProg2>0</RunUserProg2>
+            <UserProg1Name></UserProg1Name>
+            <UserProg2Name></UserProg2Name>
+            <UserProg1Dos16Mode>0</UserProg1Dos16Mode>
+            <UserProg2Dos16Mode>0</UserProg2Dos16Mode>
+            <nStopA1X>0</nStopA1X>
+            <nStopA2X>0</nStopA2X>
+          </AfterMake>
+          <SelectedForBatchBuild>0</SelectedForBatchBuild>
+          <SVCSIdString></SVCSIdString>
+        </TargetCommonOption>
+        <CommonProperty>
+          <UseCPPCompiler>0</UseCPPCompiler>
+          <RVCTCodeConst>0</RVCTCodeConst>
+          <RVCTZI>0</RVCTZI>
+          <RVCTOtherData>0</RVCTOtherData>
+          <ModuleSelection>0</ModuleSelection>
+          <IncludeInBuild>1</IncludeInBuild>
+          <AlwaysBuild>0</AlwaysBuild>
+          <GenerateAssemblyFile>0</GenerateAssemblyFile>
+          <AssembleAssemblyFile>0</AssembleAssemblyFile>
+          <PublicsOnly>0</PublicsOnly>
+          <StopOnExitCode>3</StopOnExitCode>
+          <CustomArgument></CustomArgument>
+          <IncludeLibraryModules></IncludeLibraryModules>
+          <ComprImg>1</ComprImg>
+        </CommonProperty>
+        <DllOption>
+          <SimDllName></SimDllName>
+          <SimDllArguments></SimDllArguments>
+          <SimDlgDll></SimDlgDll>
+          <SimDlgDllArguments></SimDlgDllArguments>
+          <TargetDllName>SARMV8M.DLL</TargetDllName>
+          <TargetDllArguments></TargetDllArguments>
+          <TargetDlgDll>TCM.DLL</TargetDlgDll>
+          <TargetDlgDllArguments>-pV8MML</TargetDlgDllArguments>
+        </DllOption>
+        <DebugOption>
+          <OPTHX>
+            <HexSelection>1</HexSelection>
+            <HexRangeLowAddress>0</HexRangeLowAddress>
+            <HexRangeHighAddress>0</HexRangeHighAddress>
+            <HexOffset>0</HexOffset>
+            <Oh166RecLen>16</Oh166RecLen>
+          </OPTHX>
+        </DebugOption>
+        <Utilities>
+          <Flash1>
+            <UseTargetDll>1</UseTargetDll>
+            <UseExternalTool>0</UseExternalTool>
+            <RunIndependent>0</RunIndependent>
+            <UpdateFlashBeforeDebugging>1</UpdateFlashBeforeDebugging>
+            <Capability>1</Capability>
+            <DriverSelection>4101</DriverSelection>
+          </Flash1>
+          <bUseTDR>1</bUseTDR>
+          <Flash2>BIN\UL2V8M.DLL</Flash2>
+          <Flash3></Flash3>
+          <Flash4></Flash4>
+          <pFcarmOut></pFcarmOut>
+          <pFcarmGrp></pFcarmGrp>
+          <pFcArmRoot></pFcArmRoot>
+          <FcArmLst>0</FcArmLst>
+        </Utilities>
+        <TargetArmAds>
+          <ArmAdsMisc>
+            <GenerateListings>0</GenerateListings>
+            <asHll>1</asHll>
+            <asAsm>1</asAsm>
+            <asMacX>1</asMacX>
+            <asSyms>1</asSyms>
+            <asFals>1</asFals>
+            <asDbgD>1</asDbgD>
+            <asForm>1</asForm>
+            <ldLst>0</ldLst>
+            <ldmm>1</ldmm>
+            <ldXref>1</ldXref>
+            <BigEnd>0</BigEnd>
+            <AdsALst>1</AdsALst>
+            <AdsACrf>1</AdsACrf>
+            <AdsANop>0</AdsANop>
+            <AdsANot>0</AdsANot>
+            <AdsLLst>1</AdsLLst>
+            <AdsLmap>1</AdsLmap>
+            <AdsLcgr>1</AdsLcgr>
+            <AdsLsym>1</AdsLsym>
+            <AdsLszi>1</AdsLszi>
+            <AdsLtoi>1</AdsLtoi>
+            <AdsLsun>1</AdsLsun>
+            <AdsLven>1</AdsLven>
+            <AdsLsxf>1</AdsLsxf>
+            <RvctClst>0</RvctClst>
+            <GenPPlst>0</GenPPlst>
+            <AdsCpuType>"ARMV8MML"</AdsCpuType>
+            <RvctDeviceName></RvctDeviceName>
+            <mOS>0</mOS>
+            <uocRom>0</uocRom>
+            <uocRam>0</uocRam>
+            <hadIROM>1</hadIROM>
+            <hadIRAM>1</hadIRAM>
+            <hadXRAM>0</hadXRAM>
+            <uocXRam>0</uocXRam>
+            <RvdsVP>2</RvdsVP>
+            <RvdsMve>0</RvdsMve>
+            <RvdsCdeCp>0</RvdsCdeCp>
+            <hadIRAM2>0</hadIRAM2>
+            <hadIROM2>0</hadIROM2>
+            <StupSel>8</StupSel>
+            <useUlib>1</useUlib>
+            <EndSel>0</EndSel>
+            <uLtcg>0</uLtcg>
+            <nSecure>0</nSecure>
+            <RoSelD>3</RoSelD>
+            <RwSelD>3</RwSelD>
+            <CodeSel>0</CodeSel>
+            <OptFeed>0</OptFeed>
+            <NoZi1>0</NoZi1>
+            <NoZi2>0</NoZi2>
+            <NoZi3>0</NoZi3>
+            <NoZi4>0</NoZi4>
+            <NoZi5>0</NoZi5>
+            <Ro1Chk>0</Ro1Chk>
+            <Ro2Chk>0</Ro2Chk>
+            <Ro3Chk>0</Ro3Chk>
+            <Ir1Chk>1</Ir1Chk>
+            <Ir2Chk>0</Ir2Chk>
+            <Ra1Chk>0</Ra1Chk>
+            <Ra2Chk>0</Ra2Chk>
+            <Ra3Chk>0</Ra3Chk>
+            <Im1Chk>1</Im1Chk>
+            <Im2Chk>0</Im2Chk>
+            <OnChipMemories>
+              <Ocm1>
+                <Type>0</Type>
+                <StartAddress>0x0</StartAddress>
+                <Size>0x0</Size>
+              </Ocm1>
+              <Ocm2>
+                <Type>0</Type>
+                <StartAddress>0x0</StartAddress>
+                <Size>0x0</Size>
+              </Ocm2>
+              <Ocm3>
+                <Type>0</Type>
+                <StartAddress>0x0</StartAddress>
+                <Size>0x0</Size>
+              </Ocm3>
+              <Ocm4>
+                <Type>0</Type>
+                <StartAddress>0x0</StartAddress>
+                <Size>0x0</Size>
+              </Ocm4>
+              <Ocm5>
+                <Type>0</Type>
+                <StartAddress>0x0</StartAddress>
+                <Size>0x0</Size>
+              </Ocm5>
+              <Ocm6>
+                <Type>0</Type>
+                <StartAddress>0x0</StartAddress>
+                <Size>0x0</Size>
+              </Ocm6>
+              <IRAM>
+                <Type>0</Type>
+                <StartAddress>0x20000000</StartAddress>
+                <Size>0x4000</Size>
+              </IRAM>
+              <IROM>
+                <Type>1</Type>
+                <StartAddress>0x0</StartAddress>
+                <Size>0x20000</Size>
+              </IROM>
+              <XRAM>
+                <Type>0</Type>
+                <StartAddress>0x0</StartAddress>
+                <Size>0x0</Size>
+              </XRAM>
+              <OCR_RVCT1>
+                <Type>1</Type>
+                <StartAddress>0x0</StartAddress>
+                <Size>0x0</Size>
+              </OCR_RVCT1>
+              <OCR_RVCT2>
+                <Type>1</Type>
+                <StartAddress>0x0</StartAddress>
+                <Size>0x0</Size>
+              </OCR_RVCT2>
+              <OCR_RVCT3>
+                <Type>1</Type>
+                <StartAddress>0x0</StartAddress>
+                <Size>0x0</Size>
+              </OCR_RVCT3>
+              <OCR_RVCT4>
+                <Type>1</Type>
+                <StartAddress>0x0</StartAddress>
+                <Size>0x20000</Size>
+              </OCR_RVCT4>
+              <OCR_RVCT5>
+                <Type>1</Type>
+                <StartAddress>0x0</StartAddress>
+                <Size>0x0</Size>
+              </OCR_RVCT5>
+              <OCR_RVCT6>
+                <Type>0</Type>
+                <StartAddress>0x0</StartAddress>
+                <Size>0x0</Size>
+              </OCR_RVCT6>
+              <OCR_RVCT7>
+                <Type>0</Type>
+                <StartAddress>0x0</StartAddress>
+                <Size>0x0</Size>
+              </OCR_RVCT7>
+              <OCR_RVCT8>
+                <Type>0</Type>
+                <StartAddress>0x0</StartAddress>
+                <Size>0x0</Size>
+              </OCR_RVCT8>
+              <OCR_RVCT9>
+                <Type>0</Type>
+                <StartAddress>0x20000000</StartAddress>
+                <Size>0x4000</Size>
+              </OCR_RVCT9>
+              <OCR_RVCT10>
+                <Type>0</Type>
+                <StartAddress>0x0</StartAddress>
+                <Size>0x0</Size>
+              </OCR_RVCT10>
+            </OnChipMemories>
+            <RvctStartVector></RvctStartVector>
+          </ArmAdsMisc>
+          <Cads>
+            <interw>1</interw>
+            <Optim>6</Optim>
+            <oTime>0</oTime>
+            <SplitLS>0</SplitLS>
+            <OneElfS>1</OneElfS>
+            <Strict>0</Strict>
+            <EnumInt>0</EnumInt>
+            <PlainCh>0</PlainCh>
+            <Ropi>0</Ropi>
+            <Rwpi>0</Rwpi>
+            <wLevel>3</wLevel>
+            <uThumb>0</uThumb>
+            <uSurpInc>0</uSurpInc>
+            <uC99>0</uC99>
+            <uGnu>0</uGnu>
+            <useXO>0</useXO>
+            <v6Lang>3</v6Lang>
+            <v6LangP>3</v6LangP>
+            <vShortEn>0</vShortEn>
+            <vShortWch>0</vShortWch>
+            <v6Lto>0</v6Lto>
+            <v6WtE>0</v6WtE>
+            <v6Rtti>0</v6Rtti>
+            <VariousControls>
+              <MiscControls></MiscControls>
+              <Define>SH_USE_PRJ_CFG,ARM_MATH_ARMV8MML,USE_STD_LIBRARY,RTE_MODULE_RCC,RTE_MODULE_FLASH</Define>
+              <Undefine></Undefine>
+              <IncludePath>..\Code\SH3xF2xx\SH33F2811;..\Code\SH3xF2xx\Common;..\Code\Common\MotorControl;..\Code\Common\MotorLib;..\Code\Common\SystemControl;..\Code\Common\user;..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc;..\Code\Common\MotorIdentLib;..\App\Bsp\KEY;..\App\Bsp\LED;..\App\Bsp\SYSTEM;..\App\Bsp\JlinkRTT\RTT;..\App\Bsp\Modbus</IncludePath>
+            </VariousControls>
+          </Cads>
+          <Aads>
+            <interw>1</interw>
+            <Ropi>0</Ropi>
+            <Rwpi>0</Rwpi>
+            <thumb>0</thumb>
+            <SplitLS>0</SplitLS>
+            <SwStkChk>0</SwStkChk>
+            <NoWarn>0</NoWarn>
+            <uSurpInc>0</uSurpInc>
+            <useXO>0</useXO>
+            <ClangAsOpt>4</ClangAsOpt>
+            <VariousControls>
+              <MiscControls></MiscControls>
+              <Define></Define>
+              <Undefine></Undefine>
+              <IncludePath></IncludePath>
+            </VariousControls>
+          </Aads>
+          <LDads>
+            <umfTarg>0</umfTarg>
+            <Ropi>0</Ropi>
+            <Rwpi>0</Rwpi>
+            <noStLib>0</noStLib>
+            <RepFail>1</RepFail>
+            <useFile>0</useFile>
+            <TextAddressRange>0x00000000</TextAddressRange>
+            <DataAddressRange>0x20000000</DataAddressRange>
+            <pXoBase></pXoBase>
+            <ScatterFile>.\SH33F2811SWMotor.sct</ScatterFile>
+            <IncludeLibs></IncludeLibs>
+            <IncludeLibsPath></IncludeLibsPath>
+            <Misc></Misc>
+            <LinkerInputFile></LinkerInputFile>
+            <DisabledWarnings></DisabledWarnings>
+          </LDads>
+        </TargetArmAds>
+      </TargetOption>
+      <Groups>
+        <Group>
+          <GroupName>User</GroupName>
+          <Files>
+            <File>
+              <FileName>FanProcess.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\Code\Common\user\FanProcess.c</FilePath>
+            </File>
+            <File>
+              <FileName>Main.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\Code\Common\SystemControl\Main.c</FilePath>
+            </File>
+            <File>
+              <FileName>CFG33F2811.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\Code\SH3xF2xx\SH33F2811\CFG33F2811.c</FilePath>
+            </File>
+          </Files>
+        </Group>
+        <Group>
+          <GroupName>Debug</GroupName>
+          <Files>
+            <File>
+              <FileName>sinodbg_libmstar_keil.lib</FileName>
+              <FileType>4</FileType>
+              <FilePath>..\Code\Common\Sinodebug\sinodbg_libmstar_keil.lib</FilePath>
+            </File>
+            <File>
+              <FileName>sinodbg_sh33f2xx.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\Code\SH3xF2xx\SH33F2811\sinodbg_sh33f2xx.c</FilePath>
+            </File>
+            <File>
+              <FileName>sinodbg.h</FileName>
+              <FileType>5</FileType>
+              <FilePath>..\Code\SH3xF2xx\SH33F2811\sinodbg.h</FilePath>
+            </File>
+          </Files>
+        </Group>
+        <Group>
+          <GroupName>MotorCtrl</GroupName>
+          <Files>
+            <File>
+              <FileName>AngleProcess.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\Code\Common\MotorControl\AngleProcess.c</FilePath>
+            </File>
+            <File>
+              <FileName>CurrentProcess.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\Code\Common\MotorControl\CurrentProcess.c</FilePath>
+            </File>
+            <File>
+              <FileName>MotorControl.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\Code\Common\MotorControl\MotorControl.c</FilePath>
+            </File>
+            <File>
+              <FileName>MotorNorm.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\Code\Common\MotorControl\MotorNorm.c</FilePath>
+            </File>
+            <File>
+              <FileName>OverloadProtect.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\Code\Common\MotorControl\OverloadProtect.c</FilePath>
+            </File>
+            <File>
+              <FileName>SingleSensor.C</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\Code\Common\MotorControl\SingleSensor.C</FilePath>
+            </File>
+            <File>
+              <FileName>SpeedProcess.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\Code\Common\MotorControl\SpeedProcess.c</FilePath>
+            </File>
+            <File>
+              <FileName>StartupProcess.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\Code\Common\MotorControl\StartupProcess.c</FilePath>
+            </File>
+            <File>
+              <FileName>VoltageProcess.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\Code\Common\MotorControl\VoltageProcess.c</FilePath>
+            </File>
+            <File>
+              <FileName>ErrorProcess.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\Code\Common\SystemControl\ErrorProcess.c</FilePath>
+            </File>
+            <File>
+              <FileName>SystemProcess.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\Code\Common\SystemControl\SystemProcess.c</FilePath>
+            </File>
+            <File>
+              <FileName>TimeProcess.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\Code\Common\SystemControl\TimeProcess.c</FilePath>
+            </File>
+            <File>
+              <FileName>MaxEfficient.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\Code\Common\MotorControl\MaxEfficient.c</FilePath>
+            </File>
+          </Files>
+        </Group>
+        <Group>
+          <GroupName>MotorCtrl_LIB</GroupName>
+          <Files>
+            <File>
+              <FileName>FluxWeaken.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\Code\Common\MotorLib\FluxWeaken.c</FilePath>
+            </File>
+            <File>
+              <FileName>Hall.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\Code\Common\MotorLib\Hall.c</FilePath>
+            </File>
+            <File>
+              <FileName>HallStudy.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\Code\Common\MotorLib\HallStudy.c</FilePath>
+            </File>
+            <File>
+              <FileName>InitRPE.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\Code\Common\MotorLib\InitRPE.c</FilePath>
+            </File>
+            <File>
+              <FileName>MotorCtrl_Libvar.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\Code\Common\MotorLib\MotorCtrl_Libvar.c</FilePath>
+            </File>
+            <File>
+              <FileName>MotorCtrlArmStar_lib.lib</FileName>
+              <FileType>4</FileType>
+              <FilePath>..\Code\Common\MotorLib\MotorCtrlArmStar_lib.lib</FilePath>
+            </File>
+          </Files>
+        </Group>
+        <Group>
+          <GroupName>SH33F2xx</GroupName>
+          <Files>
+            <File>
+              <FileName>SH32F2xx_Function.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\Code\SH3xF2xx\Common\SH32F2xx_Function.c</FilePath>
+            </File>
+            <File>
+              <FileName>sh33f2811_int.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\Code\SH3xF2xx\SH33F2811\sh33f2811_int.c</FilePath>
+            </File>
+            <File>
+              <FileName>startup_sh33f2811_keil.s</FileName>
+              <FileType>2</FileType>
+              <FilePath>..\Code\SH3xF2xx\SH33F2811\startup_sh33f2811_keil.s</FilePath>
+            </File>
+            <File>
+              <FileName>system_sh3xf2xx_sb0.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\Code\SH3xF2xx\Libraries\CMSIS\Device\Sinowealth\SH3xF2xx_sb0\Source\system_sh3xf2xx_sb0.c</FilePath>
+            </File>
+          </Files>
+        </Group>
+        <Group>
+          <GroupName>StdPeriphLib</GroupName>
+          <Files>
+            <File>
+              <FileName>sh3xf2xx_sb0_IQmath.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\src\sh3xf2xx_sb0_IQmath.c</FilePath>
+            </File>
+            <File>
+              <FileName>sh3xf2xx_sb0_flash.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\Code\SH3xF2xx\Libraries\SH3xF2xx_SB0_StdPeriph_Driver\src\sh3xf2xx_sb0_flash.c</FilePath>
+            </File>
+            <File>
+              <FileName>sh3xf2xx_sb0_rcc.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\Code\SH3xF2xx\Libraries\SH3xF2xx_SB0_StdPeriph_Driver\src\sh3xf2xx_sb0_rcc.c</FilePath>
+            </File>
+            <File>
+              <FileName>sh3xf2xx_sb0_gpio.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\Code\SH3xF2xx\Libraries\SH3xF2xx_SB0_StdPeriph_Driver\src\sh3xf2xx_sb0_gpio.c</FilePath>
+            </File>
+            <File>
+              <FileName>sh3xf2xx_sb0_adc.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\Code\SH3xF2xx\Libraries\SH3xF2xx_SB0_StdPeriph_Driver\src\sh3xf2xx_sb0_adc.c</FilePath>
+            </File>
+            <File>
+              <FileName>sh3xf2xx_sb0_uart.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\Code\SH3xF2xx\Libraries\SH3xF2xx_SB0_StdPeriph_Driver\src\sh3xf2xx_sb0_uart.c</FilePath>
+            </File>
+            <File>
+              <FileName>sh3xf2xx_sb0_wwdt.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\Code\SH3xF2xx\Libraries\SH3xF2xx_SB0_StdPeriph_Driver\src\sh3xf2xx_sb0_wwdt.c</FilePath>
+            </File>
+            <File>
+              <FileName>sh3xf2xx_sb0_iwdt.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\Code\SH3xF2xx\Libraries\SH3xF2xx_SB0_StdPeriph_Driver\src\sh3xf2xx_sb0_iwdt.c</FilePath>
+            </File>
+          </Files>
+        </Group>
+        <Group>
+          <GroupName>MotorIdent_LIB</GroupName>
+          <Files>
+            <File>
+              <FileName>MotorIdent_Func.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\Code\Common\MotorIdentLib\MotorIdent_Func.c</FilePath>
+            </File>
+            <File>
+              <FileName>MotorIdent_ISR.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\Code\Common\MotorIdentLib\MotorIdent_ISR.c</FilePath>
+            </File>
+            <File>
+              <FileName>MotorIdent_Main.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\Code\Common\MotorIdentLib\MotorIdent_Main.c</FilePath>
+            </File>
+            <File>
+              <FileName>MotorIdent_Var.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\Code\Common\MotorIdentLib\MotorIdent_Var.c</FilePath>
+            </File>
+            <File>
+              <FileName>mpilib_sh3xf260x.lib</FileName>
+              <FileType>4</FileType>
+              <FilePath>..\Code\Common\MotorIdentLib\mpilib_sh3xf260x.lib</FilePath>
+            </File>
+          </Files>
+        </Group>
+        <Group>
+          <GroupName>App</GroupName>
+          <Files>
+            <File>
+              <FileName>key_port.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\App\Bsp\KEY\key_port.c</FilePath>
+            </File>
+            <File>
+              <FileName>led_port.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\App\Bsp\LED\led_port.c</FilePath>
+            </File>
+            <File>
+              <FileName>key.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\App\Bsp\KEY\key.c</FilePath>
+            </File>
+            <File>
+              <FileName>led.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\App\Bsp\LED\led.c</FilePath>
+            </File>
+            <File>
+              <FileName>test.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\App\Bsp\SYSTEM\test.c</FilePath>
+            </File>
+            <File>
+              <FileName>control.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\App\Bsp\SYSTEM\control.c</FilePath>
+            </File>
+            <File>
+              <FileName>Modbus.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\App\Bsp\Modbus\Modbus.c</FilePath>
+            </File>
+          </Files>
+        </Group>
+        <Group>
+          <GroupName>RTT</GroupName>
+          <Files>
+            <File>
+              <FileName>SEGGER_port.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\App\Bsp\JlinkRTT\RTT\SEGGER_port.c</FilePath>
+            </File>
+            <File>
+              <FileName>SEGGER_RTT.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\App\Bsp\JlinkRTT\RTT\SEGGER_RTT.c</FilePath>
+            </File>
+            <File>
+              <FileName>SEGGER_RTT_printf.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\App\Bsp\JlinkRTT\RTT\SEGGER_RTT_printf.c</FilePath>
+            </File>
+          </Files>
+        </Group>
+        <Group>
+          <GroupName>::CMSIS</GroupName>
+        </Group>
+      </Groups>
+    </Target>
+  </Targets>
+
+  <RTE>
+    <apis/>
+    <components>
+      <component Cclass="CMSIS" Cgroup="CORE" Cvendor="ARM" Cversion="5.5.0" condition="ARMv6_7_8-M Device">
+        <package name="CMSIS" schemaVersion="1.3" url="http://www.keil.com/pack/" vendor="ARM" version="5.8.0"/>
+        <targetInfos>
+          <targetInfo name="Target 1"/>
+        </targetInfos>
+      </component>
+    </components>
+    <files>
+      <file attr="config" category="source" name="Device\SH3xF2xx\Source\sh32f2601_retarget.c" version="1.1.0">
+        <instance index="0" removed="1">RTE\Device\SH32F2601\sh32f2601_retarget.c</instance>
+        <component Cclass="Device" Cgroup="Startup" Cvendor="Sinowealth" Cversion="1.1.0" condition="SH32F2601"/>
+        <package name="SH32Fxxx_DFP" schemaVersion="1.2" url="http://www.sinowealth.com/ftp/tool/Arm32/" vendor="Sinowealth" version="1.1.0"/>
+        <targetInfos/>
+      </file>
+      <file attr="config" category="header" condition="SH32F2_SB0" name="RTE_Driver\Config\SH32F2xx_sb0\sh32fxxx_libcfg.h" version="1.1.0">
+        <instance index="0" removed="1">RTE\Device\SH32F2601\sh32fxxx_libcfg.h</instance>
+        <component Cclass="Device" Cgroup="StdPeriph Drivers" Csub="Framework" Cvendor="Sinowealth" Cversion="1.1.0" condition="CMSIS CORE"/>
+        <package name="SH32Fxxx_DFP" schemaVersion="1.2" url="http://www.sinowealth.com/ftp/tool/Arm32/" vendor="Sinowealth" version="1.1.0"/>
+        <targetInfos/>
+      </file>
+      <file attr="config" category="source" condition="KEIL" name="Device\SH3xF2xx\Source\ARM\startup_sh32f2601_keil.s" version="1.1.0">
+        <instance index="0" removed="1">RTE\Device\SH32F2601\startup_sh32f2601_keil.s</instance>
+        <component Cclass="Device" Cgroup="Startup" Cvendor="Sinowealth" Cversion="1.1.0" condition="SH32F2601"/>
+        <package name="SH32Fxxx_DFP" schemaVersion="1.2" url="http://www.sinowealth.com/ftp/tool/Arm32/" vendor="Sinowealth" version="1.1.0"/>
+        <targetInfos/>
+      </file>
+      <file attr="config" category="source" name="Device\SH3xF2xx\Source\system_sh32f2601.c" version="1.1.0">
+        <instance index="0" removed="1">RTE\Device\SH32F2601\system_sh32f2601.c</instance>
+        <component Cclass="Device" Cgroup="Startup" Cvendor="Sinowealth" Cversion="1.1.0" condition="SH32F2601"/>
+        <package name="SH32Fxxx_DFP" schemaVersion="1.2" url="http://www.sinowealth.com/ftp/tool/Arm32/" vendor="Sinowealth" version="1.1.0"/>
+        <targetInfos/>
+      </file>
+      <file attr="config" category="header" condition="SH32F2_SB0" name="RTE_Driver\Config\SH32F2xx_sb0\sh32fxxx_libcfg.h" version="1.1.0">
+        <instance index="0" removed="1">RTE\Device\SH33F2801\sh32fxxx_libcfg.h</instance>
+        <component Cclass="Device" Cgroup="StdPeriph Drivers" Csub="Framework" Cvendor="Sinowealth" Cversion="1.1.0" condition="CMSIS CORE"/>
+        <package name="SH32Fxxx_DFP" schemaVersion="1.2" url="http://www.sinowealth.com/ftp/tool/Arm32/" vendor="Sinowealth" version="1.1.0"/>
+        <targetInfos/>
+      </file>
+      <file attr="config" category="source" name="Device\SH33F2xx\Source\sh33f2801_retarget.c" version="1.1.0">
+        <instance index="0" removed="1">RTE\Device\SH33F2801\sh33f2801_retarget.c</instance>
+        <component Cclass="Device" Cgroup="Startup" Cvendor="Sinowealth" Cversion="1.1.0" condition="SH33F2801"/>
+        <package name="SH32Fxxx_DFP" schemaVersion="1.2" url="http://www.sinowealth.com/ftp/tool/Arm32/" vendor="Sinowealth" version="1.1.0"/>
+        <targetInfos/>
+      </file>
+      <file attr="config" category="source" condition="KEIL" name="Device\SH33F2xx\Source\ARM\startup_sh33f2801_keil.s" version="1.1.0">
+        <instance index="0" removed="1">RTE\Device\SH33F2801\startup_sh33f2801_keil.s</instance>
+        <component Cclass="Device" Cgroup="Startup" Cvendor="Sinowealth" Cversion="1.1.0" condition="SH33F2801"/>
+        <package name="SH32Fxxx_DFP" schemaVersion="1.2" url="http://www.sinowealth.com/ftp/tool/Arm32/" vendor="Sinowealth" version="1.1.0"/>
+        <targetInfos/>
+      </file>
+      <file attr="config" category="source" name="Device\SH33F2xx\Source\system_sh33f2801.c" version="1.1.0">
+        <instance index="0" removed="1">RTE\Device\SH33F2801\system_sh33f2801.c</instance>
+        <component Cclass="Device" Cgroup="Startup" Cvendor="Sinowealth" Cversion="1.1.0" condition="SH33F2801"/>
+        <package name="SH32Fxxx_DFP" schemaVersion="1.2" url="http://www.sinowealth.com/ftp/tool/Arm32/" vendor="Sinowealth" version="1.1.0"/>
+        <targetInfos/>
+      </file>
+      <file attr="config" category="source" condition="SH32F2601" name="Device\SH3xF2xx\templates\SH32F2601\CFG32F2601.c" version="1.1.0">
+        <instance index="0" removed="1">RTE\Project\CFG32F2601.c</instance>
+        <component Cclass="Project" Cgroup="Project Files" Cvendor="Sinowealth" Cversion="1.1.0" condition="MODULE FRAMEWORK"/>
+        <package name="SH32Fxxx_DFP" schemaVersion="1.2" url="http://www.sinowealth.com/ftp/tool/Arm32/" vendor="Sinowealth" version="1.1.0"/>
+        <targetInfos/>
+      </file>
+      <file attr="config" category="header" condition="SH32F2601" name="Device\SH3xF2xx\templates\SH32F2601\CFG32F2601.h" version="1.1.0">
+        <instance index="0" removed="1">RTE\Project\CFG32F2601.h</instance>
+        <component Cclass="Project" Cgroup="Project Files" Cvendor="Sinowealth" Cversion="1.1.0" condition="MODULE FRAMEWORK"/>
+        <package name="SH32Fxxx_DFP" schemaVersion="1.2" url="http://www.sinowealth.com/ftp/tool/Arm32/" vendor="Sinowealth" version="1.1.0"/>
+        <targetInfos/>
+      </file>
+      <file attr="config" category="source" condition="SH33F2801" name="Device\SH33F2xx\templates\SH33F2801\CFG33F2801.c" version="1.1.0">
+        <instance index="0" removed="1">RTE\Project\CFG33F2801.c</instance>
+        <component Cclass="Project" Cgroup="Project Files" Cvendor="Sinowealth" Cversion="1.1.0" condition="MODULE FRAMEWORK"/>
+        <package name="SH32Fxxx_DFP" schemaVersion="1.2" url="http://www.sinowealth.com/ftp/tool/Arm32/" vendor="Sinowealth" version="1.1.0"/>
+        <targetInfos/>
+      </file>
+      <file attr="config" category="header" condition="SH33F2801" name="Device\SH33F2xx\templates\SH33F2801\CFG33F2801.h" version="1.1.0">
+        <instance index="0" removed="1">RTE\Project\CFG33F2801.h</instance>
+        <component Cclass="Project" Cgroup="Project Files" Cvendor="Sinowealth" Cversion="1.1.0" condition="MODULE FRAMEWORK"/>
+        <package name="SH32Fxxx_DFP" schemaVersion="1.2" url="http://www.sinowealth.com/ftp/tool/Arm32/" vendor="Sinowealth" version="1.1.0"/>
+        <targetInfos/>
+      </file>
+      <file attr="config" category="source" condition="SH32F2601" name="Device\SH3xF2xx\templates\SH32F2601\sh32f2601_int.c" version="1.1.0">
+        <instance index="0" removed="1">RTE\Project\sh32f2601_int.c</instance>
+        <component Cclass="Project" Cgroup="Project Files" Cvendor="Sinowealth" Cversion="1.1.0" condition="MODULE FRAMEWORK"/>
+        <package name="SH32Fxxx_DFP" schemaVersion="1.2" url="http://www.sinowealth.com/ftp/tool/Arm32/" vendor="Sinowealth" version="1.1.0"/>
+        <targetInfos/>
+      </file>
+      <file attr="config" category="header" condition="SH32F2601" name="Device\SH3xF2xx\templates\SH32F2601\sh32f2601_int.h" version="1.1.0">
+        <instance index="0" removed="1">RTE\Project\sh32f2601_int.h</instance>
+        <component Cclass="Project" Cgroup="Project Files" Cvendor="Sinowealth" Cversion="1.1.0" condition="MODULE FRAMEWORK"/>
+        <package name="SH32Fxxx_DFP" schemaVersion="1.2" url="http://www.sinowealth.com/ftp/tool/Arm32/" vendor="Sinowealth" version="1.1.0"/>
+        <targetInfos/>
+      </file>
+      <file attr="config" category="source" condition="SH32F2601" name="Device\SH3xF2xx\templates\SH32F2601\sh32f2601_main.c" version="1.1.0">
+        <instance index="0" removed="1">RTE\Project\sh32f2601_main.c</instance>
+        <component Cclass="Project" Cgroup="Project Files" Cvendor="Sinowealth" Cversion="1.1.0" condition="MODULE FRAMEWORK"/>
+        <package name="SH32Fxxx_DFP" schemaVersion="1.2" url="http://www.sinowealth.com/ftp/tool/Arm32/" vendor="Sinowealth" version="1.1.0"/>
+        <targetInfos/>
+      </file>
+      <file attr="config" category="source" condition="SH33F2801" name="Device\SH33F2xx\templates\SH33F2801\sh33f2801_int.c" version="1.1.0">
+        <instance index="0" removed="1">RTE\Project\sh33f2801_int.c</instance>
+        <component Cclass="Project" Cgroup="Project Files" Cvendor="Sinowealth" Cversion="1.1.0" condition="MODULE FRAMEWORK"/>
+        <package name="SH32Fxxx_DFP" schemaVersion="1.2" url="http://www.sinowealth.com/ftp/tool/Arm32/" vendor="Sinowealth" version="1.1.0"/>
+        <targetInfos/>
+      </file>
+      <file attr="config" category="header" condition="SH33F2801" name="Device\SH33F2xx\templates\SH33F2801\sh33f2801_int.h" version="1.1.0">
+        <instance index="0" removed="1">RTE\Project\sh33f2801_int.h</instance>
+        <component Cclass="Project" Cgroup="Project Files" Cvendor="Sinowealth" Cversion="1.1.0" condition="MODULE FRAMEWORK"/>
+        <package name="SH32Fxxx_DFP" schemaVersion="1.2" url="http://www.sinowealth.com/ftp/tool/Arm32/" vendor="Sinowealth" version="1.1.0"/>
+        <targetInfos/>
+      </file>
+      <file attr="config" category="source" condition="SH33F2801" name="Device\SH33F2xx\templates\SH33F2801\sh33f2801_main.c" version="1.1.0">
+        <instance index="0" removed="1">RTE\Project\sh33f2801_main.c</instance>
+        <component Cclass="Project" Cgroup="Project Files" Cvendor="Sinowealth" Cversion="1.1.0" condition="MODULE FRAMEWORK"/>
+        <package name="SH32Fxxx_DFP" schemaVersion="1.2" url="http://www.sinowealth.com/ftp/tool/Arm32/" vendor="Sinowealth" version="1.1.0"/>
+        <targetInfos/>
+      </file>
+      <file attr="config" category="source" condition="SH33F2801" name="Device\SH33F2xx\templates\SH33F2801\sh33f2801_periph_init.c" version="1.1.0">
+        <instance index="0" removed="1">RTE\Project\sh33f2801_periph_init.c</instance>
+        <component Cclass="Project" Cgroup="Project Files" Cvendor="Sinowealth" Cversion="1.1.0" condition="MODULE FRAMEWORK"/>
+        <package name="SH32Fxxx_DFP" schemaVersion="1.2" url="http://www.sinowealth.com/ftp/tool/Arm32/" vendor="Sinowealth" version="1.1.0"/>
+        <targetInfos/>
+      </file>
+      <file attr="config" category="header" condition="SH33F2801" name="Device\SH33F2xx\templates\SH33F2801\sh33f2801_periph_init.h" version="1.1.0">
+        <instance index="0" removed="1">RTE\Project\sh33f2801_periph_init.h</instance>
+        <component Cclass="Project" Cgroup="Project Files" Cvendor="Sinowealth" Cversion="1.1.0" condition="MODULE FRAMEWORK"/>
+        <package name="SH32Fxxx_DFP" schemaVersion="1.2" url="http://www.sinowealth.com/ftp/tool/Arm32/" vendor="Sinowealth" version="1.1.0"/>
+        <targetInfos/>
+      </file>
+    </files>
+  </RTE>
+
+  <LayerInfo>
+    <Layers>
+      <Layer>
+        <LayName>EBDtest</LayName>
+        <LayTarg>0</LayTarg>
+        <LayPrjMark>1</LayPrjMark>
+      </Layer>
+    </Layers>
+  </LayerInfo>
+
+</Project>

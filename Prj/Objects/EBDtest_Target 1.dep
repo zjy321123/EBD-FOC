@@ -1,0 +1,1538 @@
+Dependencies for Project 'EBDtest', Target 'Target 1': (DO NOT MODIFY !)
+CompilerVersion: 6160000::V6.16::ARMCLANG
+F (..\Code\Common\user\FanProcess.c)(0x6A06C642)(-xc -std=c99 --target=arm-arm-none-eabi -march=armv8m.main+dsp -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -Os -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Code/SH3xF2xx/SH33F2811 -I ../Code/SH3xF2xx/Common -I ../Code/Common/MotorControl -I ../Code/Common/MotorLib -I ../Code/Common/SystemControl -I ../Code/Common/user -I ../Code/SH3xF2xx/Libraries/SH3xF2xx_sb0_StdPeriph_Driver/inc -I ../Code/Common/MotorIdentLib -I ../App/Bsp/KEY -I ../App/Bsp/LED -I ../App/Bsp/SYSTEM -I ../App/Bsp/JlinkRTT/RTT -I ../App/Bsp/Modbus-I./RTE/_Target_1-IF:/MDK5/ARM/CMSIS/5.8.0/CMSIS/Core/Include-IF:/MDK5/Sinowealth/SH3xF2xx_DFP/2.5.0/Device/SH3xF2xx_SB0/Include-D__UVISION_VERSION="536" -D_RTE_ -D_RTE_ -D_SH33F2811 -DSH_USE_PRJ_CFG -DARM_MATH_ARMV8MML -DUSE_STD_LIBRARY -DRTE_MODULE_RCC -DRTE_MODULE_FLASH-o ./objects/fanprocess.o -MD)
+I (..\Code\Common\SystemControl\CONFIG.H)(0x6A5DB17D)
+I (F:\MDK5\ARM\ARMCLANG\include\string.h)(0x603507D0)
+I (F:\MDK5\ARM\ARMCLANG\include\math.h)(0x603507CA)
+I (..\Code\Common\MotorLib\MotorCtrl_lib.h)(0x6A5DB17D)
+I (..\Code\Common\user\cfgapp.h)(0x6A5DB17D)
+I (..\Code\Common\SystemControl\standdefine.h)(0x6A5DB17D)
+I (..\Code\Common\SystemControl\DEFINE.H)(0x6A06C641)
+I (..\Code\Common\SystemControl\qmath.h)(0x6A5DB17D)
+I (F:\MDK5\Sinowealth\SH3xF2xx_DFP\2.5.0\Device\SH3xF2xx_SB0\Include\sh33f2811.h)(0x67723E96)
+I (RTE\_Target_1\RTE_Components.h)(0x6A5DCC8F)
+I (F:\MDK5\Sinowealth\SH3xF2xx_DFP\2.5.0\Device\SH3xF2xx_SB0\Include\sh3xf2xx_sb0.h)(0x683688DA)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm33.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armclang.h)(0x60D3E8E2)
+I (..\Code\SH3xF2xx\SH33F2811\CFG33F2811.h)(0x6A5DBED7)
+I (F:\MDK5\ARM\ARMCLANG\include\stdio.h)(0x603507D4)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_IQmath.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_lib.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_rcc.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_flash.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Common\SH32F2xx_Function.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\HFIEstimation.h)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\SmoEstimation.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\FluxWeaken.h)(0x6A06C641)
+I (..\Code\Common\MotorLib\HALL.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\Squartfunction.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\InitRPE.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\HallStudy.h)(0x6A06C641)
+I (F:\MDK5\ARM\ARMCLANG\include\stdlib.h)(0x603507D0)
+I (..\Code\SH3xF2xx\SH33F2811\sinodbg.h)(0x6A06C642)
+I (..\Code\Common\MotorControl\motornorm.h)(0x6A06C641)
+I (..\Code\Common\SystemControl\ErrorProcess.h)(0x6A5DB17D)
+I (..\Code\Common\SystemControl\SystemProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\StartupProcess.H)(0x6A06C641)
+I (..\Code\Common\MotorControl\AngleProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\VoltageProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\CurrentProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\SpeedProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\MotorControl.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\OverloadProtect.h)(0x6A06C641)
+I (..\Code\Common\SystemControl\TimeProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\SingleSensor.H)(0x6A06C641)
+I (..\Code\Common\user\FanProcess.h)(0x6A06C642)
+I (..\Code\Common\MotorControl\MaxEfficiency.h)(0x6A06C641)
+I (..\Code\Common\MotorIdentLib\MotorIdent.h)(0x6A5DB17D)
+F (..\Code\Common\SystemControl\Main.c)(0x6A5DE13A)(-xc -std=c99 --target=arm-arm-none-eabi -march=armv8m.main+dsp -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -Os -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Code/SH3xF2xx/SH33F2811 -I ../Code/SH3xF2xx/Common -I ../Code/Common/MotorControl -I ../Code/Common/MotorLib -I ../Code/Common/SystemControl -I ../Code/Common/user -I ../Code/SH3xF2xx/Libraries/SH3xF2xx_sb0_StdPeriph_Driver/inc -I ../Code/Common/MotorIdentLib -I ../App/Bsp/KEY -I ../App/Bsp/LED -I ../App/Bsp/SYSTEM -I ../App/Bsp/JlinkRTT/RTT -I ../App/Bsp/Modbus-I./RTE/_Target_1-IF:/MDK5/ARM/CMSIS/5.8.0/CMSIS/Core/Include-IF:/MDK5/Sinowealth/SH3xF2xx_DFP/2.5.0/Device/SH3xF2xx_SB0/Include-D__UVISION_VERSION="536" -D_RTE_ -D_RTE_ -D_SH33F2811 -DSH_USE_PRJ_CFG -DARM_MATH_ARMV8MML -DUSE_STD_LIBRARY -DRTE_MODULE_RCC -DRTE_MODULE_FLASH-o ./objects/main.o -MD)
+I (..\Code\Common\SystemControl\CONFIG.H)(0x6A5DB17D)
+I (F:\MDK5\ARM\ARMCLANG\include\string.h)(0x603507D0)
+I (F:\MDK5\ARM\ARMCLANG\include\math.h)(0x603507CA)
+I (..\Code\Common\MotorLib\MotorCtrl_lib.h)(0x6A5DB17D)
+I (..\Code\Common\user\cfgapp.h)(0x6A5DB17D)
+I (..\Code\Common\SystemControl\standdefine.h)(0x6A5DB17D)
+I (..\Code\Common\SystemControl\DEFINE.H)(0x6A06C641)
+I (..\Code\Common\SystemControl\qmath.h)(0x6A5DB17D)
+I (F:\MDK5\Sinowealth\SH3xF2xx_DFP\2.5.0\Device\SH3xF2xx_SB0\Include\sh33f2811.h)(0x67723E96)
+I (RTE\_Target_1\RTE_Components.h)(0x6A5DCC8F)
+I (F:\MDK5\Sinowealth\SH3xF2xx_DFP\2.5.0\Device\SH3xF2xx_SB0\Include\sh3xf2xx_sb0.h)(0x683688DA)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm33.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armclang.h)(0x60D3E8E2)
+I (..\Code\SH3xF2xx\SH33F2811\CFG33F2811.h)(0x6A5DBED7)
+I (F:\MDK5\ARM\ARMCLANG\include\stdio.h)(0x603507D4)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_IQmath.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_lib.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_rcc.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_flash.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Common\SH32F2xx_Function.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\HFIEstimation.h)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\SmoEstimation.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\FluxWeaken.h)(0x6A06C641)
+I (..\Code\Common\MotorLib\HALL.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\Squartfunction.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\InitRPE.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\HallStudy.h)(0x6A06C641)
+I (F:\MDK5\ARM\ARMCLANG\include\stdlib.h)(0x603507D0)
+I (..\Code\SH3xF2xx\SH33F2811\sinodbg.h)(0x6A06C642)
+I (..\Code\Common\MotorControl\motornorm.h)(0x6A06C641)
+I (..\Code\Common\SystemControl\ErrorProcess.h)(0x6A5DB17D)
+I (..\Code\Common\SystemControl\SystemProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\StartupProcess.H)(0x6A06C641)
+I (..\Code\Common\MotorControl\AngleProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\VoltageProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\CurrentProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\SpeedProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\MotorControl.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\OverloadProtect.h)(0x6A06C641)
+I (..\Code\Common\SystemControl\TimeProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\SingleSensor.H)(0x6A06C641)
+I (..\Code\Common\user\FanProcess.h)(0x6A06C642)
+I (..\Code\Common\MotorControl\MaxEfficiency.h)(0x6A06C641)
+I (..\Code\Common\MotorIdentLib\MotorIdent.h)(0x6A5DB17D)
+I (..\App\Bsp\LED\led.h)(0x69F4745C)
+I (..\App\Bsp\LED\led_port.h)(0x6A5DB722)
+I (..\App\Bsp\KEY\key_port.h)(0x6A5DB6F6)
+I (..\App\Bsp\SYSTEM\control.h)(0x6A5DC148)
+I (..\App\Bsp\KEY\key.h)(0x6A5DC46D)
+I (F:\MDK5\ARM\ARMCLANG\include\stddef.h)(0x603507D0)
+I (..\App\Bsp\SYSTEM\test.h)(0x6A5DBAFB)
+I (..\App\Bsp\JlinkRTT\RTT\SEGGER_RTT.h)(0x669A65BE)
+I (..\App\Bsp\JlinkRTT\RTT\SEGGER_RTT_Conf.h)(0x669A65BE)
+I (F:\MDK5\ARM\ARMCLANG\include\stdarg.h)(0x603507D4)
+I (..\App\Bsp\Modbus\Modbus.h)(0x6A5DE101)
+F (..\Code\SH3xF2xx\SH33F2811\CFG33F2811.c)(0x6A06C642)(-xc -std=c99 --target=arm-arm-none-eabi -march=armv8m.main+dsp -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -Os -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Code/SH3xF2xx/SH33F2811 -I ../Code/SH3xF2xx/Common -I ../Code/Common/MotorControl -I ../Code/Common/MotorLib -I ../Code/Common/SystemControl -I ../Code/Common/user -I ../Code/SH3xF2xx/Libraries/SH3xF2xx_sb0_StdPeriph_Driver/inc -I ../Code/Common/MotorIdentLib -I ../App/Bsp/KEY -I ../App/Bsp/LED -I ../App/Bsp/SYSTEM -I ../App/Bsp/JlinkRTT/RTT -I ../App/Bsp/Modbus-I./RTE/_Target_1-IF:/MDK5/ARM/CMSIS/5.8.0/CMSIS/Core/Include-IF:/MDK5/Sinowealth/SH3xF2xx_DFP/2.5.0/Device/SH3xF2xx_SB0/Include-D__UVISION_VERSION="536" -D_RTE_ -D_RTE_ -D_SH33F2811 -DSH_USE_PRJ_CFG -DARM_MATH_ARMV8MML -DUSE_STD_LIBRARY -DRTE_MODULE_RCC -DRTE_MODULE_FLASH-o ./objects/cfg33f2811.o -MD)
+I (..\Code\SH3xF2xx\SH33F2811\CFG33F2811.h)(0x6A5DBED7)
+I (F:\MDK5\Sinowealth\SH3xF2xx_DFP\2.5.0\Device\SH3xF2xx_SB0\Include\sh33f2811.h)(0x67723E96)
+I (RTE\_Target_1\RTE_Components.h)(0x6A5DCC8F)
+I (F:\MDK5\Sinowealth\SH3xF2xx_DFP\2.5.0\Device\SH3xF2xx_SB0\Include\sh3xf2xx_sb0.h)(0x683688DA)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm33.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armclang.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\ARMCLANG\include\stdio.h)(0x603507D4)
+F (..\Code\Common\Sinodebug\sinodbg_libmstar_keil.lib)(0x6A06C641)()
+F (..\Code\SH3xF2xx\SH33F2811\sinodbg_sh33f2xx.c)(0x6A06C642)(-xc -std=c99 --target=arm-arm-none-eabi -march=armv8m.main+dsp -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -Os -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Code/SH3xF2xx/SH33F2811 -I ../Code/SH3xF2xx/Common -I ../Code/Common/MotorControl -I ../Code/Common/MotorLib -I ../Code/Common/SystemControl -I ../Code/Common/user -I ../Code/SH3xF2xx/Libraries/SH3xF2xx_sb0_StdPeriph_Driver/inc -I ../Code/Common/MotorIdentLib -I ../App/Bsp/KEY -I ../App/Bsp/LED -I ../App/Bsp/SYSTEM -I ../App/Bsp/JlinkRTT/RTT -I ../App/Bsp/Modbus-I./RTE/_Target_1-IF:/MDK5/ARM/CMSIS/5.8.0/CMSIS/Core/Include-IF:/MDK5/Sinowealth/SH3xF2xx_DFP/2.5.0/Device/SH3xF2xx_SB0/Include-D__UVISION_VERSION="536" -D_RTE_ -D_RTE_ -D_SH33F2811 -DSH_USE_PRJ_CFG -DARM_MATH_ARMV8MML -DUSE_STD_LIBRARY -DRTE_MODULE_RCC -DRTE_MODULE_FLASH-o ./objects/sinodbg_sh33f2xx.o -MD)
+I (..\Code\Common\SystemControl\CONFIG.H)(0x6A5DB17D)
+I (F:\MDK5\ARM\ARMCLANG\include\string.h)(0x603507D0)
+I (F:\MDK5\ARM\ARMCLANG\include\math.h)(0x603507CA)
+I (..\Code\Common\MotorLib\MotorCtrl_lib.h)(0x6A5DB17D)
+I (..\Code\Common\user\cfgapp.h)(0x6A5DB17D)
+I (..\Code\Common\SystemControl\standdefine.h)(0x6A5DB17D)
+I (..\Code\Common\SystemControl\DEFINE.H)(0x6A06C641)
+I (..\Code\Common\SystemControl\qmath.h)(0x6A5DB17D)
+I (F:\MDK5\Sinowealth\SH3xF2xx_DFP\2.5.0\Device\SH3xF2xx_SB0\Include\sh33f2811.h)(0x67723E96)
+I (RTE\_Target_1\RTE_Components.h)(0x6A5DCC8F)
+I (F:\MDK5\Sinowealth\SH3xF2xx_DFP\2.5.0\Device\SH3xF2xx_SB0\Include\sh3xf2xx_sb0.h)(0x683688DA)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm33.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armclang.h)(0x60D3E8E2)
+I (..\Code\SH3xF2xx\SH33F2811\CFG33F2811.h)(0x6A5DBED7)
+I (F:\MDK5\ARM\ARMCLANG\include\stdio.h)(0x603507D4)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_IQmath.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_lib.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_rcc.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_flash.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Common\SH32F2xx_Function.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\HFIEstimation.h)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\SmoEstimation.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\FluxWeaken.h)(0x6A06C641)
+I (..\Code\Common\MotorLib\HALL.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\Squartfunction.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\InitRPE.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\HallStudy.h)(0x6A06C641)
+I (F:\MDK5\ARM\ARMCLANG\include\stdlib.h)(0x603507D0)
+I (..\Code\SH3xF2xx\SH33F2811\sinodbg.h)(0x6A06C642)
+I (..\Code\Common\MotorControl\motornorm.h)(0x6A06C641)
+I (..\Code\Common\SystemControl\ErrorProcess.h)(0x6A5DB17D)
+I (..\Code\Common\SystemControl\SystemProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\StartupProcess.H)(0x6A06C641)
+I (..\Code\Common\MotorControl\AngleProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\VoltageProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\CurrentProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\SpeedProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\MotorControl.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\OverloadProtect.h)(0x6A06C641)
+I (..\Code\Common\SystemControl\TimeProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\SingleSensor.H)(0x6A06C641)
+I (..\Code\Common\user\FanProcess.h)(0x6A06C642)
+I (..\Code\Common\MotorControl\MaxEfficiency.h)(0x6A06C641)
+I (..\Code\Common\MotorIdentLib\MotorIdent.h)(0x6A5DB17D)
+F (..\Code\SH3xF2xx\SH33F2811\sinodbg.h)(0x6A06C642)()
+F (..\Code\Common\MotorControl\AngleProcess.c)(0x6A5DB17D)(-xc -std=c99 --target=arm-arm-none-eabi -march=armv8m.main+dsp -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -Os -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Code/SH3xF2xx/SH33F2811 -I ../Code/SH3xF2xx/Common -I ../Code/Common/MotorControl -I ../Code/Common/MotorLib -I ../Code/Common/SystemControl -I ../Code/Common/user -I ../Code/SH3xF2xx/Libraries/SH3xF2xx_sb0_StdPeriph_Driver/inc -I ../Code/Common/MotorIdentLib -I ../App/Bsp/KEY -I ../App/Bsp/LED -I ../App/Bsp/SYSTEM -I ../App/Bsp/JlinkRTT/RTT -I ../App/Bsp/Modbus-I./RTE/_Target_1-IF:/MDK5/ARM/CMSIS/5.8.0/CMSIS/Core/Include-IF:/MDK5/Sinowealth/SH3xF2xx_DFP/2.5.0/Device/SH3xF2xx_SB0/Include-D__UVISION_VERSION="536" -D_RTE_ -D_RTE_ -D_SH33F2811 -DSH_USE_PRJ_CFG -DARM_MATH_ARMV8MML -DUSE_STD_LIBRARY -DRTE_MODULE_RCC -DRTE_MODULE_FLASH-o ./objects/angleprocess.o -MD)
+I (..\Code\Common\SystemControl\CONFIG.H)(0x6A5DB17D)
+I (F:\MDK5\ARM\ARMCLANG\include\string.h)(0x603507D0)
+I (F:\MDK5\ARM\ARMCLANG\include\math.h)(0x603507CA)
+I (..\Code\Common\MotorLib\MotorCtrl_lib.h)(0x6A5DB17D)
+I (..\Code\Common\user\cfgapp.h)(0x6A5DB17D)
+I (..\Code\Common\SystemControl\standdefine.h)(0x6A5DB17D)
+I (..\Code\Common\SystemControl\DEFINE.H)(0x6A06C641)
+I (..\Code\Common\SystemControl\qmath.h)(0x6A5DB17D)
+I (F:\MDK5\Sinowealth\SH3xF2xx_DFP\2.5.0\Device\SH3xF2xx_SB0\Include\sh33f2811.h)(0x67723E96)
+I (RTE\_Target_1\RTE_Components.h)(0x6A5DCC8F)
+I (F:\MDK5\Sinowealth\SH3xF2xx_DFP\2.5.0\Device\SH3xF2xx_SB0\Include\sh3xf2xx_sb0.h)(0x683688DA)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm33.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armclang.h)(0x60D3E8E2)
+I (..\Code\SH3xF2xx\SH33F2811\CFG33F2811.h)(0x6A5DBED7)
+I (F:\MDK5\ARM\ARMCLANG\include\stdio.h)(0x603507D4)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_IQmath.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_lib.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_rcc.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_flash.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Common\SH32F2xx_Function.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\HFIEstimation.h)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\SmoEstimation.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\FluxWeaken.h)(0x6A06C641)
+I (..\Code\Common\MotorLib\HALL.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\Squartfunction.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\InitRPE.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\HallStudy.h)(0x6A06C641)
+I (F:\MDK5\ARM\ARMCLANG\include\stdlib.h)(0x603507D0)
+I (..\Code\SH3xF2xx\SH33F2811\sinodbg.h)(0x6A06C642)
+I (..\Code\Common\MotorControl\motornorm.h)(0x6A06C641)
+I (..\Code\Common\SystemControl\ErrorProcess.h)(0x6A5DB17D)
+I (..\Code\Common\SystemControl\SystemProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\StartupProcess.H)(0x6A06C641)
+I (..\Code\Common\MotorControl\AngleProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\VoltageProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\CurrentProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\SpeedProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\MotorControl.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\OverloadProtect.h)(0x6A06C641)
+I (..\Code\Common\SystemControl\TimeProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\SingleSensor.H)(0x6A06C641)
+I (..\Code\Common\user\FanProcess.h)(0x6A06C642)
+I (..\Code\Common\MotorControl\MaxEfficiency.h)(0x6A06C641)
+I (..\Code\Common\MotorIdentLib\MotorIdent.h)(0x6A5DB17D)
+F (..\Code\Common\MotorControl\CurrentProcess.c)(0x6A5DB17D)(-xc -std=c99 --target=arm-arm-none-eabi -march=armv8m.main+dsp -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -Os -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Code/SH3xF2xx/SH33F2811 -I ../Code/SH3xF2xx/Common -I ../Code/Common/MotorControl -I ../Code/Common/MotorLib -I ../Code/Common/SystemControl -I ../Code/Common/user -I ../Code/SH3xF2xx/Libraries/SH3xF2xx_sb0_StdPeriph_Driver/inc -I ../Code/Common/MotorIdentLib -I ../App/Bsp/KEY -I ../App/Bsp/LED -I ../App/Bsp/SYSTEM -I ../App/Bsp/JlinkRTT/RTT -I ../App/Bsp/Modbus-I./RTE/_Target_1-IF:/MDK5/ARM/CMSIS/5.8.0/CMSIS/Core/Include-IF:/MDK5/Sinowealth/SH3xF2xx_DFP/2.5.0/Device/SH3xF2xx_SB0/Include-D__UVISION_VERSION="536" -D_RTE_ -D_RTE_ -D_SH33F2811 -DSH_USE_PRJ_CFG -DARM_MATH_ARMV8MML -DUSE_STD_LIBRARY -DRTE_MODULE_RCC -DRTE_MODULE_FLASH-o ./objects/currentprocess.o -MD)
+I (..\Code\Common\SystemControl\CONFIG.H)(0x6A5DB17D)
+I (F:\MDK5\ARM\ARMCLANG\include\string.h)(0x603507D0)
+I (F:\MDK5\ARM\ARMCLANG\include\math.h)(0x603507CA)
+I (..\Code\Common\MotorLib\MotorCtrl_lib.h)(0x6A5DB17D)
+I (..\Code\Common\user\cfgapp.h)(0x6A5DB17D)
+I (..\Code\Common\SystemControl\standdefine.h)(0x6A5DB17D)
+I (..\Code\Common\SystemControl\DEFINE.H)(0x6A06C641)
+I (..\Code\Common\SystemControl\qmath.h)(0x6A5DB17D)
+I (F:\MDK5\Sinowealth\SH3xF2xx_DFP\2.5.0\Device\SH3xF2xx_SB0\Include\sh33f2811.h)(0x67723E96)
+I (RTE\_Target_1\RTE_Components.h)(0x6A5DCC8F)
+I (F:\MDK5\Sinowealth\SH3xF2xx_DFP\2.5.0\Device\SH3xF2xx_SB0\Include\sh3xf2xx_sb0.h)(0x683688DA)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm33.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armclang.h)(0x60D3E8E2)
+I (..\Code\SH3xF2xx\SH33F2811\CFG33F2811.h)(0x6A5DBED7)
+I (F:\MDK5\ARM\ARMCLANG\include\stdio.h)(0x603507D4)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_IQmath.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_lib.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_rcc.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_flash.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Common\SH32F2xx_Function.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\HFIEstimation.h)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\SmoEstimation.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\FluxWeaken.h)(0x6A06C641)
+I (..\Code\Common\MotorLib\HALL.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\Squartfunction.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\InitRPE.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\HallStudy.h)(0x6A06C641)
+I (F:\MDK5\ARM\ARMCLANG\include\stdlib.h)(0x603507D0)
+I (..\Code\SH3xF2xx\SH33F2811\sinodbg.h)(0x6A06C642)
+I (..\Code\Common\MotorControl\motornorm.h)(0x6A06C641)
+I (..\Code\Common\SystemControl\ErrorProcess.h)(0x6A5DB17D)
+I (..\Code\Common\SystemControl\SystemProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\StartupProcess.H)(0x6A06C641)
+I (..\Code\Common\MotorControl\AngleProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\VoltageProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\CurrentProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\SpeedProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\MotorControl.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\OverloadProtect.h)(0x6A06C641)
+I (..\Code\Common\SystemControl\TimeProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\SingleSensor.H)(0x6A06C641)
+I (..\Code\Common\user\FanProcess.h)(0x6A06C642)
+I (..\Code\Common\MotorControl\MaxEfficiency.h)(0x6A06C641)
+I (..\Code\Common\MotorIdentLib\MotorIdent.h)(0x6A5DB17D)
+F (..\Code\Common\MotorControl\MotorControl.c)(0x6A5DB17D)(-xc -std=c99 --target=arm-arm-none-eabi -march=armv8m.main+dsp -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -Os -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Code/SH3xF2xx/SH33F2811 -I ../Code/SH3xF2xx/Common -I ../Code/Common/MotorControl -I ../Code/Common/MotorLib -I ../Code/Common/SystemControl -I ../Code/Common/user -I ../Code/SH3xF2xx/Libraries/SH3xF2xx_sb0_StdPeriph_Driver/inc -I ../Code/Common/MotorIdentLib -I ../App/Bsp/KEY -I ../App/Bsp/LED -I ../App/Bsp/SYSTEM -I ../App/Bsp/JlinkRTT/RTT -I ../App/Bsp/Modbus-I./RTE/_Target_1-IF:/MDK5/ARM/CMSIS/5.8.0/CMSIS/Core/Include-IF:/MDK5/Sinowealth/SH3xF2xx_DFP/2.5.0/Device/SH3xF2xx_SB0/Include-D__UVISION_VERSION="536" -D_RTE_ -D_RTE_ -D_SH33F2811 -DSH_USE_PRJ_CFG -DARM_MATH_ARMV8MML -DUSE_STD_LIBRARY -DRTE_MODULE_RCC -DRTE_MODULE_FLASH-o ./objects/motorcontrol.o -MD)
+I (..\Code\Common\SystemControl\CONFIG.H)(0x6A5DB17D)
+I (F:\MDK5\ARM\ARMCLANG\include\string.h)(0x603507D0)
+I (F:\MDK5\ARM\ARMCLANG\include\math.h)(0x603507CA)
+I (..\Code\Common\MotorLib\MotorCtrl_lib.h)(0x6A5DB17D)
+I (..\Code\Common\user\cfgapp.h)(0x6A5DB17D)
+I (..\Code\Common\SystemControl\standdefine.h)(0x6A5DB17D)
+I (..\Code\Common\SystemControl\DEFINE.H)(0x6A06C641)
+I (..\Code\Common\SystemControl\qmath.h)(0x6A5DB17D)
+I (F:\MDK5\Sinowealth\SH3xF2xx_DFP\2.5.0\Device\SH3xF2xx_SB0\Include\sh33f2811.h)(0x67723E96)
+I (RTE\_Target_1\RTE_Components.h)(0x6A5DCC8F)
+I (F:\MDK5\Sinowealth\SH3xF2xx_DFP\2.5.0\Device\SH3xF2xx_SB0\Include\sh3xf2xx_sb0.h)(0x683688DA)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm33.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armclang.h)(0x60D3E8E2)
+I (..\Code\SH3xF2xx\SH33F2811\CFG33F2811.h)(0x6A5DBED7)
+I (F:\MDK5\ARM\ARMCLANG\include\stdio.h)(0x603507D4)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_IQmath.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_lib.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_rcc.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_flash.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Common\SH32F2xx_Function.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\HFIEstimation.h)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\SmoEstimation.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\FluxWeaken.h)(0x6A06C641)
+I (..\Code\Common\MotorLib\HALL.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\Squartfunction.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\InitRPE.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\HallStudy.h)(0x6A06C641)
+I (F:\MDK5\ARM\ARMCLANG\include\stdlib.h)(0x603507D0)
+I (..\Code\SH3xF2xx\SH33F2811\sinodbg.h)(0x6A06C642)
+I (..\Code\Common\MotorControl\motornorm.h)(0x6A06C641)
+I (..\Code\Common\SystemControl\ErrorProcess.h)(0x6A5DB17D)
+I (..\Code\Common\SystemControl\SystemProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\StartupProcess.H)(0x6A06C641)
+I (..\Code\Common\MotorControl\AngleProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\VoltageProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\CurrentProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\SpeedProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\MotorControl.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\OverloadProtect.h)(0x6A06C641)
+I (..\Code\Common\SystemControl\TimeProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\SingleSensor.H)(0x6A06C641)
+I (..\Code\Common\user\FanProcess.h)(0x6A06C642)
+I (..\Code\Common\MotorControl\MaxEfficiency.h)(0x6A06C641)
+I (..\Code\Common\MotorIdentLib\MotorIdent.h)(0x6A5DB17D)
+F (..\Code\Common\MotorControl\MotorNorm.c)(0x6A06C641)(-xc -std=c99 --target=arm-arm-none-eabi -march=armv8m.main+dsp -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -Os -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Code/SH3xF2xx/SH33F2811 -I ../Code/SH3xF2xx/Common -I ../Code/Common/MotorControl -I ../Code/Common/MotorLib -I ../Code/Common/SystemControl -I ../Code/Common/user -I ../Code/SH3xF2xx/Libraries/SH3xF2xx_sb0_StdPeriph_Driver/inc -I ../Code/Common/MotorIdentLib -I ../App/Bsp/KEY -I ../App/Bsp/LED -I ../App/Bsp/SYSTEM -I ../App/Bsp/JlinkRTT/RTT -I ../App/Bsp/Modbus-I./RTE/_Target_1-IF:/MDK5/ARM/CMSIS/5.8.0/CMSIS/Core/Include-IF:/MDK5/Sinowealth/SH3xF2xx_DFP/2.5.0/Device/SH3xF2xx_SB0/Include-D__UVISION_VERSION="536" -D_RTE_ -D_RTE_ -D_SH33F2811 -DSH_USE_PRJ_CFG -DARM_MATH_ARMV8MML -DUSE_STD_LIBRARY -DRTE_MODULE_RCC -DRTE_MODULE_FLASH-o ./objects/motornorm.o -MD)
+I (..\Code\Common\SystemControl\CONFIG.H)(0x6A5DB17D)
+I (F:\MDK5\ARM\ARMCLANG\include\string.h)(0x603507D0)
+I (F:\MDK5\ARM\ARMCLANG\include\math.h)(0x603507CA)
+I (..\Code\Common\MotorLib\MotorCtrl_lib.h)(0x6A5DB17D)
+I (..\Code\Common\user\cfgapp.h)(0x6A5DB17D)
+I (..\Code\Common\SystemControl\standdefine.h)(0x6A5DB17D)
+I (..\Code\Common\SystemControl\DEFINE.H)(0x6A06C641)
+I (..\Code\Common\SystemControl\qmath.h)(0x6A5DB17D)
+I (F:\MDK5\Sinowealth\SH3xF2xx_DFP\2.5.0\Device\SH3xF2xx_SB0\Include\sh33f2811.h)(0x67723E96)
+I (RTE\_Target_1\RTE_Components.h)(0x6A5DCC8F)
+I (F:\MDK5\Sinowealth\SH3xF2xx_DFP\2.5.0\Device\SH3xF2xx_SB0\Include\sh3xf2xx_sb0.h)(0x683688DA)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm33.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armclang.h)(0x60D3E8E2)
+I (..\Code\SH3xF2xx\SH33F2811\CFG33F2811.h)(0x6A5DBED7)
+I (F:\MDK5\ARM\ARMCLANG\include\stdio.h)(0x603507D4)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_IQmath.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_lib.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_rcc.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_flash.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Common\SH32F2xx_Function.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\HFIEstimation.h)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\SmoEstimation.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\FluxWeaken.h)(0x6A06C641)
+I (..\Code\Common\MotorLib\HALL.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\Squartfunction.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\InitRPE.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\HallStudy.h)(0x6A06C641)
+I (F:\MDK5\ARM\ARMCLANG\include\stdlib.h)(0x603507D0)
+I (..\Code\SH3xF2xx\SH33F2811\sinodbg.h)(0x6A06C642)
+I (..\Code\Common\MotorControl\motornorm.h)(0x6A06C641)
+I (..\Code\Common\SystemControl\ErrorProcess.h)(0x6A5DB17D)
+I (..\Code\Common\SystemControl\SystemProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\StartupProcess.H)(0x6A06C641)
+I (..\Code\Common\MotorControl\AngleProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\VoltageProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\CurrentProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\SpeedProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\MotorControl.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\OverloadProtect.h)(0x6A06C641)
+I (..\Code\Common\SystemControl\TimeProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\SingleSensor.H)(0x6A06C641)
+I (..\Code\Common\user\FanProcess.h)(0x6A06C642)
+I (..\Code\Common\MotorControl\MaxEfficiency.h)(0x6A06C641)
+I (..\Code\Common\MotorIdentLib\MotorIdent.h)(0x6A5DB17D)
+F (..\Code\Common\MotorControl\OverloadProtect.c)(0x6A06C641)(-xc -std=c99 --target=arm-arm-none-eabi -march=armv8m.main+dsp -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -Os -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Code/SH3xF2xx/SH33F2811 -I ../Code/SH3xF2xx/Common -I ../Code/Common/MotorControl -I ../Code/Common/MotorLib -I ../Code/Common/SystemControl -I ../Code/Common/user -I ../Code/SH3xF2xx/Libraries/SH3xF2xx_sb0_StdPeriph_Driver/inc -I ../Code/Common/MotorIdentLib -I ../App/Bsp/KEY -I ../App/Bsp/LED -I ../App/Bsp/SYSTEM -I ../App/Bsp/JlinkRTT/RTT -I ../App/Bsp/Modbus-I./RTE/_Target_1-IF:/MDK5/ARM/CMSIS/5.8.0/CMSIS/Core/Include-IF:/MDK5/Sinowealth/SH3xF2xx_DFP/2.5.0/Device/SH3xF2xx_SB0/Include-D__UVISION_VERSION="536" -D_RTE_ -D_RTE_ -D_SH33F2811 -DSH_USE_PRJ_CFG -DARM_MATH_ARMV8MML -DUSE_STD_LIBRARY -DRTE_MODULE_RCC -DRTE_MODULE_FLASH-o ./objects/overloadprotect.o -MD)
+I (..\Code\Common\SystemControl\CONFIG.H)(0x6A5DB17D)
+I (F:\MDK5\ARM\ARMCLANG\include\string.h)(0x603507D0)
+I (F:\MDK5\ARM\ARMCLANG\include\math.h)(0x603507CA)
+I (..\Code\Common\MotorLib\MotorCtrl_lib.h)(0x6A5DB17D)
+I (..\Code\Common\user\cfgapp.h)(0x6A5DB17D)
+I (..\Code\Common\SystemControl\standdefine.h)(0x6A5DB17D)
+I (..\Code\Common\SystemControl\DEFINE.H)(0x6A06C641)
+I (..\Code\Common\SystemControl\qmath.h)(0x6A5DB17D)
+I (F:\MDK5\Sinowealth\SH3xF2xx_DFP\2.5.0\Device\SH3xF2xx_SB0\Include\sh33f2811.h)(0x67723E96)
+I (RTE\_Target_1\RTE_Components.h)(0x6A5DCC8F)
+I (F:\MDK5\Sinowealth\SH3xF2xx_DFP\2.5.0\Device\SH3xF2xx_SB0\Include\sh3xf2xx_sb0.h)(0x683688DA)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm33.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armclang.h)(0x60D3E8E2)
+I (..\Code\SH3xF2xx\SH33F2811\CFG33F2811.h)(0x6A5DBED7)
+I (F:\MDK5\ARM\ARMCLANG\include\stdio.h)(0x603507D4)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_IQmath.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_lib.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_rcc.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_flash.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Common\SH32F2xx_Function.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\HFIEstimation.h)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\SmoEstimation.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\FluxWeaken.h)(0x6A06C641)
+I (..\Code\Common\MotorLib\HALL.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\Squartfunction.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\InitRPE.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\HallStudy.h)(0x6A06C641)
+I (F:\MDK5\ARM\ARMCLANG\include\stdlib.h)(0x603507D0)
+I (..\Code\SH3xF2xx\SH33F2811\sinodbg.h)(0x6A06C642)
+I (..\Code\Common\MotorControl\motornorm.h)(0x6A06C641)
+I (..\Code\Common\SystemControl\ErrorProcess.h)(0x6A5DB17D)
+I (..\Code\Common\SystemControl\SystemProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\StartupProcess.H)(0x6A06C641)
+I (..\Code\Common\MotorControl\AngleProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\VoltageProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\CurrentProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\SpeedProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\MotorControl.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\OverloadProtect.h)(0x6A06C641)
+I (..\Code\Common\SystemControl\TimeProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\SingleSensor.H)(0x6A06C641)
+I (..\Code\Common\user\FanProcess.h)(0x6A06C642)
+I (..\Code\Common\MotorControl\MaxEfficiency.h)(0x6A06C641)
+I (..\Code\Common\MotorIdentLib\MotorIdent.h)(0x6A5DB17D)
+F (..\Code\Common\MotorControl\SingleSensor.C)(0x6A5DB17D)(-xc -std=c99 --target=arm-arm-none-eabi -march=armv8m.main+dsp -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -Os -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Code/SH3xF2xx/SH33F2811 -I ../Code/SH3xF2xx/Common -I ../Code/Common/MotorControl -I ../Code/Common/MotorLib -I ../Code/Common/SystemControl -I ../Code/Common/user -I ../Code/SH3xF2xx/Libraries/SH3xF2xx_sb0_StdPeriph_Driver/inc -I ../Code/Common/MotorIdentLib -I ../App/Bsp/KEY -I ../App/Bsp/LED -I ../App/Bsp/SYSTEM -I ../App/Bsp/JlinkRTT/RTT -I ../App/Bsp/Modbus-I./RTE/_Target_1-IF:/MDK5/ARM/CMSIS/5.8.0/CMSIS/Core/Include-IF:/MDK5/Sinowealth/SH3xF2xx_DFP/2.5.0/Device/SH3xF2xx_SB0/Include-D__UVISION_VERSION="536" -D_RTE_ -D_RTE_ -D_SH33F2811 -DSH_USE_PRJ_CFG -DARM_MATH_ARMV8MML -DUSE_STD_LIBRARY -DRTE_MODULE_RCC -DRTE_MODULE_FLASH-o ./objects/singlesensor.o -MD)
+I (..\Code\Common\SystemControl\CONFIG.H)(0x6A5DB17D)
+I (F:\MDK5\ARM\ARMCLANG\include\string.h)(0x603507D0)
+I (F:\MDK5\ARM\ARMCLANG\include\math.h)(0x603507CA)
+I (..\Code\Common\MotorLib\MotorCtrl_lib.h)(0x6A5DB17D)
+I (..\Code\Common\user\cfgapp.h)(0x6A5DB17D)
+I (..\Code\Common\SystemControl\standdefine.h)(0x6A5DB17D)
+I (..\Code\Common\SystemControl\DEFINE.H)(0x6A06C641)
+I (..\Code\Common\SystemControl\qmath.h)(0x6A5DB17D)
+I (F:\MDK5\Sinowealth\SH3xF2xx_DFP\2.5.0\Device\SH3xF2xx_SB0\Include\sh33f2811.h)(0x67723E96)
+I (RTE\_Target_1\RTE_Components.h)(0x6A5DCC8F)
+I (F:\MDK5\Sinowealth\SH3xF2xx_DFP\2.5.0\Device\SH3xF2xx_SB0\Include\sh3xf2xx_sb0.h)(0x683688DA)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm33.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armclang.h)(0x60D3E8E2)
+I (..\Code\SH3xF2xx\SH33F2811\CFG33F2811.h)(0x6A5DBED7)
+I (F:\MDK5\ARM\ARMCLANG\include\stdio.h)(0x603507D4)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_IQmath.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_lib.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_rcc.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_flash.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Common\SH32F2xx_Function.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\HFIEstimation.h)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\SmoEstimation.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\FluxWeaken.h)(0x6A06C641)
+I (..\Code\Common\MotorLib\HALL.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\Squartfunction.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\InitRPE.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\HallStudy.h)(0x6A06C641)
+I (F:\MDK5\ARM\ARMCLANG\include\stdlib.h)(0x603507D0)
+I (..\Code\SH3xF2xx\SH33F2811\sinodbg.h)(0x6A06C642)
+I (..\Code\Common\MotorControl\motornorm.h)(0x6A06C641)
+I (..\Code\Common\SystemControl\ErrorProcess.h)(0x6A5DB17D)
+I (..\Code\Common\SystemControl\SystemProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\StartupProcess.H)(0x6A06C641)
+I (..\Code\Common\MotorControl\AngleProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\VoltageProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\CurrentProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\SpeedProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\MotorControl.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\OverloadProtect.h)(0x6A06C641)
+I (..\Code\Common\SystemControl\TimeProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\SingleSensor.H)(0x6A06C641)
+I (..\Code\Common\user\FanProcess.h)(0x6A06C642)
+I (..\Code\Common\MotorControl\MaxEfficiency.h)(0x6A06C641)
+I (..\Code\Common\MotorIdentLib\MotorIdent.h)(0x6A5DB17D)
+F (..\Code\Common\MotorControl\SpeedProcess.c)(0x6A5DB17D)(-xc -std=c99 --target=arm-arm-none-eabi -march=armv8m.main+dsp -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -Os -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Code/SH3xF2xx/SH33F2811 -I ../Code/SH3xF2xx/Common -I ../Code/Common/MotorControl -I ../Code/Common/MotorLib -I ../Code/Common/SystemControl -I ../Code/Common/user -I ../Code/SH3xF2xx/Libraries/SH3xF2xx_sb0_StdPeriph_Driver/inc -I ../Code/Common/MotorIdentLib -I ../App/Bsp/KEY -I ../App/Bsp/LED -I ../App/Bsp/SYSTEM -I ../App/Bsp/JlinkRTT/RTT -I ../App/Bsp/Modbus-I./RTE/_Target_1-IF:/MDK5/ARM/CMSIS/5.8.0/CMSIS/Core/Include-IF:/MDK5/Sinowealth/SH3xF2xx_DFP/2.5.0/Device/SH3xF2xx_SB0/Include-D__UVISION_VERSION="536" -D_RTE_ -D_RTE_ -D_SH33F2811 -DSH_USE_PRJ_CFG -DARM_MATH_ARMV8MML -DUSE_STD_LIBRARY -DRTE_MODULE_RCC -DRTE_MODULE_FLASH-o ./objects/speedprocess.o -MD)
+I (..\Code\Common\SystemControl\CONFIG.H)(0x6A5DB17D)
+I (F:\MDK5\ARM\ARMCLANG\include\string.h)(0x603507D0)
+I (F:\MDK5\ARM\ARMCLANG\include\math.h)(0x603507CA)
+I (..\Code\Common\MotorLib\MotorCtrl_lib.h)(0x6A5DB17D)
+I (..\Code\Common\user\cfgapp.h)(0x6A5DB17D)
+I (..\Code\Common\SystemControl\standdefine.h)(0x6A5DB17D)
+I (..\Code\Common\SystemControl\DEFINE.H)(0x6A06C641)
+I (..\Code\Common\SystemControl\qmath.h)(0x6A5DB17D)
+I (F:\MDK5\Sinowealth\SH3xF2xx_DFP\2.5.0\Device\SH3xF2xx_SB0\Include\sh33f2811.h)(0x67723E96)
+I (RTE\_Target_1\RTE_Components.h)(0x6A5DCC8F)
+I (F:\MDK5\Sinowealth\SH3xF2xx_DFP\2.5.0\Device\SH3xF2xx_SB0\Include\sh3xf2xx_sb0.h)(0x683688DA)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm33.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armclang.h)(0x60D3E8E2)
+I (..\Code\SH3xF2xx\SH33F2811\CFG33F2811.h)(0x6A5DBED7)
+I (F:\MDK5\ARM\ARMCLANG\include\stdio.h)(0x603507D4)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_IQmath.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_lib.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_rcc.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_flash.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Common\SH32F2xx_Function.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\HFIEstimation.h)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\SmoEstimation.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\FluxWeaken.h)(0x6A06C641)
+I (..\Code\Common\MotorLib\HALL.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\Squartfunction.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\InitRPE.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\HallStudy.h)(0x6A06C641)
+I (F:\MDK5\ARM\ARMCLANG\include\stdlib.h)(0x603507D0)
+I (..\Code\SH3xF2xx\SH33F2811\sinodbg.h)(0x6A06C642)
+I (..\Code\Common\MotorControl\motornorm.h)(0x6A06C641)
+I (..\Code\Common\SystemControl\ErrorProcess.h)(0x6A5DB17D)
+I (..\Code\Common\SystemControl\SystemProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\StartupProcess.H)(0x6A06C641)
+I (..\Code\Common\MotorControl\AngleProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\VoltageProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\CurrentProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\SpeedProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\MotorControl.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\OverloadProtect.h)(0x6A06C641)
+I (..\Code\Common\SystemControl\TimeProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\SingleSensor.H)(0x6A06C641)
+I (..\Code\Common\user\FanProcess.h)(0x6A06C642)
+I (..\Code\Common\MotorControl\MaxEfficiency.h)(0x6A06C641)
+I (..\Code\Common\MotorIdentLib\MotorIdent.h)(0x6A5DB17D)
+F (..\Code\Common\MotorControl\StartupProcess.c)(0x6A5DB17D)(-xc -std=c99 --target=arm-arm-none-eabi -march=armv8m.main+dsp -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -Os -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Code/SH3xF2xx/SH33F2811 -I ../Code/SH3xF2xx/Common -I ../Code/Common/MotorControl -I ../Code/Common/MotorLib -I ../Code/Common/SystemControl -I ../Code/Common/user -I ../Code/SH3xF2xx/Libraries/SH3xF2xx_sb0_StdPeriph_Driver/inc -I ../Code/Common/MotorIdentLib -I ../App/Bsp/KEY -I ../App/Bsp/LED -I ../App/Bsp/SYSTEM -I ../App/Bsp/JlinkRTT/RTT -I ../App/Bsp/Modbus-I./RTE/_Target_1-IF:/MDK5/ARM/CMSIS/5.8.0/CMSIS/Core/Include-IF:/MDK5/Sinowealth/SH3xF2xx_DFP/2.5.0/Device/SH3xF2xx_SB0/Include-D__UVISION_VERSION="536" -D_RTE_ -D_RTE_ -D_SH33F2811 -DSH_USE_PRJ_CFG -DARM_MATH_ARMV8MML -DUSE_STD_LIBRARY -DRTE_MODULE_RCC -DRTE_MODULE_FLASH-o ./objects/startupprocess.o -MD)
+I (..\Code\Common\SystemControl\CONFIG.H)(0x6A5DB17D)
+I (F:\MDK5\ARM\ARMCLANG\include\string.h)(0x603507D0)
+I (F:\MDK5\ARM\ARMCLANG\include\math.h)(0x603507CA)
+I (..\Code\Common\MotorLib\MotorCtrl_lib.h)(0x6A5DB17D)
+I (..\Code\Common\user\cfgapp.h)(0x6A5DB17D)
+I (..\Code\Common\SystemControl\standdefine.h)(0x6A5DB17D)
+I (..\Code\Common\SystemControl\DEFINE.H)(0x6A06C641)
+I (..\Code\Common\SystemControl\qmath.h)(0x6A5DB17D)
+I (F:\MDK5\Sinowealth\SH3xF2xx_DFP\2.5.0\Device\SH3xF2xx_SB0\Include\sh33f2811.h)(0x67723E96)
+I (RTE\_Target_1\RTE_Components.h)(0x6A5DCC8F)
+I (F:\MDK5\Sinowealth\SH3xF2xx_DFP\2.5.0\Device\SH3xF2xx_SB0\Include\sh3xf2xx_sb0.h)(0x683688DA)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm33.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armclang.h)(0x60D3E8E2)
+I (..\Code\SH3xF2xx\SH33F2811\CFG33F2811.h)(0x6A5DBED7)
+I (F:\MDK5\ARM\ARMCLANG\include\stdio.h)(0x603507D4)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_IQmath.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_lib.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_rcc.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_flash.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Common\SH32F2xx_Function.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\HFIEstimation.h)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\SmoEstimation.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\FluxWeaken.h)(0x6A06C641)
+I (..\Code\Common\MotorLib\HALL.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\Squartfunction.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\InitRPE.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\HallStudy.h)(0x6A06C641)
+I (F:\MDK5\ARM\ARMCLANG\include\stdlib.h)(0x603507D0)
+I (..\Code\SH3xF2xx\SH33F2811\sinodbg.h)(0x6A06C642)
+I (..\Code\Common\MotorControl\motornorm.h)(0x6A06C641)
+I (..\Code\Common\SystemControl\ErrorProcess.h)(0x6A5DB17D)
+I (..\Code\Common\SystemControl\SystemProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\StartupProcess.H)(0x6A06C641)
+I (..\Code\Common\MotorControl\AngleProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\VoltageProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\CurrentProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\SpeedProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\MotorControl.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\OverloadProtect.h)(0x6A06C641)
+I (..\Code\Common\SystemControl\TimeProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\SingleSensor.H)(0x6A06C641)
+I (..\Code\Common\user\FanProcess.h)(0x6A06C642)
+I (..\Code\Common\MotorControl\MaxEfficiency.h)(0x6A06C641)
+I (..\Code\Common\MotorIdentLib\MotorIdent.h)(0x6A5DB17D)
+F (..\Code\Common\MotorControl\VoltageProcess.c)(0x6A5DB17D)(-xc -std=c99 --target=arm-arm-none-eabi -march=armv8m.main+dsp -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -Os -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Code/SH3xF2xx/SH33F2811 -I ../Code/SH3xF2xx/Common -I ../Code/Common/MotorControl -I ../Code/Common/MotorLib -I ../Code/Common/SystemControl -I ../Code/Common/user -I ../Code/SH3xF2xx/Libraries/SH3xF2xx_sb0_StdPeriph_Driver/inc -I ../Code/Common/MotorIdentLib -I ../App/Bsp/KEY -I ../App/Bsp/LED -I ../App/Bsp/SYSTEM -I ../App/Bsp/JlinkRTT/RTT -I ../App/Bsp/Modbus-I./RTE/_Target_1-IF:/MDK5/ARM/CMSIS/5.8.0/CMSIS/Core/Include-IF:/MDK5/Sinowealth/SH3xF2xx_DFP/2.5.0/Device/SH3xF2xx_SB0/Include-D__UVISION_VERSION="536" -D_RTE_ -D_RTE_ -D_SH33F2811 -DSH_USE_PRJ_CFG -DARM_MATH_ARMV8MML -DUSE_STD_LIBRARY -DRTE_MODULE_RCC -DRTE_MODULE_FLASH-o ./objects/voltageprocess.o -MD)
+I (..\Code\Common\SystemControl\CONFIG.H)(0x6A5DB17D)
+I (F:\MDK5\ARM\ARMCLANG\include\string.h)(0x603507D0)
+I (F:\MDK5\ARM\ARMCLANG\include\math.h)(0x603507CA)
+I (..\Code\Common\MotorLib\MotorCtrl_lib.h)(0x6A5DB17D)
+I (..\Code\Common\user\cfgapp.h)(0x6A5DB17D)
+I (..\Code\Common\SystemControl\standdefine.h)(0x6A5DB17D)
+I (..\Code\Common\SystemControl\DEFINE.H)(0x6A06C641)
+I (..\Code\Common\SystemControl\qmath.h)(0x6A5DB17D)
+I (F:\MDK5\Sinowealth\SH3xF2xx_DFP\2.5.0\Device\SH3xF2xx_SB0\Include\sh33f2811.h)(0x67723E96)
+I (RTE\_Target_1\RTE_Components.h)(0x6A5DCC8F)
+I (F:\MDK5\Sinowealth\SH3xF2xx_DFP\2.5.0\Device\SH3xF2xx_SB0\Include\sh3xf2xx_sb0.h)(0x683688DA)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm33.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armclang.h)(0x60D3E8E2)
+I (..\Code\SH3xF2xx\SH33F2811\CFG33F2811.h)(0x6A5DBED7)
+I (F:\MDK5\ARM\ARMCLANG\include\stdio.h)(0x603507D4)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_IQmath.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_lib.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_rcc.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_flash.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Common\SH32F2xx_Function.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\HFIEstimation.h)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\SmoEstimation.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\FluxWeaken.h)(0x6A06C641)
+I (..\Code\Common\MotorLib\HALL.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\Squartfunction.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\InitRPE.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\HallStudy.h)(0x6A06C641)
+I (F:\MDK5\ARM\ARMCLANG\include\stdlib.h)(0x603507D0)
+I (..\Code\SH3xF2xx\SH33F2811\sinodbg.h)(0x6A06C642)
+I (..\Code\Common\MotorControl\motornorm.h)(0x6A06C641)
+I (..\Code\Common\SystemControl\ErrorProcess.h)(0x6A5DB17D)
+I (..\Code\Common\SystemControl\SystemProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\StartupProcess.H)(0x6A06C641)
+I (..\Code\Common\MotorControl\AngleProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\VoltageProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\CurrentProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\SpeedProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\MotorControl.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\OverloadProtect.h)(0x6A06C641)
+I (..\Code\Common\SystemControl\TimeProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\SingleSensor.H)(0x6A06C641)
+I (..\Code\Common\user\FanProcess.h)(0x6A06C642)
+I (..\Code\Common\MotorControl\MaxEfficiency.h)(0x6A06C641)
+I (..\Code\Common\MotorIdentLib\MotorIdent.h)(0x6A5DB17D)
+F (..\Code\Common\SystemControl\ErrorProcess.c)(0x6A5DB17D)(-xc -std=c99 --target=arm-arm-none-eabi -march=armv8m.main+dsp -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -Os -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Code/SH3xF2xx/SH33F2811 -I ../Code/SH3xF2xx/Common -I ../Code/Common/MotorControl -I ../Code/Common/MotorLib -I ../Code/Common/SystemControl -I ../Code/Common/user -I ../Code/SH3xF2xx/Libraries/SH3xF2xx_sb0_StdPeriph_Driver/inc -I ../Code/Common/MotorIdentLib -I ../App/Bsp/KEY -I ../App/Bsp/LED -I ../App/Bsp/SYSTEM -I ../App/Bsp/JlinkRTT/RTT -I ../App/Bsp/Modbus-I./RTE/_Target_1-IF:/MDK5/ARM/CMSIS/5.8.0/CMSIS/Core/Include-IF:/MDK5/Sinowealth/SH3xF2xx_DFP/2.5.0/Device/SH3xF2xx_SB0/Include-D__UVISION_VERSION="536" -D_RTE_ -D_RTE_ -D_SH33F2811 -DSH_USE_PRJ_CFG -DARM_MATH_ARMV8MML -DUSE_STD_LIBRARY -DRTE_MODULE_RCC -DRTE_MODULE_FLASH-o ./objects/errorprocess.o -MD)
+I (..\Code\Common\SystemControl\CONFIG.H)(0x6A5DB17D)
+I (F:\MDK5\ARM\ARMCLANG\include\string.h)(0x603507D0)
+I (F:\MDK5\ARM\ARMCLANG\include\math.h)(0x603507CA)
+I (..\Code\Common\MotorLib\MotorCtrl_lib.h)(0x6A5DB17D)
+I (..\Code\Common\user\cfgapp.h)(0x6A5DB17D)
+I (..\Code\Common\SystemControl\standdefine.h)(0x6A5DB17D)
+I (..\Code\Common\SystemControl\DEFINE.H)(0x6A06C641)
+I (..\Code\Common\SystemControl\qmath.h)(0x6A5DB17D)
+I (F:\MDK5\Sinowealth\SH3xF2xx_DFP\2.5.0\Device\SH3xF2xx_SB0\Include\sh33f2811.h)(0x67723E96)
+I (RTE\_Target_1\RTE_Components.h)(0x6A5DCC8F)
+I (F:\MDK5\Sinowealth\SH3xF2xx_DFP\2.5.0\Device\SH3xF2xx_SB0\Include\sh3xf2xx_sb0.h)(0x683688DA)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm33.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armclang.h)(0x60D3E8E2)
+I (..\Code\SH3xF2xx\SH33F2811\CFG33F2811.h)(0x6A5DBED7)
+I (F:\MDK5\ARM\ARMCLANG\include\stdio.h)(0x603507D4)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_IQmath.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_lib.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_rcc.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_flash.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Common\SH32F2xx_Function.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\HFIEstimation.h)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\SmoEstimation.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\FluxWeaken.h)(0x6A06C641)
+I (..\Code\Common\MotorLib\HALL.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\Squartfunction.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\InitRPE.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\HallStudy.h)(0x6A06C641)
+I (F:\MDK5\ARM\ARMCLANG\include\stdlib.h)(0x603507D0)
+I (..\Code\SH3xF2xx\SH33F2811\sinodbg.h)(0x6A06C642)
+I (..\Code\Common\MotorControl\motornorm.h)(0x6A06C641)
+I (..\Code\Common\SystemControl\ErrorProcess.h)(0x6A5DB17D)
+I (..\Code\Common\SystemControl\SystemProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\StartupProcess.H)(0x6A06C641)
+I (..\Code\Common\MotorControl\AngleProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\VoltageProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\CurrentProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\SpeedProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\MotorControl.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\OverloadProtect.h)(0x6A06C641)
+I (..\Code\Common\SystemControl\TimeProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\SingleSensor.H)(0x6A06C641)
+I (..\Code\Common\user\FanProcess.h)(0x6A06C642)
+I (..\Code\Common\MotorControl\MaxEfficiency.h)(0x6A06C641)
+I (..\Code\Common\MotorIdentLib\MotorIdent.h)(0x6A5DB17D)
+F (..\Code\Common\SystemControl\SystemProcess.c)(0x6A5DB17D)(-xc -std=c99 --target=arm-arm-none-eabi -march=armv8m.main+dsp -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -Os -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Code/SH3xF2xx/SH33F2811 -I ../Code/SH3xF2xx/Common -I ../Code/Common/MotorControl -I ../Code/Common/MotorLib -I ../Code/Common/SystemControl -I ../Code/Common/user -I ../Code/SH3xF2xx/Libraries/SH3xF2xx_sb0_StdPeriph_Driver/inc -I ../Code/Common/MotorIdentLib -I ../App/Bsp/KEY -I ../App/Bsp/LED -I ../App/Bsp/SYSTEM -I ../App/Bsp/JlinkRTT/RTT -I ../App/Bsp/Modbus-I./RTE/_Target_1-IF:/MDK5/ARM/CMSIS/5.8.0/CMSIS/Core/Include-IF:/MDK5/Sinowealth/SH3xF2xx_DFP/2.5.0/Device/SH3xF2xx_SB0/Include-D__UVISION_VERSION="536" -D_RTE_ -D_RTE_ -D_SH33F2811 -DSH_USE_PRJ_CFG -DARM_MATH_ARMV8MML -DUSE_STD_LIBRARY -DRTE_MODULE_RCC -DRTE_MODULE_FLASH-o ./objects/systemprocess.o -MD)
+I (..\Code\Common\SystemControl\CONFIG.H)(0x6A5DB17D)
+I (F:\MDK5\ARM\ARMCLANG\include\string.h)(0x603507D0)
+I (F:\MDK5\ARM\ARMCLANG\include\math.h)(0x603507CA)
+I (..\Code\Common\MotorLib\MotorCtrl_lib.h)(0x6A5DB17D)
+I (..\Code\Common\user\cfgapp.h)(0x6A5DB17D)
+I (..\Code\Common\SystemControl\standdefine.h)(0x6A5DB17D)
+I (..\Code\Common\SystemControl\DEFINE.H)(0x6A06C641)
+I (..\Code\Common\SystemControl\qmath.h)(0x6A5DB17D)
+I (F:\MDK5\Sinowealth\SH3xF2xx_DFP\2.5.0\Device\SH3xF2xx_SB0\Include\sh33f2811.h)(0x67723E96)
+I (RTE\_Target_1\RTE_Components.h)(0x6A5DCC8F)
+I (F:\MDK5\Sinowealth\SH3xF2xx_DFP\2.5.0\Device\SH3xF2xx_SB0\Include\sh3xf2xx_sb0.h)(0x683688DA)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm33.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armclang.h)(0x60D3E8E2)
+I (..\Code\SH3xF2xx\SH33F2811\CFG33F2811.h)(0x6A5DBED7)
+I (F:\MDK5\ARM\ARMCLANG\include\stdio.h)(0x603507D4)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_IQmath.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_lib.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_rcc.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_flash.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Common\SH32F2xx_Function.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\HFIEstimation.h)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\SmoEstimation.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\FluxWeaken.h)(0x6A06C641)
+I (..\Code\Common\MotorLib\HALL.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\Squartfunction.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\InitRPE.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\HallStudy.h)(0x6A06C641)
+I (F:\MDK5\ARM\ARMCLANG\include\stdlib.h)(0x603507D0)
+I (..\Code\SH3xF2xx\SH33F2811\sinodbg.h)(0x6A06C642)
+I (..\Code\Common\MotorControl\motornorm.h)(0x6A06C641)
+I (..\Code\Common\SystemControl\ErrorProcess.h)(0x6A5DB17D)
+I (..\Code\Common\SystemControl\SystemProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\StartupProcess.H)(0x6A06C641)
+I (..\Code\Common\MotorControl\AngleProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\VoltageProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\CurrentProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\SpeedProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\MotorControl.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\OverloadProtect.h)(0x6A06C641)
+I (..\Code\Common\SystemControl\TimeProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\SingleSensor.H)(0x6A06C641)
+I (..\Code\Common\user\FanProcess.h)(0x6A06C642)
+I (..\Code\Common\MotorControl\MaxEfficiency.h)(0x6A06C641)
+I (..\Code\Common\MotorIdentLib\MotorIdent.h)(0x6A5DB17D)
+F (..\Code\Common\SystemControl\TimeProcess.c)(0x6A06C641)(-xc -std=c99 --target=arm-arm-none-eabi -march=armv8m.main+dsp -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -Os -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Code/SH3xF2xx/SH33F2811 -I ../Code/SH3xF2xx/Common -I ../Code/Common/MotorControl -I ../Code/Common/MotorLib -I ../Code/Common/SystemControl -I ../Code/Common/user -I ../Code/SH3xF2xx/Libraries/SH3xF2xx_sb0_StdPeriph_Driver/inc -I ../Code/Common/MotorIdentLib -I ../App/Bsp/KEY -I ../App/Bsp/LED -I ../App/Bsp/SYSTEM -I ../App/Bsp/JlinkRTT/RTT -I ../App/Bsp/Modbus-I./RTE/_Target_1-IF:/MDK5/ARM/CMSIS/5.8.0/CMSIS/Core/Include-IF:/MDK5/Sinowealth/SH3xF2xx_DFP/2.5.0/Device/SH3xF2xx_SB0/Include-D__UVISION_VERSION="536" -D_RTE_ -D_RTE_ -D_SH33F2811 -DSH_USE_PRJ_CFG -DARM_MATH_ARMV8MML -DUSE_STD_LIBRARY -DRTE_MODULE_RCC -DRTE_MODULE_FLASH-o ./objects/timeprocess.o -MD)
+I (..\Code\Common\SystemControl\CONFIG.H)(0x6A5DB17D)
+I (F:\MDK5\ARM\ARMCLANG\include\string.h)(0x603507D0)
+I (F:\MDK5\ARM\ARMCLANG\include\math.h)(0x603507CA)
+I (..\Code\Common\MotorLib\MotorCtrl_lib.h)(0x6A5DB17D)
+I (..\Code\Common\user\cfgapp.h)(0x6A5DB17D)
+I (..\Code\Common\SystemControl\standdefine.h)(0x6A5DB17D)
+I (..\Code\Common\SystemControl\DEFINE.H)(0x6A06C641)
+I (..\Code\Common\SystemControl\qmath.h)(0x6A5DB17D)
+I (F:\MDK5\Sinowealth\SH3xF2xx_DFP\2.5.0\Device\SH3xF2xx_SB0\Include\sh33f2811.h)(0x67723E96)
+I (RTE\_Target_1\RTE_Components.h)(0x6A5DCC8F)
+I (F:\MDK5\Sinowealth\SH3xF2xx_DFP\2.5.0\Device\SH3xF2xx_SB0\Include\sh3xf2xx_sb0.h)(0x683688DA)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm33.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armclang.h)(0x60D3E8E2)
+I (..\Code\SH3xF2xx\SH33F2811\CFG33F2811.h)(0x6A5DBED7)
+I (F:\MDK5\ARM\ARMCLANG\include\stdio.h)(0x603507D4)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_IQmath.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_lib.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_rcc.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_flash.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Common\SH32F2xx_Function.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\HFIEstimation.h)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\SmoEstimation.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\FluxWeaken.h)(0x6A06C641)
+I (..\Code\Common\MotorLib\HALL.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\Squartfunction.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\InitRPE.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\HallStudy.h)(0x6A06C641)
+I (F:\MDK5\ARM\ARMCLANG\include\stdlib.h)(0x603507D0)
+I (..\Code\SH3xF2xx\SH33F2811\sinodbg.h)(0x6A06C642)
+I (..\Code\Common\MotorControl\motornorm.h)(0x6A06C641)
+I (..\Code\Common\SystemControl\ErrorProcess.h)(0x6A5DB17D)
+I (..\Code\Common\SystemControl\SystemProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\StartupProcess.H)(0x6A06C641)
+I (..\Code\Common\MotorControl\AngleProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\VoltageProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\CurrentProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\SpeedProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\MotorControl.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\OverloadProtect.h)(0x6A06C641)
+I (..\Code\Common\SystemControl\TimeProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\SingleSensor.H)(0x6A06C641)
+I (..\Code\Common\user\FanProcess.h)(0x6A06C642)
+I (..\Code\Common\MotorControl\MaxEfficiency.h)(0x6A06C641)
+I (..\Code\Common\MotorIdentLib\MotorIdent.h)(0x6A5DB17D)
+F (..\Code\Common\MotorControl\MaxEfficient.c)(0x6A06C641)(-xc -std=c99 --target=arm-arm-none-eabi -march=armv8m.main+dsp -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -Os -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Code/SH3xF2xx/SH33F2811 -I ../Code/SH3xF2xx/Common -I ../Code/Common/MotorControl -I ../Code/Common/MotorLib -I ../Code/Common/SystemControl -I ../Code/Common/user -I ../Code/SH3xF2xx/Libraries/SH3xF2xx_sb0_StdPeriph_Driver/inc -I ../Code/Common/MotorIdentLib -I ../App/Bsp/KEY -I ../App/Bsp/LED -I ../App/Bsp/SYSTEM -I ../App/Bsp/JlinkRTT/RTT -I ../App/Bsp/Modbus-I./RTE/_Target_1-IF:/MDK5/ARM/CMSIS/5.8.0/CMSIS/Core/Include-IF:/MDK5/Sinowealth/SH3xF2xx_DFP/2.5.0/Device/SH3xF2xx_SB0/Include-D__UVISION_VERSION="536" -D_RTE_ -D_RTE_ -D_SH33F2811 -DSH_USE_PRJ_CFG -DARM_MATH_ARMV8MML -DUSE_STD_LIBRARY -DRTE_MODULE_RCC -DRTE_MODULE_FLASH-o ./objects/maxefficient.o -MD)
+I (..\Code\Common\SystemControl\CONFIG.H)(0x6A5DB17D)
+I (F:\MDK5\ARM\ARMCLANG\include\string.h)(0x603507D0)
+I (F:\MDK5\ARM\ARMCLANG\include\math.h)(0x603507CA)
+I (..\Code\Common\MotorLib\MotorCtrl_lib.h)(0x6A5DB17D)
+I (..\Code\Common\user\cfgapp.h)(0x6A5DB17D)
+I (..\Code\Common\SystemControl\standdefine.h)(0x6A5DB17D)
+I (..\Code\Common\SystemControl\DEFINE.H)(0x6A06C641)
+I (..\Code\Common\SystemControl\qmath.h)(0x6A5DB17D)
+I (F:\MDK5\Sinowealth\SH3xF2xx_DFP\2.5.0\Device\SH3xF2xx_SB0\Include\sh33f2811.h)(0x67723E96)
+I (RTE\_Target_1\RTE_Components.h)(0x6A5DCC8F)
+I (F:\MDK5\Sinowealth\SH3xF2xx_DFP\2.5.0\Device\SH3xF2xx_SB0\Include\sh3xf2xx_sb0.h)(0x683688DA)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm33.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armclang.h)(0x60D3E8E2)
+I (..\Code\SH3xF2xx\SH33F2811\CFG33F2811.h)(0x6A5DBED7)
+I (F:\MDK5\ARM\ARMCLANG\include\stdio.h)(0x603507D4)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_IQmath.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_lib.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_rcc.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_flash.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Common\SH32F2xx_Function.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\HFIEstimation.h)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\SmoEstimation.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\FluxWeaken.h)(0x6A06C641)
+I (..\Code\Common\MotorLib\HALL.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\Squartfunction.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\InitRPE.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\HallStudy.h)(0x6A06C641)
+I (F:\MDK5\ARM\ARMCLANG\include\stdlib.h)(0x603507D0)
+I (..\Code\SH3xF2xx\SH33F2811\sinodbg.h)(0x6A06C642)
+I (..\Code\Common\MotorControl\motornorm.h)(0x6A06C641)
+I (..\Code\Common\SystemControl\ErrorProcess.h)(0x6A5DB17D)
+I (..\Code\Common\SystemControl\SystemProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\StartupProcess.H)(0x6A06C641)
+I (..\Code\Common\MotorControl\AngleProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\VoltageProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\CurrentProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\SpeedProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\MotorControl.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\OverloadProtect.h)(0x6A06C641)
+I (..\Code\Common\SystemControl\TimeProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\SingleSensor.H)(0x6A06C641)
+I (..\Code\Common\user\FanProcess.h)(0x6A06C642)
+I (..\Code\Common\MotorControl\MaxEfficiency.h)(0x6A06C641)
+I (..\Code\Common\MotorIdentLib\MotorIdent.h)(0x6A5DB17D)
+F (..\Code\Common\MotorLib\FluxWeaken.c)(0x6A06C641)(-xc -std=c99 --target=arm-arm-none-eabi -march=armv8m.main+dsp -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -Os -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Code/SH3xF2xx/SH33F2811 -I ../Code/SH3xF2xx/Common -I ../Code/Common/MotorControl -I ../Code/Common/MotorLib -I ../Code/Common/SystemControl -I ../Code/Common/user -I ../Code/SH3xF2xx/Libraries/SH3xF2xx_sb0_StdPeriph_Driver/inc -I ../Code/Common/MotorIdentLib -I ../App/Bsp/KEY -I ../App/Bsp/LED -I ../App/Bsp/SYSTEM -I ../App/Bsp/JlinkRTT/RTT -I ../App/Bsp/Modbus-I./RTE/_Target_1-IF:/MDK5/ARM/CMSIS/5.8.0/CMSIS/Core/Include-IF:/MDK5/Sinowealth/SH3xF2xx_DFP/2.5.0/Device/SH3xF2xx_SB0/Include-D__UVISION_VERSION="536" -D_RTE_ -D_RTE_ -D_SH33F2811 -DSH_USE_PRJ_CFG -DARM_MATH_ARMV8MML -DUSE_STD_LIBRARY -DRTE_MODULE_RCC -DRTE_MODULE_FLASH-o ./objects/fluxweaken.o -MD)
+I (..\Code\Common\MotorLib\MotorCtrl_lib.h)(0x6A5DB17D)
+I (..\Code\Common\user\cfgapp.h)(0x6A5DB17D)
+I (..\Code\Common\SystemControl\standdefine.h)(0x6A5DB17D)
+I (..\Code\Common\SystemControl\DEFINE.H)(0x6A06C641)
+I (..\Code\Common\SystemControl\qmath.h)(0x6A5DB17D)
+I (F:\MDK5\Sinowealth\SH3xF2xx_DFP\2.5.0\Device\SH3xF2xx_SB0\Include\sh33f2811.h)(0x67723E96)
+I (RTE\_Target_1\RTE_Components.h)(0x6A5DCC8F)
+I (F:\MDK5\Sinowealth\SH3xF2xx_DFP\2.5.0\Device\SH3xF2xx_SB0\Include\sh3xf2xx_sb0.h)(0x683688DA)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm33.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armclang.h)(0x60D3E8E2)
+I (..\Code\SH3xF2xx\SH33F2811\CFG33F2811.h)(0x6A5DBED7)
+I (F:\MDK5\ARM\ARMCLANG\include\stdio.h)(0x603507D4)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_IQmath.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_lib.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_rcc.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_flash.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Common\SH32F2xx_Function.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\HFIEstimation.h)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\SmoEstimation.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\FluxWeaken.h)(0x6A06C641)
+I (..\Code\Common\MotorLib\HALL.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\Squartfunction.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\InitRPE.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\HallStudy.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\CurrentProcess.h)(0x6A06C641)
+F (..\Code\Common\MotorLib\Hall.c)(0x6A5DB17D)(-xc -std=c99 --target=arm-arm-none-eabi -march=armv8m.main+dsp -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -Os -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Code/SH3xF2xx/SH33F2811 -I ../Code/SH3xF2xx/Common -I ../Code/Common/MotorControl -I ../Code/Common/MotorLib -I ../Code/Common/SystemControl -I ../Code/Common/user -I ../Code/SH3xF2xx/Libraries/SH3xF2xx_sb0_StdPeriph_Driver/inc -I ../Code/Common/MotorIdentLib -I ../App/Bsp/KEY -I ../App/Bsp/LED -I ../App/Bsp/SYSTEM -I ../App/Bsp/JlinkRTT/RTT -I ../App/Bsp/Modbus-I./RTE/_Target_1-IF:/MDK5/ARM/CMSIS/5.8.0/CMSIS/Core/Include-IF:/MDK5/Sinowealth/SH3xF2xx_DFP/2.5.0/Device/SH3xF2xx_SB0/Include-D__UVISION_VERSION="536" -D_RTE_ -D_RTE_ -D_SH33F2811 -DSH_USE_PRJ_CFG -DARM_MATH_ARMV8MML -DUSE_STD_LIBRARY -DRTE_MODULE_RCC -DRTE_MODULE_FLASH-o ./objects/hall.o -MD)
+I (..\Code\Common\MotorLib\MotorCtrl_lib.h)(0x6A5DB17D)
+I (..\Code\Common\user\cfgapp.h)(0x6A5DB17D)
+I (..\Code\Common\SystemControl\standdefine.h)(0x6A5DB17D)
+I (..\Code\Common\SystemControl\DEFINE.H)(0x6A06C641)
+I (..\Code\Common\SystemControl\qmath.h)(0x6A5DB17D)
+I (F:\MDK5\Sinowealth\SH3xF2xx_DFP\2.5.0\Device\SH3xF2xx_SB0\Include\sh33f2811.h)(0x67723E96)
+I (RTE\_Target_1\RTE_Components.h)(0x6A5DCC8F)
+I (F:\MDK5\Sinowealth\SH3xF2xx_DFP\2.5.0\Device\SH3xF2xx_SB0\Include\sh3xf2xx_sb0.h)(0x683688DA)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm33.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armclang.h)(0x60D3E8E2)
+I (..\Code\SH3xF2xx\SH33F2811\CFG33F2811.h)(0x6A5DBED7)
+I (F:\MDK5\ARM\ARMCLANG\include\stdio.h)(0x603507D4)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_IQmath.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_lib.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_rcc.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_flash.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Common\SH32F2xx_Function.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\HFIEstimation.h)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\SmoEstimation.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\FluxWeaken.h)(0x6A06C641)
+I (..\Code\Common\MotorLib\HALL.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\Squartfunction.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\InitRPE.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\HallStudy.h)(0x6A06C641)
+F (..\Code\Common\MotorLib\HallStudy.c)(0x6A5DB17D)(-xc -std=c99 --target=arm-arm-none-eabi -march=armv8m.main+dsp -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -Os -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Code/SH3xF2xx/SH33F2811 -I ../Code/SH3xF2xx/Common -I ../Code/Common/MotorControl -I ../Code/Common/MotorLib -I ../Code/Common/SystemControl -I ../Code/Common/user -I ../Code/SH3xF2xx/Libraries/SH3xF2xx_sb0_StdPeriph_Driver/inc -I ../Code/Common/MotorIdentLib -I ../App/Bsp/KEY -I ../App/Bsp/LED -I ../App/Bsp/SYSTEM -I ../App/Bsp/JlinkRTT/RTT -I ../App/Bsp/Modbus-I./RTE/_Target_1-IF:/MDK5/ARM/CMSIS/5.8.0/CMSIS/Core/Include-IF:/MDK5/Sinowealth/SH3xF2xx_DFP/2.5.0/Device/SH3xF2xx_SB0/Include-D__UVISION_VERSION="536" -D_RTE_ -D_RTE_ -D_SH33F2811 -DSH_USE_PRJ_CFG -DARM_MATH_ARMV8MML -DUSE_STD_LIBRARY -DRTE_MODULE_RCC -DRTE_MODULE_FLASH-o ./objects/hallstudy.o -MD)
+I (..\Code\Common\SystemControl\CONFIG.H)(0x6A5DB17D)
+I (F:\MDK5\ARM\ARMCLANG\include\string.h)(0x603507D0)
+I (F:\MDK5\ARM\ARMCLANG\include\math.h)(0x603507CA)
+I (..\Code\Common\MotorLib\MotorCtrl_lib.h)(0x6A5DB17D)
+I (..\Code\Common\user\cfgapp.h)(0x6A5DB17D)
+I (..\Code\Common\SystemControl\standdefine.h)(0x6A5DB17D)
+I (..\Code\Common\SystemControl\DEFINE.H)(0x6A06C641)
+I (..\Code\Common\SystemControl\qmath.h)(0x6A5DB17D)
+I (F:\MDK5\Sinowealth\SH3xF2xx_DFP\2.5.0\Device\SH3xF2xx_SB0\Include\sh33f2811.h)(0x67723E96)
+I (RTE\_Target_1\RTE_Components.h)(0x6A5DCC8F)
+I (F:\MDK5\Sinowealth\SH3xF2xx_DFP\2.5.0\Device\SH3xF2xx_SB0\Include\sh3xf2xx_sb0.h)(0x683688DA)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm33.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armclang.h)(0x60D3E8E2)
+I (..\Code\SH3xF2xx\SH33F2811\CFG33F2811.h)(0x6A5DBED7)
+I (F:\MDK5\ARM\ARMCLANG\include\stdio.h)(0x603507D4)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_IQmath.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_lib.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_rcc.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_flash.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Common\SH32F2xx_Function.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\HFIEstimation.h)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\SmoEstimation.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\FluxWeaken.h)(0x6A06C641)
+I (..\Code\Common\MotorLib\HALL.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\Squartfunction.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\InitRPE.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\HallStudy.h)(0x6A06C641)
+I (F:\MDK5\ARM\ARMCLANG\include\stdlib.h)(0x603507D0)
+I (..\Code\SH3xF2xx\SH33F2811\sinodbg.h)(0x6A06C642)
+I (..\Code\Common\MotorControl\motornorm.h)(0x6A06C641)
+I (..\Code\Common\SystemControl\ErrorProcess.h)(0x6A5DB17D)
+I (..\Code\Common\SystemControl\SystemProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\StartupProcess.H)(0x6A06C641)
+I (..\Code\Common\MotorControl\AngleProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\VoltageProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\CurrentProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\SpeedProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\MotorControl.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\OverloadProtect.h)(0x6A06C641)
+I (..\Code\Common\SystemControl\TimeProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\SingleSensor.H)(0x6A06C641)
+I (..\Code\Common\user\FanProcess.h)(0x6A06C642)
+I (..\Code\Common\MotorControl\MaxEfficiency.h)(0x6A06C641)
+I (..\Code\Common\MotorIdentLib\MotorIdent.h)(0x6A5DB17D)
+F (..\Code\Common\MotorLib\InitRPE.c)(0x6A06C641)(-xc -std=c99 --target=arm-arm-none-eabi -march=armv8m.main+dsp -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -Os -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Code/SH3xF2xx/SH33F2811 -I ../Code/SH3xF2xx/Common -I ../Code/Common/MotorControl -I ../Code/Common/MotorLib -I ../Code/Common/SystemControl -I ../Code/Common/user -I ../Code/SH3xF2xx/Libraries/SH3xF2xx_sb0_StdPeriph_Driver/inc -I ../Code/Common/MotorIdentLib -I ../App/Bsp/KEY -I ../App/Bsp/LED -I ../App/Bsp/SYSTEM -I ../App/Bsp/JlinkRTT/RTT -I ../App/Bsp/Modbus-I./RTE/_Target_1-IF:/MDK5/ARM/CMSIS/5.8.0/CMSIS/Core/Include-IF:/MDK5/Sinowealth/SH3xF2xx_DFP/2.5.0/Device/SH3xF2xx_SB0/Include-D__UVISION_VERSION="536" -D_RTE_ -D_RTE_ -D_SH33F2811 -DSH_USE_PRJ_CFG -DARM_MATH_ARMV8MML -DUSE_STD_LIBRARY -DRTE_MODULE_RCC -DRTE_MODULE_FLASH-o ./objects/initrpe.o -MD)
+I (..\Code\Common\SystemControl\CONFIG.H)(0x6A5DB17D)
+I (F:\MDK5\ARM\ARMCLANG\include\string.h)(0x603507D0)
+I (F:\MDK5\ARM\ARMCLANG\include\math.h)(0x603507CA)
+I (..\Code\Common\MotorLib\MotorCtrl_lib.h)(0x6A5DB17D)
+I (..\Code\Common\user\cfgapp.h)(0x6A5DB17D)
+I (..\Code\Common\SystemControl\standdefine.h)(0x6A5DB17D)
+I (..\Code\Common\SystemControl\DEFINE.H)(0x6A06C641)
+I (..\Code\Common\SystemControl\qmath.h)(0x6A5DB17D)
+I (F:\MDK5\Sinowealth\SH3xF2xx_DFP\2.5.0\Device\SH3xF2xx_SB0\Include\sh33f2811.h)(0x67723E96)
+I (RTE\_Target_1\RTE_Components.h)(0x6A5DCC8F)
+I (F:\MDK5\Sinowealth\SH3xF2xx_DFP\2.5.0\Device\SH3xF2xx_SB0\Include\sh3xf2xx_sb0.h)(0x683688DA)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm33.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armclang.h)(0x60D3E8E2)
+I (..\Code\SH3xF2xx\SH33F2811\CFG33F2811.h)(0x6A5DBED7)
+I (F:\MDK5\ARM\ARMCLANG\include\stdio.h)(0x603507D4)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_IQmath.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_lib.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_rcc.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_flash.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Common\SH32F2xx_Function.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\HFIEstimation.h)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\SmoEstimation.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\FluxWeaken.h)(0x6A06C641)
+I (..\Code\Common\MotorLib\HALL.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\Squartfunction.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\InitRPE.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\HallStudy.h)(0x6A06C641)
+I (F:\MDK5\ARM\ARMCLANG\include\stdlib.h)(0x603507D0)
+I (..\Code\SH3xF2xx\SH33F2811\sinodbg.h)(0x6A06C642)
+I (..\Code\Common\MotorControl\motornorm.h)(0x6A06C641)
+I (..\Code\Common\SystemControl\ErrorProcess.h)(0x6A5DB17D)
+I (..\Code\Common\SystemControl\SystemProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\StartupProcess.H)(0x6A06C641)
+I (..\Code\Common\MotorControl\AngleProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\VoltageProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\CurrentProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\SpeedProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\MotorControl.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\OverloadProtect.h)(0x6A06C641)
+I (..\Code\Common\SystemControl\TimeProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\SingleSensor.H)(0x6A06C641)
+I (..\Code\Common\user\FanProcess.h)(0x6A06C642)
+I (..\Code\Common\MotorControl\MaxEfficiency.h)(0x6A06C641)
+I (..\Code\Common\MotorIdentLib\MotorIdent.h)(0x6A5DB17D)
+F (..\Code\Common\MotorLib\MotorCtrl_Libvar.c)(0x6A5DB17D)(-xc -std=c99 --target=arm-arm-none-eabi -march=armv8m.main+dsp -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -Os -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Code/SH3xF2xx/SH33F2811 -I ../Code/SH3xF2xx/Common -I ../Code/Common/MotorControl -I ../Code/Common/MotorLib -I ../Code/Common/SystemControl -I ../Code/Common/user -I ../Code/SH3xF2xx/Libraries/SH3xF2xx_sb0_StdPeriph_Driver/inc -I ../Code/Common/MotorIdentLib -I ../App/Bsp/KEY -I ../App/Bsp/LED -I ../App/Bsp/SYSTEM -I ../App/Bsp/JlinkRTT/RTT -I ../App/Bsp/Modbus-I./RTE/_Target_1-IF:/MDK5/ARM/CMSIS/5.8.0/CMSIS/Core/Include-IF:/MDK5/Sinowealth/SH3xF2xx_DFP/2.5.0/Device/SH3xF2xx_SB0/Include-D__UVISION_VERSION="536" -D_RTE_ -D_RTE_ -D_SH33F2811 -DSH_USE_PRJ_CFG -DARM_MATH_ARMV8MML -DUSE_STD_LIBRARY -DRTE_MODULE_RCC -DRTE_MODULE_FLASH-o ./objects/motorctrl_libvar.o -MD)
+I (..\Code\Common\MotorLib\MotorCtrl_lib.h)(0x6A5DB17D)
+I (..\Code\Common\user\cfgapp.h)(0x6A5DB17D)
+I (..\Code\Common\SystemControl\standdefine.h)(0x6A5DB17D)
+I (..\Code\Common\SystemControl\DEFINE.H)(0x6A06C641)
+I (..\Code\Common\SystemControl\qmath.h)(0x6A5DB17D)
+I (F:\MDK5\Sinowealth\SH3xF2xx_DFP\2.5.0\Device\SH3xF2xx_SB0\Include\sh33f2811.h)(0x67723E96)
+I (RTE\_Target_1\RTE_Components.h)(0x6A5DCC8F)
+I (F:\MDK5\Sinowealth\SH3xF2xx_DFP\2.5.0\Device\SH3xF2xx_SB0\Include\sh3xf2xx_sb0.h)(0x683688DA)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm33.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armclang.h)(0x60D3E8E2)
+I (..\Code\SH3xF2xx\SH33F2811\CFG33F2811.h)(0x6A5DBED7)
+I (F:\MDK5\ARM\ARMCLANG\include\stdio.h)(0x603507D4)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_IQmath.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_lib.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_rcc.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_flash.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Common\SH32F2xx_Function.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\HFIEstimation.h)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\SmoEstimation.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\FluxWeaken.h)(0x6A06C641)
+I (..\Code\Common\MotorLib\HALL.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\Squartfunction.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\InitRPE.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\HallStudy.h)(0x6A06C641)
+F (..\Code\Common\MotorLib\MotorCtrlArmStar_lib.lib)(0x6A06C641)()
+F (..\Code\SH3xF2xx\Common\SH32F2xx_Function.c)(0x6A5DB17D)(-xc -std=c99 --target=arm-arm-none-eabi -march=armv8m.main+dsp -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -Os -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Code/SH3xF2xx/SH33F2811 -I ../Code/SH3xF2xx/Common -I ../Code/Common/MotorControl -I ../Code/Common/MotorLib -I ../Code/Common/SystemControl -I ../Code/Common/user -I ../Code/SH3xF2xx/Libraries/SH3xF2xx_sb0_StdPeriph_Driver/inc -I ../Code/Common/MotorIdentLib -I ../App/Bsp/KEY -I ../App/Bsp/LED -I ../App/Bsp/SYSTEM -I ../App/Bsp/JlinkRTT/RTT -I ../App/Bsp/Modbus-I./RTE/_Target_1-IF:/MDK5/ARM/CMSIS/5.8.0/CMSIS/Core/Include-IF:/MDK5/Sinowealth/SH3xF2xx_DFP/2.5.0/Device/SH3xF2xx_SB0/Include-D__UVISION_VERSION="536" -D_RTE_ -D_RTE_ -D_SH33F2811 -DSH_USE_PRJ_CFG -DARM_MATH_ARMV8MML -DUSE_STD_LIBRARY -DRTE_MODULE_RCC -DRTE_MODULE_FLASH-o ./objects/sh32f2xx_function.o -MD)
+I (..\Code\Common\SystemControl\CONFIG.H)(0x6A5DB17D)
+I (F:\MDK5\ARM\ARMCLANG\include\string.h)(0x603507D0)
+I (F:\MDK5\ARM\ARMCLANG\include\math.h)(0x603507CA)
+I (..\Code\Common\MotorLib\MotorCtrl_lib.h)(0x6A5DB17D)
+I (..\Code\Common\user\cfgapp.h)(0x6A5DB17D)
+I (..\Code\Common\SystemControl\standdefine.h)(0x6A5DB17D)
+I (..\Code\Common\SystemControl\DEFINE.H)(0x6A06C641)
+I (..\Code\Common\SystemControl\qmath.h)(0x6A5DB17D)
+I (F:\MDK5\Sinowealth\SH3xF2xx_DFP\2.5.0\Device\SH3xF2xx_SB0\Include\sh33f2811.h)(0x67723E96)
+I (RTE\_Target_1\RTE_Components.h)(0x6A5DCC8F)
+I (F:\MDK5\Sinowealth\SH3xF2xx_DFP\2.5.0\Device\SH3xF2xx_SB0\Include\sh3xf2xx_sb0.h)(0x683688DA)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm33.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armclang.h)(0x60D3E8E2)
+I (..\Code\SH3xF2xx\SH33F2811\CFG33F2811.h)(0x6A5DBED7)
+I (F:\MDK5\ARM\ARMCLANG\include\stdio.h)(0x603507D4)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_IQmath.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_lib.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_rcc.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_flash.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Common\SH32F2xx_Function.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\HFIEstimation.h)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\SmoEstimation.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\FluxWeaken.h)(0x6A06C641)
+I (..\Code\Common\MotorLib\HALL.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\Squartfunction.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\InitRPE.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\HallStudy.h)(0x6A06C641)
+I (F:\MDK5\ARM\ARMCLANG\include\stdlib.h)(0x603507D0)
+I (..\Code\SH3xF2xx\SH33F2811\sinodbg.h)(0x6A06C642)
+I (..\Code\Common\MotorControl\motornorm.h)(0x6A06C641)
+I (..\Code\Common\SystemControl\ErrorProcess.h)(0x6A5DB17D)
+I (..\Code\Common\SystemControl\SystemProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\StartupProcess.H)(0x6A06C641)
+I (..\Code\Common\MotorControl\AngleProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\VoltageProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\CurrentProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\SpeedProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\MotorControl.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\OverloadProtect.h)(0x6A06C641)
+I (..\Code\Common\SystemControl\TimeProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\SingleSensor.H)(0x6A06C641)
+I (..\Code\Common\user\FanProcess.h)(0x6A06C642)
+I (..\Code\Common\MotorControl\MaxEfficiency.h)(0x6A06C641)
+I (..\Code\Common\MotorIdentLib\MotorIdent.h)(0x6A5DB17D)
+F (..\Code\SH3xF2xx\SH33F2811\sh33f2811_int.c)(0x6A5DB17D)(-xc -std=c99 --target=arm-arm-none-eabi -march=armv8m.main+dsp -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -Os -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Code/SH3xF2xx/SH33F2811 -I ../Code/SH3xF2xx/Common -I ../Code/Common/MotorControl -I ../Code/Common/MotorLib -I ../Code/Common/SystemControl -I ../Code/Common/user -I ../Code/SH3xF2xx/Libraries/SH3xF2xx_sb0_StdPeriph_Driver/inc -I ../Code/Common/MotorIdentLib -I ../App/Bsp/KEY -I ../App/Bsp/LED -I ../App/Bsp/SYSTEM -I ../App/Bsp/JlinkRTT/RTT -I ../App/Bsp/Modbus-I./RTE/_Target_1-IF:/MDK5/ARM/CMSIS/5.8.0/CMSIS/Core/Include-IF:/MDK5/Sinowealth/SH3xF2xx_DFP/2.5.0/Device/SH3xF2xx_SB0/Include-D__UVISION_VERSION="536" -D_RTE_ -D_RTE_ -D_SH33F2811 -DSH_USE_PRJ_CFG -DARM_MATH_ARMV8MML -DUSE_STD_LIBRARY -DRTE_MODULE_RCC -DRTE_MODULE_FLASH-o ./objects/sh33f2811_int.o -MD)
+I (..\Code\Common\SystemControl\CONFIG.H)(0x6A5DB17D)
+I (F:\MDK5\ARM\ARMCLANG\include\string.h)(0x603507D0)
+I (F:\MDK5\ARM\ARMCLANG\include\math.h)(0x603507CA)
+I (..\Code\Common\MotorLib\MotorCtrl_lib.h)(0x6A5DB17D)
+I (..\Code\Common\user\cfgapp.h)(0x6A5DB17D)
+I (..\Code\Common\SystemControl\standdefine.h)(0x6A5DB17D)
+I (..\Code\Common\SystemControl\DEFINE.H)(0x6A06C641)
+I (..\Code\Common\SystemControl\qmath.h)(0x6A5DB17D)
+I (F:\MDK5\Sinowealth\SH3xF2xx_DFP\2.5.0\Device\SH3xF2xx_SB0\Include\sh33f2811.h)(0x67723E96)
+I (RTE\_Target_1\RTE_Components.h)(0x6A5DCC8F)
+I (F:\MDK5\Sinowealth\SH3xF2xx_DFP\2.5.0\Device\SH3xF2xx_SB0\Include\sh3xf2xx_sb0.h)(0x683688DA)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm33.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armclang.h)(0x60D3E8E2)
+I (..\Code\SH3xF2xx\SH33F2811\CFG33F2811.h)(0x6A5DBED7)
+I (F:\MDK5\ARM\ARMCLANG\include\stdio.h)(0x603507D4)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_IQmath.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_lib.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_rcc.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_flash.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Common\SH32F2xx_Function.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\HFIEstimation.h)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\SmoEstimation.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\FluxWeaken.h)(0x6A06C641)
+I (..\Code\Common\MotorLib\HALL.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\Squartfunction.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\InitRPE.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\HallStudy.h)(0x6A06C641)
+I (F:\MDK5\ARM\ARMCLANG\include\stdlib.h)(0x603507D0)
+I (..\Code\SH3xF2xx\SH33F2811\sinodbg.h)(0x6A06C642)
+I (..\Code\Common\MotorControl\motornorm.h)(0x6A06C641)
+I (..\Code\Common\SystemControl\ErrorProcess.h)(0x6A5DB17D)
+I (..\Code\Common\SystemControl\SystemProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\StartupProcess.H)(0x6A06C641)
+I (..\Code\Common\MotorControl\AngleProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\VoltageProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\CurrentProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\SpeedProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\MotorControl.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\OverloadProtect.h)(0x6A06C641)
+I (..\Code\Common\SystemControl\TimeProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\SingleSensor.H)(0x6A06C641)
+I (..\Code\Common\user\FanProcess.h)(0x6A06C642)
+I (..\Code\Common\MotorControl\MaxEfficiency.h)(0x6A06C641)
+I (..\Code\Common\MotorIdentLib\MotorIdent.h)(0x6A5DB17D)
+F (..\Code\SH3xF2xx\SH33F2811\startup_sh33f2811_keil.s)(0x6A06C642)(--cpu=8-M.Main.dsp --fpu=FPv5-SP -g --pd "__MICROLIB SETA 1"-I.\RTE\_Target_1-IF:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include-IF:\MDK5\Sinowealth\SH3xF2xx_DFP\2.5.0\Device\SH3xF2xx_SB0\Include--pd "__UVISION_VERSION SETA 536"--pd "_RTE_ SETA 1"--pd "_RTE_ SETA 1"--pd "_SH33F2811 SETA 1"--list .\listings\startup_sh33f2811_keil.lst--xref -o .\objects\startup_sh33f2811_keil.o--depend .\objects\startup_sh33f2811_keil.d)
+F (..\Code\SH3xF2xx\Libraries\CMSIS\Device\Sinowealth\SH3xF2xx_sb0\Source\system_sh3xf2xx_sb0.c)(0x6A06C646)(-xc -std=c99 --target=arm-arm-none-eabi -march=armv8m.main+dsp -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -Os -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Code/SH3xF2xx/SH33F2811 -I ../Code/SH3xF2xx/Common -I ../Code/Common/MotorControl -I ../Code/Common/MotorLib -I ../Code/Common/SystemControl -I ../Code/Common/user -I ../Code/SH3xF2xx/Libraries/SH3xF2xx_sb0_StdPeriph_Driver/inc -I ../Code/Common/MotorIdentLib -I ../App/Bsp/KEY -I ../App/Bsp/LED -I ../App/Bsp/SYSTEM -I ../App/Bsp/JlinkRTT/RTT -I ../App/Bsp/Modbus-I./RTE/_Target_1-IF:/MDK5/ARM/CMSIS/5.8.0/CMSIS/Core/Include-IF:/MDK5/Sinowealth/SH3xF2xx_DFP/2.5.0/Device/SH3xF2xx_SB0/Include-D__UVISION_VERSION="536" -D_RTE_ -D_RTE_ -D_SH33F2811 -DSH_USE_PRJ_CFG -DARM_MATH_ARMV8MML -DUSE_STD_LIBRARY -DRTE_MODULE_RCC -DRTE_MODULE_FLASH-o ./objects/system_sh3xf2xx_sb0.o -MD)
+I (F:\MDK5\Sinowealth\SH3xF2xx_DFP\2.5.0\Device\SH3xF2xx_SB0\Include\system_sh3xf2xx_sb0.h)(0x60B47D18)
+I (RTE\_Target_1\RTE_Components.h)(0x6A5DCC8F)
+I (F:\MDK5\Sinowealth\SH3xF2xx_DFP\2.5.0\Device\SH3xF2xx_SB0\Include\sh33f2811.h)(0x67723E96)
+I (F:\MDK5\Sinowealth\SH3xF2xx_DFP\2.5.0\Device\SH3xF2xx_SB0\Include\sh3xf2xx_sb0.h)(0x683688DA)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm33.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armclang.h)(0x60D3E8E2)
+I (..\Code\SH3xF2xx\SH33F2811\CFG33F2811.h)(0x6A5DBED7)
+I (F:\MDK5\ARM\ARMCLANG\include\stdio.h)(0x603507D4)
+F (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\src\sh3xf2xx_sb0_IQmath.c)(0x6A06C645)(-xc -std=c99 --target=arm-arm-none-eabi -march=armv8m.main+dsp -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -Os -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Code/SH3xF2xx/SH33F2811 -I ../Code/SH3xF2xx/Common -I ../Code/Common/MotorControl -I ../Code/Common/MotorLib -I ../Code/Common/SystemControl -I ../Code/Common/user -I ../Code/SH3xF2xx/Libraries/SH3xF2xx_sb0_StdPeriph_Driver/inc -I ../Code/Common/MotorIdentLib -I ../App/Bsp/KEY -I ../App/Bsp/LED -I ../App/Bsp/SYSTEM -I ../App/Bsp/JlinkRTT/RTT -I ../App/Bsp/Modbus-I./RTE/_Target_1-IF:/MDK5/ARM/CMSIS/5.8.0/CMSIS/Core/Include-IF:/MDK5/Sinowealth/SH3xF2xx_DFP/2.5.0/Device/SH3xF2xx_SB0/Include-D__UVISION_VERSION="536" -D_RTE_ -D_RTE_ -D_SH33F2811 -DSH_USE_PRJ_CFG -DARM_MATH_ARMV8MML -DUSE_STD_LIBRARY -DRTE_MODULE_RCC -DRTE_MODULE_FLASH-o ./objects/sh3xf2xx_sb0_iqmath.o -MD)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_IQmath.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_lib.h)(0x6A06C645)
+I (RTE\_Target_1\RTE_Components.h)(0x6A5DCC8F)
+I (F:\MDK5\Sinowealth\SH3xF2xx_DFP\2.5.0\Device\SH3xF2xx_SB0\Include\sh33f2811.h)(0x67723E96)
+I (F:\MDK5\Sinowealth\SH3xF2xx_DFP\2.5.0\Device\SH3xF2xx_SB0\Include\sh3xf2xx_sb0.h)(0x683688DA)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm33.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armclang.h)(0x60D3E8E2)
+I (..\Code\SH3xF2xx\SH33F2811\CFG33F2811.h)(0x6A5DBED7)
+I (F:\MDK5\ARM\ARMCLANG\include\stdio.h)(0x603507D4)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_rcc.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_flash.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_macp.h)(0x6A06C645)
+I (F:\MDK5\ARM\ARMCLANG\include\math.h)(0x603507CA)
+F (..\Code\SH3xF2xx\Libraries\SH3xF2xx_SB0_StdPeriph_Driver\src\sh3xf2xx_sb0_flash.c)(0x6A06C645)(-xc -std=c99 --target=arm-arm-none-eabi -march=armv8m.main+dsp -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -Os -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Code/SH3xF2xx/SH33F2811 -I ../Code/SH3xF2xx/Common -I ../Code/Common/MotorControl -I ../Code/Common/MotorLib -I ../Code/Common/SystemControl -I ../Code/Common/user -I ../Code/SH3xF2xx/Libraries/SH3xF2xx_sb0_StdPeriph_Driver/inc -I ../Code/Common/MotorIdentLib -I ../App/Bsp/KEY -I ../App/Bsp/LED -I ../App/Bsp/SYSTEM -I ../App/Bsp/JlinkRTT/RTT -I ../App/Bsp/Modbus-I./RTE/_Target_1-IF:/MDK5/ARM/CMSIS/5.8.0/CMSIS/Core/Include-IF:/MDK5/Sinowealth/SH3xF2xx_DFP/2.5.0/Device/SH3xF2xx_SB0/Include-D__UVISION_VERSION="536" -D_RTE_ -D_RTE_ -D_SH33F2811 -DSH_USE_PRJ_CFG -DARM_MATH_ARMV8MML -DUSE_STD_LIBRARY -DRTE_MODULE_RCC -DRTE_MODULE_FLASH-o ./objects/sh3xf2xx_sb0_flash.o -MD)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_flash.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_lib.h)(0x6A06C645)
+I (RTE\_Target_1\RTE_Components.h)(0x6A5DCC8F)
+I (F:\MDK5\Sinowealth\SH3xF2xx_DFP\2.5.0\Device\SH3xF2xx_SB0\Include\sh33f2811.h)(0x67723E96)
+I (F:\MDK5\Sinowealth\SH3xF2xx_DFP\2.5.0\Device\SH3xF2xx_SB0\Include\sh3xf2xx_sb0.h)(0x683688DA)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm33.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armclang.h)(0x60D3E8E2)
+I (..\Code\SH3xF2xx\SH33F2811\CFG33F2811.h)(0x6A5DBED7)
+I (F:\MDK5\ARM\ARMCLANG\include\stdio.h)(0x603507D4)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_rcc.h)(0x6A06C645)
+F (..\Code\SH3xF2xx\Libraries\SH3xF2xx_SB0_StdPeriph_Driver\src\sh3xf2xx_sb0_rcc.c)(0x6A06C645)(-xc -std=c99 --target=arm-arm-none-eabi -march=armv8m.main+dsp -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -Os -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Code/SH3xF2xx/SH33F2811 -I ../Code/SH3xF2xx/Common -I ../Code/Common/MotorControl -I ../Code/Common/MotorLib -I ../Code/Common/SystemControl -I ../Code/Common/user -I ../Code/SH3xF2xx/Libraries/SH3xF2xx_sb0_StdPeriph_Driver/inc -I ../Code/Common/MotorIdentLib -I ../App/Bsp/KEY -I ../App/Bsp/LED -I ../App/Bsp/SYSTEM -I ../App/Bsp/JlinkRTT/RTT -I ../App/Bsp/Modbus-I./RTE/_Target_1-IF:/MDK5/ARM/CMSIS/5.8.0/CMSIS/Core/Include-IF:/MDK5/Sinowealth/SH3xF2xx_DFP/2.5.0/Device/SH3xF2xx_SB0/Include-D__UVISION_VERSION="536" -D_RTE_ -D_RTE_ -D_SH33F2811 -DSH_USE_PRJ_CFG -DARM_MATH_ARMV8MML -DUSE_STD_LIBRARY -DRTE_MODULE_RCC -DRTE_MODULE_FLASH-o ./objects/sh3xf2xx_sb0_rcc.o -MD)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_rcc.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_lib.h)(0x6A06C645)
+I (RTE\_Target_1\RTE_Components.h)(0x6A5DCC8F)
+I (F:\MDK5\Sinowealth\SH3xF2xx_DFP\2.5.0\Device\SH3xF2xx_SB0\Include\sh33f2811.h)(0x67723E96)
+I (F:\MDK5\Sinowealth\SH3xF2xx_DFP\2.5.0\Device\SH3xF2xx_SB0\Include\sh3xf2xx_sb0.h)(0x683688DA)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm33.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armclang.h)(0x60D3E8E2)
+I (..\Code\SH3xF2xx\SH33F2811\CFG33F2811.h)(0x6A5DBED7)
+I (F:\MDK5\ARM\ARMCLANG\include\stdio.h)(0x603507D4)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_flash.h)(0x6A06C645)
+F (..\Code\SH3xF2xx\Libraries\SH3xF2xx_SB0_StdPeriph_Driver\src\sh3xf2xx_sb0_gpio.c)(0x6A06C645)(-xc -std=c99 --target=arm-arm-none-eabi -march=armv8m.main+dsp -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -Os -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Code/SH3xF2xx/SH33F2811 -I ../Code/SH3xF2xx/Common -I ../Code/Common/MotorControl -I ../Code/Common/MotorLib -I ../Code/Common/SystemControl -I ../Code/Common/user -I ../Code/SH3xF2xx/Libraries/SH3xF2xx_sb0_StdPeriph_Driver/inc -I ../Code/Common/MotorIdentLib -I ../App/Bsp/KEY -I ../App/Bsp/LED -I ../App/Bsp/SYSTEM -I ../App/Bsp/JlinkRTT/RTT -I ../App/Bsp/Modbus-I./RTE/_Target_1-IF:/MDK5/ARM/CMSIS/5.8.0/CMSIS/Core/Include-IF:/MDK5/Sinowealth/SH3xF2xx_DFP/2.5.0/Device/SH3xF2xx_SB0/Include-D__UVISION_VERSION="536" -D_RTE_ -D_RTE_ -D_SH33F2811 -DSH_USE_PRJ_CFG -DARM_MATH_ARMV8MML -DUSE_STD_LIBRARY -DRTE_MODULE_RCC -DRTE_MODULE_FLASH-o ./objects/sh3xf2xx_sb0_gpio.o -MD)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_gpio.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_lib.h)(0x6A06C645)
+I (RTE\_Target_1\RTE_Components.h)(0x6A5DCC8F)
+I (F:\MDK5\Sinowealth\SH3xF2xx_DFP\2.5.0\Device\SH3xF2xx_SB0\Include\sh33f2811.h)(0x67723E96)
+I (F:\MDK5\Sinowealth\SH3xF2xx_DFP\2.5.0\Device\SH3xF2xx_SB0\Include\sh3xf2xx_sb0.h)(0x683688DA)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm33.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armclang.h)(0x60D3E8E2)
+I (..\Code\SH3xF2xx\SH33F2811\CFG33F2811.h)(0x6A5DBED7)
+I (F:\MDK5\ARM\ARMCLANG\include\stdio.h)(0x603507D4)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_rcc.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_flash.h)(0x6A06C645)
+F (..\Code\SH3xF2xx\Libraries\SH3xF2xx_SB0_StdPeriph_Driver\src\sh3xf2xx_sb0_adc.c)(0x6A06C645)(-xc -std=c99 --target=arm-arm-none-eabi -march=armv8m.main+dsp -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -Os -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Code/SH3xF2xx/SH33F2811 -I ../Code/SH3xF2xx/Common -I ../Code/Common/MotorControl -I ../Code/Common/MotorLib -I ../Code/Common/SystemControl -I ../Code/Common/user -I ../Code/SH3xF2xx/Libraries/SH3xF2xx_sb0_StdPeriph_Driver/inc -I ../Code/Common/MotorIdentLib -I ../App/Bsp/KEY -I ../App/Bsp/LED -I ../App/Bsp/SYSTEM -I ../App/Bsp/JlinkRTT/RTT -I ../App/Bsp/Modbus-I./RTE/_Target_1-IF:/MDK5/ARM/CMSIS/5.8.0/CMSIS/Core/Include-IF:/MDK5/Sinowealth/SH3xF2xx_DFP/2.5.0/Device/SH3xF2xx_SB0/Include-D__UVISION_VERSION="536" -D_RTE_ -D_RTE_ -D_SH33F2811 -DSH_USE_PRJ_CFG -DARM_MATH_ARMV8MML -DUSE_STD_LIBRARY -DRTE_MODULE_RCC -DRTE_MODULE_FLASH-o ./objects/sh3xf2xx_sb0_adc.o -MD)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_adc.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_lib.h)(0x6A06C645)
+I (RTE\_Target_1\RTE_Components.h)(0x6A5DCC8F)
+I (F:\MDK5\Sinowealth\SH3xF2xx_DFP\2.5.0\Device\SH3xF2xx_SB0\Include\sh33f2811.h)(0x67723E96)
+I (F:\MDK5\Sinowealth\SH3xF2xx_DFP\2.5.0\Device\SH3xF2xx_SB0\Include\sh3xf2xx_sb0.h)(0x683688DA)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm33.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armclang.h)(0x60D3E8E2)
+I (..\Code\SH3xF2xx\SH33F2811\CFG33F2811.h)(0x6A5DBED7)
+I (F:\MDK5\ARM\ARMCLANG\include\stdio.h)(0x603507D4)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_rcc.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_flash.h)(0x6A06C645)
+F (..\Code\SH3xF2xx\Libraries\SH3xF2xx_SB0_StdPeriph_Driver\src\sh3xf2xx_sb0_uart.c)(0x6A06C645)(-xc -std=c99 --target=arm-arm-none-eabi -march=armv8m.main+dsp -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -Os -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Code/SH3xF2xx/SH33F2811 -I ../Code/SH3xF2xx/Common -I ../Code/Common/MotorControl -I ../Code/Common/MotorLib -I ../Code/Common/SystemControl -I ../Code/Common/user -I ../Code/SH3xF2xx/Libraries/SH3xF2xx_sb0_StdPeriph_Driver/inc -I ../Code/Common/MotorIdentLib -I ../App/Bsp/KEY -I ../App/Bsp/LED -I ../App/Bsp/SYSTEM -I ../App/Bsp/JlinkRTT/RTT -I ../App/Bsp/Modbus-I./RTE/_Target_1-IF:/MDK5/ARM/CMSIS/5.8.0/CMSIS/Core/Include-IF:/MDK5/Sinowealth/SH3xF2xx_DFP/2.5.0/Device/SH3xF2xx_SB0/Include-D__UVISION_VERSION="536" -D_RTE_ -D_RTE_ -D_SH33F2811 -DSH_USE_PRJ_CFG -DARM_MATH_ARMV8MML -DUSE_STD_LIBRARY -DRTE_MODULE_RCC -DRTE_MODULE_FLASH-o ./objects/sh3xf2xx_sb0_uart.o -MD)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_uart.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_lib.h)(0x6A06C645)
+I (RTE\_Target_1\RTE_Components.h)(0x6A5DCC8F)
+I (F:\MDK5\Sinowealth\SH3xF2xx_DFP\2.5.0\Device\SH3xF2xx_SB0\Include\sh33f2811.h)(0x67723E96)
+I (F:\MDK5\Sinowealth\SH3xF2xx_DFP\2.5.0\Device\SH3xF2xx_SB0\Include\sh3xf2xx_sb0.h)(0x683688DA)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm33.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armclang.h)(0x60D3E8E2)
+I (..\Code\SH3xF2xx\SH33F2811\CFG33F2811.h)(0x6A5DBED7)
+I (F:\MDK5\ARM\ARMCLANG\include\stdio.h)(0x603507D4)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_rcc.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_flash.h)(0x6A06C645)
+F (..\Code\SH3xF2xx\Libraries\SH3xF2xx_SB0_StdPeriph_Driver\src\sh3xf2xx_sb0_wwdt.c)(0x6A06C645)(-xc -std=c99 --target=arm-arm-none-eabi -march=armv8m.main+dsp -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -Os -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Code/SH3xF2xx/SH33F2811 -I ../Code/SH3xF2xx/Common -I ../Code/Common/MotorControl -I ../Code/Common/MotorLib -I ../Code/Common/SystemControl -I ../Code/Common/user -I ../Code/SH3xF2xx/Libraries/SH3xF2xx_sb0_StdPeriph_Driver/inc -I ../Code/Common/MotorIdentLib -I ../App/Bsp/KEY -I ../App/Bsp/LED -I ../App/Bsp/SYSTEM -I ../App/Bsp/JlinkRTT/RTT -I ../App/Bsp/Modbus-I./RTE/_Target_1-IF:/MDK5/ARM/CMSIS/5.8.0/CMSIS/Core/Include-IF:/MDK5/Sinowealth/SH3xF2xx_DFP/2.5.0/Device/SH3xF2xx_SB0/Include-D__UVISION_VERSION="536" -D_RTE_ -D_RTE_ -D_SH33F2811 -DSH_USE_PRJ_CFG -DARM_MATH_ARMV8MML -DUSE_STD_LIBRARY -DRTE_MODULE_RCC -DRTE_MODULE_FLASH-o ./objects/sh3xf2xx_sb0_wwdt.o -MD)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_wwdt.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_lib.h)(0x6A06C645)
+I (RTE\_Target_1\RTE_Components.h)(0x6A5DCC8F)
+I (F:\MDK5\Sinowealth\SH3xF2xx_DFP\2.5.0\Device\SH3xF2xx_SB0\Include\sh33f2811.h)(0x67723E96)
+I (F:\MDK5\Sinowealth\SH3xF2xx_DFP\2.5.0\Device\SH3xF2xx_SB0\Include\sh3xf2xx_sb0.h)(0x683688DA)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm33.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armclang.h)(0x60D3E8E2)
+I (..\Code\SH3xF2xx\SH33F2811\CFG33F2811.h)(0x6A5DBED7)
+I (F:\MDK5\ARM\ARMCLANG\include\stdio.h)(0x603507D4)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_rcc.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_flash.h)(0x6A06C645)
+F (..\Code\SH3xF2xx\Libraries\SH3xF2xx_SB0_StdPeriph_Driver\src\sh3xf2xx_sb0_iwdt.c)(0x6A06C645)(-xc -std=c99 --target=arm-arm-none-eabi -march=armv8m.main+dsp -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -Os -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Code/SH3xF2xx/SH33F2811 -I ../Code/SH3xF2xx/Common -I ../Code/Common/MotorControl -I ../Code/Common/MotorLib -I ../Code/Common/SystemControl -I ../Code/Common/user -I ../Code/SH3xF2xx/Libraries/SH3xF2xx_sb0_StdPeriph_Driver/inc -I ../Code/Common/MotorIdentLib -I ../App/Bsp/KEY -I ../App/Bsp/LED -I ../App/Bsp/SYSTEM -I ../App/Bsp/JlinkRTT/RTT -I ../App/Bsp/Modbus-I./RTE/_Target_1-IF:/MDK5/ARM/CMSIS/5.8.0/CMSIS/Core/Include-IF:/MDK5/Sinowealth/SH3xF2xx_DFP/2.5.0/Device/SH3xF2xx_SB0/Include-D__UVISION_VERSION="536" -D_RTE_ -D_RTE_ -D_SH33F2811 -DSH_USE_PRJ_CFG -DARM_MATH_ARMV8MML -DUSE_STD_LIBRARY -DRTE_MODULE_RCC -DRTE_MODULE_FLASH-o ./objects/sh3xf2xx_sb0_iwdt.o -MD)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_iwdt.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_lib.h)(0x6A06C645)
+I (RTE\_Target_1\RTE_Components.h)(0x6A5DCC8F)
+I (F:\MDK5\Sinowealth\SH3xF2xx_DFP\2.5.0\Device\SH3xF2xx_SB0\Include\sh33f2811.h)(0x67723E96)
+I (F:\MDK5\Sinowealth\SH3xF2xx_DFP\2.5.0\Device\SH3xF2xx_SB0\Include\sh3xf2xx_sb0.h)(0x683688DA)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm33.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armclang.h)(0x60D3E8E2)
+I (..\Code\SH3xF2xx\SH33F2811\CFG33F2811.h)(0x6A5DBED7)
+I (F:\MDK5\ARM\ARMCLANG\include\stdio.h)(0x603507D4)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_rcc.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_flash.h)(0x6A06C645)
+F (..\Code\Common\MotorIdentLib\MotorIdent_Func.c)(0x6A5DB17D)(-xc -std=c99 --target=arm-arm-none-eabi -march=armv8m.main+dsp -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -Os -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Code/SH3xF2xx/SH33F2811 -I ../Code/SH3xF2xx/Common -I ../Code/Common/MotorControl -I ../Code/Common/MotorLib -I ../Code/Common/SystemControl -I ../Code/Common/user -I ../Code/SH3xF2xx/Libraries/SH3xF2xx_sb0_StdPeriph_Driver/inc -I ../Code/Common/MotorIdentLib -I ../App/Bsp/KEY -I ../App/Bsp/LED -I ../App/Bsp/SYSTEM -I ../App/Bsp/JlinkRTT/RTT -I ../App/Bsp/Modbus-I./RTE/_Target_1-IF:/MDK5/ARM/CMSIS/5.8.0/CMSIS/Core/Include-IF:/MDK5/Sinowealth/SH3xF2xx_DFP/2.5.0/Device/SH3xF2xx_SB0/Include-D__UVISION_VERSION="536" -D_RTE_ -D_RTE_ -D_SH33F2811 -DSH_USE_PRJ_CFG -DARM_MATH_ARMV8MML -DUSE_STD_LIBRARY -DRTE_MODULE_RCC -DRTE_MODULE_FLASH-o ./objects/motorident_func.o -MD)
+I (..\Code\Common\SystemControl\CONFIG.H)(0x6A5DB17D)
+I (F:\MDK5\ARM\ARMCLANG\include\string.h)(0x603507D0)
+I (F:\MDK5\ARM\ARMCLANG\include\math.h)(0x603507CA)
+I (..\Code\Common\MotorLib\MotorCtrl_lib.h)(0x6A5DB17D)
+I (..\Code\Common\user\cfgapp.h)(0x6A5DB17D)
+I (..\Code\Common\SystemControl\standdefine.h)(0x6A5DB17D)
+I (..\Code\Common\SystemControl\DEFINE.H)(0x6A06C641)
+I (..\Code\Common\SystemControl\qmath.h)(0x6A5DB17D)
+I (F:\MDK5\Sinowealth\SH3xF2xx_DFP\2.5.0\Device\SH3xF2xx_SB0\Include\sh33f2811.h)(0x67723E96)
+I (RTE\_Target_1\RTE_Components.h)(0x6A5DCC8F)
+I (F:\MDK5\Sinowealth\SH3xF2xx_DFP\2.5.0\Device\SH3xF2xx_SB0\Include\sh3xf2xx_sb0.h)(0x683688DA)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm33.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armclang.h)(0x60D3E8E2)
+I (..\Code\SH3xF2xx\SH33F2811\CFG33F2811.h)(0x6A5DBED7)
+I (F:\MDK5\ARM\ARMCLANG\include\stdio.h)(0x603507D4)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_IQmath.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_lib.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_rcc.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_flash.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Common\SH32F2xx_Function.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\HFIEstimation.h)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\SmoEstimation.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\FluxWeaken.h)(0x6A06C641)
+I (..\Code\Common\MotorLib\HALL.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\Squartfunction.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\InitRPE.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\HallStudy.h)(0x6A06C641)
+I (F:\MDK5\ARM\ARMCLANG\include\stdlib.h)(0x603507D0)
+I (..\Code\SH3xF2xx\SH33F2811\sinodbg.h)(0x6A06C642)
+I (..\Code\Common\MotorControl\motornorm.h)(0x6A06C641)
+I (..\Code\Common\SystemControl\ErrorProcess.h)(0x6A5DB17D)
+I (..\Code\Common\SystemControl\SystemProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\StartupProcess.H)(0x6A06C641)
+I (..\Code\Common\MotorControl\AngleProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\VoltageProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\CurrentProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\SpeedProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\MotorControl.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\OverloadProtect.h)(0x6A06C641)
+I (..\Code\Common\SystemControl\TimeProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\SingleSensor.H)(0x6A06C641)
+I (..\Code\Common\user\FanProcess.h)(0x6A06C642)
+I (..\Code\Common\MotorControl\MaxEfficiency.h)(0x6A06C641)
+I (..\Code\Common\MotorIdentLib\MotorIdent.h)(0x6A5DB17D)
+F (..\Code\Common\MotorIdentLib\MotorIdent_ISR.c)(0x6A5DB17D)(-xc -std=c99 --target=arm-arm-none-eabi -march=armv8m.main+dsp -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -Os -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Code/SH3xF2xx/SH33F2811 -I ../Code/SH3xF2xx/Common -I ../Code/Common/MotorControl -I ../Code/Common/MotorLib -I ../Code/Common/SystemControl -I ../Code/Common/user -I ../Code/SH3xF2xx/Libraries/SH3xF2xx_sb0_StdPeriph_Driver/inc -I ../Code/Common/MotorIdentLib -I ../App/Bsp/KEY -I ../App/Bsp/LED -I ../App/Bsp/SYSTEM -I ../App/Bsp/JlinkRTT/RTT -I ../App/Bsp/Modbus-I./RTE/_Target_1-IF:/MDK5/ARM/CMSIS/5.8.0/CMSIS/Core/Include-IF:/MDK5/Sinowealth/SH3xF2xx_DFP/2.5.0/Device/SH3xF2xx_SB0/Include-D__UVISION_VERSION="536" -D_RTE_ -D_RTE_ -D_SH33F2811 -DSH_USE_PRJ_CFG -DARM_MATH_ARMV8MML -DUSE_STD_LIBRARY -DRTE_MODULE_RCC -DRTE_MODULE_FLASH-o ./objects/motorident_isr.o -MD)
+I (..\Code\Common\SystemControl\CONFIG.H)(0x6A5DB17D)
+I (F:\MDK5\ARM\ARMCLANG\include\string.h)(0x603507D0)
+I (F:\MDK5\ARM\ARMCLANG\include\math.h)(0x603507CA)
+I (..\Code\Common\MotorLib\MotorCtrl_lib.h)(0x6A5DB17D)
+I (..\Code\Common\user\cfgapp.h)(0x6A5DB17D)
+I (..\Code\Common\SystemControl\standdefine.h)(0x6A5DB17D)
+I (..\Code\Common\SystemControl\DEFINE.H)(0x6A06C641)
+I (..\Code\Common\SystemControl\qmath.h)(0x6A5DB17D)
+I (F:\MDK5\Sinowealth\SH3xF2xx_DFP\2.5.0\Device\SH3xF2xx_SB0\Include\sh33f2811.h)(0x67723E96)
+I (RTE\_Target_1\RTE_Components.h)(0x6A5DCC8F)
+I (F:\MDK5\Sinowealth\SH3xF2xx_DFP\2.5.0\Device\SH3xF2xx_SB0\Include\sh3xf2xx_sb0.h)(0x683688DA)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm33.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armclang.h)(0x60D3E8E2)
+I (..\Code\SH3xF2xx\SH33F2811\CFG33F2811.h)(0x6A5DBED7)
+I (F:\MDK5\ARM\ARMCLANG\include\stdio.h)(0x603507D4)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_IQmath.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_lib.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_rcc.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_flash.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Common\SH32F2xx_Function.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\HFIEstimation.h)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\SmoEstimation.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\FluxWeaken.h)(0x6A06C641)
+I (..\Code\Common\MotorLib\HALL.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\Squartfunction.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\InitRPE.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\HallStudy.h)(0x6A06C641)
+I (F:\MDK5\ARM\ARMCLANG\include\stdlib.h)(0x603507D0)
+I (..\Code\SH3xF2xx\SH33F2811\sinodbg.h)(0x6A06C642)
+I (..\Code\Common\MotorControl\motornorm.h)(0x6A06C641)
+I (..\Code\Common\SystemControl\ErrorProcess.h)(0x6A5DB17D)
+I (..\Code\Common\SystemControl\SystemProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\StartupProcess.H)(0x6A06C641)
+I (..\Code\Common\MotorControl\AngleProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\VoltageProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\CurrentProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\SpeedProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\MotorControl.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\OverloadProtect.h)(0x6A06C641)
+I (..\Code\Common\SystemControl\TimeProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\SingleSensor.H)(0x6A06C641)
+I (..\Code\Common\user\FanProcess.h)(0x6A06C642)
+I (..\Code\Common\MotorControl\MaxEfficiency.h)(0x6A06C641)
+I (..\Code\Common\MotorIdentLib\MotorIdent.h)(0x6A5DB17D)
+F (..\Code\Common\MotorIdentLib\MotorIdent_Main.c)(0x6A06C641)(-xc -std=c99 --target=arm-arm-none-eabi -march=armv8m.main+dsp -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -Os -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Code/SH3xF2xx/SH33F2811 -I ../Code/SH3xF2xx/Common -I ../Code/Common/MotorControl -I ../Code/Common/MotorLib -I ../Code/Common/SystemControl -I ../Code/Common/user -I ../Code/SH3xF2xx/Libraries/SH3xF2xx_sb0_StdPeriph_Driver/inc -I ../Code/Common/MotorIdentLib -I ../App/Bsp/KEY -I ../App/Bsp/LED -I ../App/Bsp/SYSTEM -I ../App/Bsp/JlinkRTT/RTT -I ../App/Bsp/Modbus-I./RTE/_Target_1-IF:/MDK5/ARM/CMSIS/5.8.0/CMSIS/Core/Include-IF:/MDK5/Sinowealth/SH3xF2xx_DFP/2.5.0/Device/SH3xF2xx_SB0/Include-D__UVISION_VERSION="536" -D_RTE_ -D_RTE_ -D_SH33F2811 -DSH_USE_PRJ_CFG -DARM_MATH_ARMV8MML -DUSE_STD_LIBRARY -DRTE_MODULE_RCC -DRTE_MODULE_FLASH-o ./objects/motorident_main.o -MD)
+I (..\Code\Common\SystemControl\CONFIG.H)(0x6A5DB17D)
+I (F:\MDK5\ARM\ARMCLANG\include\string.h)(0x603507D0)
+I (F:\MDK5\ARM\ARMCLANG\include\math.h)(0x603507CA)
+I (..\Code\Common\MotorLib\MotorCtrl_lib.h)(0x6A5DB17D)
+I (..\Code\Common\user\cfgapp.h)(0x6A5DB17D)
+I (..\Code\Common\SystemControl\standdefine.h)(0x6A5DB17D)
+I (..\Code\Common\SystemControl\DEFINE.H)(0x6A06C641)
+I (..\Code\Common\SystemControl\qmath.h)(0x6A5DB17D)
+I (F:\MDK5\Sinowealth\SH3xF2xx_DFP\2.5.0\Device\SH3xF2xx_SB0\Include\sh33f2811.h)(0x67723E96)
+I (RTE\_Target_1\RTE_Components.h)(0x6A5DCC8F)
+I (F:\MDK5\Sinowealth\SH3xF2xx_DFP\2.5.0\Device\SH3xF2xx_SB0\Include\sh3xf2xx_sb0.h)(0x683688DA)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm33.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armclang.h)(0x60D3E8E2)
+I (..\Code\SH3xF2xx\SH33F2811\CFG33F2811.h)(0x6A5DBED7)
+I (F:\MDK5\ARM\ARMCLANG\include\stdio.h)(0x603507D4)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_IQmath.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_lib.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_rcc.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_flash.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Common\SH32F2xx_Function.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\HFIEstimation.h)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\SmoEstimation.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\FluxWeaken.h)(0x6A06C641)
+I (..\Code\Common\MotorLib\HALL.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\Squartfunction.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\InitRPE.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\HallStudy.h)(0x6A06C641)
+I (F:\MDK5\ARM\ARMCLANG\include\stdlib.h)(0x603507D0)
+I (..\Code\SH3xF2xx\SH33F2811\sinodbg.h)(0x6A06C642)
+I (..\Code\Common\MotorControl\motornorm.h)(0x6A06C641)
+I (..\Code\Common\SystemControl\ErrorProcess.h)(0x6A5DB17D)
+I (..\Code\Common\SystemControl\SystemProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\StartupProcess.H)(0x6A06C641)
+I (..\Code\Common\MotorControl\AngleProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\VoltageProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\CurrentProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\SpeedProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\MotorControl.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\OverloadProtect.h)(0x6A06C641)
+I (..\Code\Common\SystemControl\TimeProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\SingleSensor.H)(0x6A06C641)
+I (..\Code\Common\user\FanProcess.h)(0x6A06C642)
+I (..\Code\Common\MotorControl\MaxEfficiency.h)(0x6A06C641)
+I (..\Code\Common\MotorIdentLib\MotorIdent.h)(0x6A5DB17D)
+F (..\Code\Common\MotorIdentLib\MotorIdent_Var.c)(0x6A5DB17D)(-xc -std=c99 --target=arm-arm-none-eabi -march=armv8m.main+dsp -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -Os -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Code/SH3xF2xx/SH33F2811 -I ../Code/SH3xF2xx/Common -I ../Code/Common/MotorControl -I ../Code/Common/MotorLib -I ../Code/Common/SystemControl -I ../Code/Common/user -I ../Code/SH3xF2xx/Libraries/SH3xF2xx_sb0_StdPeriph_Driver/inc -I ../Code/Common/MotorIdentLib -I ../App/Bsp/KEY -I ../App/Bsp/LED -I ../App/Bsp/SYSTEM -I ../App/Bsp/JlinkRTT/RTT -I ../App/Bsp/Modbus-I./RTE/_Target_1-IF:/MDK5/ARM/CMSIS/5.8.0/CMSIS/Core/Include-IF:/MDK5/Sinowealth/SH3xF2xx_DFP/2.5.0/Device/SH3xF2xx_SB0/Include-D__UVISION_VERSION="536" -D_RTE_ -D_RTE_ -D_SH33F2811 -DSH_USE_PRJ_CFG -DARM_MATH_ARMV8MML -DUSE_STD_LIBRARY -DRTE_MODULE_RCC -DRTE_MODULE_FLASH-o ./objects/motorident_var.o -MD)
+I (..\Code\Common\SystemControl\CONFIG.H)(0x6A5DB17D)
+I (F:\MDK5\ARM\ARMCLANG\include\string.h)(0x603507D0)
+I (F:\MDK5\ARM\ARMCLANG\include\math.h)(0x603507CA)
+I (..\Code\Common\MotorLib\MotorCtrl_lib.h)(0x6A5DB17D)
+I (..\Code\Common\user\cfgapp.h)(0x6A5DB17D)
+I (..\Code\Common\SystemControl\standdefine.h)(0x6A5DB17D)
+I (..\Code\Common\SystemControl\DEFINE.H)(0x6A06C641)
+I (..\Code\Common\SystemControl\qmath.h)(0x6A5DB17D)
+I (F:\MDK5\Sinowealth\SH3xF2xx_DFP\2.5.0\Device\SH3xF2xx_SB0\Include\sh33f2811.h)(0x67723E96)
+I (RTE\_Target_1\RTE_Components.h)(0x6A5DCC8F)
+I (F:\MDK5\Sinowealth\SH3xF2xx_DFP\2.5.0\Device\SH3xF2xx_SB0\Include\sh3xf2xx_sb0.h)(0x683688DA)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm33.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armclang.h)(0x60D3E8E2)
+I (..\Code\SH3xF2xx\SH33F2811\CFG33F2811.h)(0x6A5DBED7)
+I (F:\MDK5\ARM\ARMCLANG\include\stdio.h)(0x603507D4)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_IQmath.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_lib.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_rcc.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_flash.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Common\SH32F2xx_Function.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\HFIEstimation.h)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\SmoEstimation.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\FluxWeaken.h)(0x6A06C641)
+I (..\Code\Common\MotorLib\HALL.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\Squartfunction.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\InitRPE.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\HallStudy.h)(0x6A06C641)
+I (F:\MDK5\ARM\ARMCLANG\include\stdlib.h)(0x603507D0)
+I (..\Code\SH3xF2xx\SH33F2811\sinodbg.h)(0x6A06C642)
+I (..\Code\Common\MotorControl\motornorm.h)(0x6A06C641)
+I (..\Code\Common\SystemControl\ErrorProcess.h)(0x6A5DB17D)
+I (..\Code\Common\SystemControl\SystemProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\StartupProcess.H)(0x6A06C641)
+I (..\Code\Common\MotorControl\AngleProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\VoltageProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\CurrentProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\SpeedProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\MotorControl.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\OverloadProtect.h)(0x6A06C641)
+I (..\Code\Common\SystemControl\TimeProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\SingleSensor.H)(0x6A06C641)
+I (..\Code\Common\user\FanProcess.h)(0x6A06C642)
+I (..\Code\Common\MotorControl\MaxEfficiency.h)(0x6A06C641)
+I (..\Code\Common\MotorIdentLib\MotorIdent.h)(0x6A5DB17D)
+F (..\Code\Common\MotorIdentLib\mpilib_sh3xf260x.lib)(0x6A06C641)()
+F (..\App\Bsp\KEY\key_port.c)(0x6A5DB715)(-xc -std=c99 --target=arm-arm-none-eabi -march=armv8m.main+dsp -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -Os -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Code/SH3xF2xx/SH33F2811 -I ../Code/SH3xF2xx/Common -I ../Code/Common/MotorControl -I ../Code/Common/MotorLib -I ../Code/Common/SystemControl -I ../Code/Common/user -I ../Code/SH3xF2xx/Libraries/SH3xF2xx_sb0_StdPeriph_Driver/inc -I ../Code/Common/MotorIdentLib -I ../App/Bsp/KEY -I ../App/Bsp/LED -I ../App/Bsp/SYSTEM -I ../App/Bsp/JlinkRTT/RTT -I ../App/Bsp/Modbus-I./RTE/_Target_1-IF:/MDK5/ARM/CMSIS/5.8.0/CMSIS/Core/Include-IF:/MDK5/Sinowealth/SH3xF2xx_DFP/2.5.0/Device/SH3xF2xx_SB0/Include-D__UVISION_VERSION="536" -D_RTE_ -D_RTE_ -D_SH33F2811 -DSH_USE_PRJ_CFG -DARM_MATH_ARMV8MML -DUSE_STD_LIBRARY -DRTE_MODULE_RCC -DRTE_MODULE_FLASH-o ./objects/key_port.o -MD)
+I (..\App\Bsp\KEY\key_port.h)(0x6A5DB6F6)
+I (F:\MDK5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_rcc.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_lib.h)(0x6A06C645)
+I (RTE\_Target_1\RTE_Components.h)(0x6A5DCC8F)
+I (F:\MDK5\Sinowealth\SH3xF2xx_DFP\2.5.0\Device\SH3xF2xx_SB0\Include\sh33f2811.h)(0x67723E96)
+I (F:\MDK5\Sinowealth\SH3xF2xx_DFP\2.5.0\Device\SH3xF2xx_SB0\Include\sh3xf2xx_sb0.h)(0x683688DA)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm33.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armclang.h)(0x60D3E8E2)
+I (..\Code\SH3xF2xx\SH33F2811\CFG33F2811.h)(0x6A5DBED7)
+I (F:\MDK5\ARM\ARMCLANG\include\stdio.h)(0x603507D4)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_flash.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_gpio.h)(0x6A06C645)
+F (..\App\Bsp\LED\led_port.c)(0x6A5DBC58)(-xc -std=c99 --target=arm-arm-none-eabi -march=armv8m.main+dsp -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -Os -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Code/SH3xF2xx/SH33F2811 -I ../Code/SH3xF2xx/Common -I ../Code/Common/MotorControl -I ../Code/Common/MotorLib -I ../Code/Common/SystemControl -I ../Code/Common/user -I ../Code/SH3xF2xx/Libraries/SH3xF2xx_sb0_StdPeriph_Driver/inc -I ../Code/Common/MotorIdentLib -I ../App/Bsp/KEY -I ../App/Bsp/LED -I ../App/Bsp/SYSTEM -I ../App/Bsp/JlinkRTT/RTT -I ../App/Bsp/Modbus-I./RTE/_Target_1-IF:/MDK5/ARM/CMSIS/5.8.0/CMSIS/Core/Include-IF:/MDK5/Sinowealth/SH3xF2xx_DFP/2.5.0/Device/SH3xF2xx_SB0/Include-D__UVISION_VERSION="536" -D_RTE_ -D_RTE_ -D_SH33F2811 -DSH_USE_PRJ_CFG -DARM_MATH_ARMV8MML -DUSE_STD_LIBRARY -DRTE_MODULE_RCC -DRTE_MODULE_FLASH-o ./objects/led_port.o -MD)
+I (..\App\Bsp\LED\led_port.h)(0x6A5DB722)
+I (F:\MDK5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_rcc.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_lib.h)(0x6A06C645)
+I (RTE\_Target_1\RTE_Components.h)(0x6A5DCC8F)
+I (F:\MDK5\Sinowealth\SH3xF2xx_DFP\2.5.0\Device\SH3xF2xx_SB0\Include\sh33f2811.h)(0x67723E96)
+I (F:\MDK5\Sinowealth\SH3xF2xx_DFP\2.5.0\Device\SH3xF2xx_SB0\Include\sh3xf2xx_sb0.h)(0x683688DA)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm33.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armclang.h)(0x60D3E8E2)
+I (..\Code\SH3xF2xx\SH33F2811\CFG33F2811.h)(0x6A5DBED7)
+I (F:\MDK5\ARM\ARMCLANG\include\stdio.h)(0x603507D4)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_flash.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_gpio.h)(0x6A06C645)
+F (..\App\Bsp\KEY\key.c)(0x6A5DC379)(-xc -std=c99 --target=arm-arm-none-eabi -march=armv8m.main+dsp -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -Os -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Code/SH3xF2xx/SH33F2811 -I ../Code/SH3xF2xx/Common -I ../Code/Common/MotorControl -I ../Code/Common/MotorLib -I ../Code/Common/SystemControl -I ../Code/Common/user -I ../Code/SH3xF2xx/Libraries/SH3xF2xx_sb0_StdPeriph_Driver/inc -I ../Code/Common/MotorIdentLib -I ../App/Bsp/KEY -I ../App/Bsp/LED -I ../App/Bsp/SYSTEM -I ../App/Bsp/JlinkRTT/RTT -I ../App/Bsp/Modbus-I./RTE/_Target_1-IF:/MDK5/ARM/CMSIS/5.8.0/CMSIS/Core/Include-IF:/MDK5/Sinowealth/SH3xF2xx_DFP/2.5.0/Device/SH3xF2xx_SB0/Include-D__UVISION_VERSION="536" -D_RTE_ -D_RTE_ -D_SH33F2811 -DSH_USE_PRJ_CFG -DARM_MATH_ARMV8MML -DUSE_STD_LIBRARY -DRTE_MODULE_RCC -DRTE_MODULE_FLASH-o ./objects/key.o -MD)
+I (..\App\Bsp\KEY\key.h)(0x6A5DC46D)
+I (F:\MDK5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (F:\MDK5\ARM\ARMCLANG\include\stddef.h)(0x603507D0)
+I (..\App\Bsp\KEY\key_port.h)(0x6A5DB6F6)
+I (F:\MDK5\Sinowealth\SH3xF2xx_DFP\2.5.0\Device\SH3xF2xx_SB0\Include\sh33f2811.h)(0x67723E96)
+I (RTE\_Target_1\RTE_Components.h)(0x6A5DCC8F)
+I (F:\MDK5\Sinowealth\SH3xF2xx_DFP\2.5.0\Device\SH3xF2xx_SB0\Include\sh3xf2xx_sb0.h)(0x683688DA)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm33.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armclang.h)(0x60D3E8E2)
+I (..\Code\SH3xF2xx\SH33F2811\CFG33F2811.h)(0x6A5DBED7)
+I (F:\MDK5\ARM\ARMCLANG\include\stdio.h)(0x603507D4)
+F (..\App\Bsp\LED\led.c)(0x69F47460)(-xc -std=c99 --target=arm-arm-none-eabi -march=armv8m.main+dsp -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -Os -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Code/SH3xF2xx/SH33F2811 -I ../Code/SH3xF2xx/Common -I ../Code/Common/MotorControl -I ../Code/Common/MotorLib -I ../Code/Common/SystemControl -I ../Code/Common/user -I ../Code/SH3xF2xx/Libraries/SH3xF2xx_sb0_StdPeriph_Driver/inc -I ../Code/Common/MotorIdentLib -I ../App/Bsp/KEY -I ../App/Bsp/LED -I ../App/Bsp/SYSTEM -I ../App/Bsp/JlinkRTT/RTT -I ../App/Bsp/Modbus-I./RTE/_Target_1-IF:/MDK5/ARM/CMSIS/5.8.0/CMSIS/Core/Include-IF:/MDK5/Sinowealth/SH3xF2xx_DFP/2.5.0/Device/SH3xF2xx_SB0/Include-D__UVISION_VERSION="536" -D_RTE_ -D_RTE_ -D_SH33F2811 -DSH_USE_PRJ_CFG -DARM_MATH_ARMV8MML -DUSE_STD_LIBRARY -DRTE_MODULE_RCC -DRTE_MODULE_FLASH-o ./objects/led.o -MD)
+I (..\App\Bsp\LED\led.h)(0x69F4745C)
+I (F:\MDK5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\App\Bsp\LED\led_port.h)(0x6A5DB722)
+F (..\App\Bsp\SYSTEM\test.c)(0x6A5DC0F0)(-xc -std=c99 --target=arm-arm-none-eabi -march=armv8m.main+dsp -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -Os -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Code/SH3xF2xx/SH33F2811 -I ../Code/SH3xF2xx/Common -I ../Code/Common/MotorControl -I ../Code/Common/MotorLib -I ../Code/Common/SystemControl -I ../Code/Common/user -I ../Code/SH3xF2xx/Libraries/SH3xF2xx_sb0_StdPeriph_Driver/inc -I ../Code/Common/MotorIdentLib -I ../App/Bsp/KEY -I ../App/Bsp/LED -I ../App/Bsp/SYSTEM -I ../App/Bsp/JlinkRTT/RTT -I ../App/Bsp/Modbus-I./RTE/_Target_1-IF:/MDK5/ARM/CMSIS/5.8.0/CMSIS/Core/Include-IF:/MDK5/Sinowealth/SH3xF2xx_DFP/2.5.0/Device/SH3xF2xx_SB0/Include-D__UVISION_VERSION="536" -D_RTE_ -D_RTE_ -D_SH33F2811 -DSH_USE_PRJ_CFG -DARM_MATH_ARMV8MML -DUSE_STD_LIBRARY -DRTE_MODULE_RCC -DRTE_MODULE_FLASH-o ./objects/test.o -MD)
+I (..\App\Bsp\KEY\key.h)(0x6A5DC46D)
+I (F:\MDK5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (F:\MDK5\ARM\ARMCLANG\include\stddef.h)(0x603507D0)
+I (..\App\Bsp\KEY\key_port.h)(0x6A5DB6F6)
+I (..\App\Bsp\LED\led.h)(0x69F4745C)
+I (..\App\Bsp\LED\led_port.h)(0x6A5DB722)
+I (..\App\Bsp\SYSTEM\test.h)(0x6A5DBAFB)
+F (..\App\Bsp\SYSTEM\control.c)(0x6A5DD62D)(-xc -std=c99 --target=arm-arm-none-eabi -march=armv8m.main+dsp -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -Os -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Code/SH3xF2xx/SH33F2811 -I ../Code/SH3xF2xx/Common -I ../Code/Common/MotorControl -I ../Code/Common/MotorLib -I ../Code/Common/SystemControl -I ../Code/Common/user -I ../Code/SH3xF2xx/Libraries/SH3xF2xx_sb0_StdPeriph_Driver/inc -I ../Code/Common/MotorIdentLib -I ../App/Bsp/KEY -I ../App/Bsp/LED -I ../App/Bsp/SYSTEM -I ../App/Bsp/JlinkRTT/RTT -I ../App/Bsp/Modbus-I./RTE/_Target_1-IF:/MDK5/ARM/CMSIS/5.8.0/CMSIS/Core/Include-IF:/MDK5/Sinowealth/SH3xF2xx_DFP/2.5.0/Device/SH3xF2xx_SB0/Include-D__UVISION_VERSION="536" -D_RTE_ -D_RTE_ -D_SH33F2811 -DSH_USE_PRJ_CFG -DARM_MATH_ARMV8MML -DUSE_STD_LIBRARY -DRTE_MODULE_RCC -DRTE_MODULE_FLASH-o ./objects/control.o -MD)
+I (..\App\Bsp\SYSTEM\control.h)(0x6A5DC148)
+I (..\App\Bsp\LED\led.h)(0x69F4745C)
+I (F:\MDK5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\App\Bsp\LED\led_port.h)(0x6A5DB722)
+I (..\App\Bsp\KEY\key.h)(0x6A5DC46D)
+I (F:\MDK5\ARM\ARMCLANG\include\stddef.h)(0x603507D0)
+I (..\App\Bsp\SYSTEM\test.h)(0x6A5DBAFB)
+I (..\App\Bsp\JlinkRTT\RTT\SEGGER_RTT.h)(0x669A65BE)
+I (..\App\Bsp\JlinkRTT\RTT\SEGGER_RTT_Conf.h)(0x669A65BE)
+I (F:\MDK5\ARM\ARMCLANG\include\stdlib.h)(0x603507D0)
+I (F:\MDK5\ARM\ARMCLANG\include\stdarg.h)(0x603507D4)
+F (..\App\Bsp\Modbus\Modbus.c)(0x6A5DE0FF)(-xc -std=c99 --target=arm-arm-none-eabi -march=armv8m.main+dsp -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -Os -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Code/SH3xF2xx/SH33F2811 -I ../Code/SH3xF2xx/Common -I ../Code/Common/MotorControl -I ../Code/Common/MotorLib -I ../Code/Common/SystemControl -I ../Code/Common/user -I ../Code/SH3xF2xx/Libraries/SH3xF2xx_sb0_StdPeriph_Driver/inc -I ../Code/Common/MotorIdentLib -I ../App/Bsp/KEY -I ../App/Bsp/LED -I ../App/Bsp/SYSTEM -I ../App/Bsp/JlinkRTT/RTT -I ../App/Bsp/Modbus-I./RTE/_Target_1-IF:/MDK5/ARM/CMSIS/5.8.0/CMSIS/Core/Include-IF:/MDK5/Sinowealth/SH3xF2xx_DFP/2.5.0/Device/SH3xF2xx_SB0/Include-D__UVISION_VERSION="536" -D_RTE_ -D_RTE_ -D_SH33F2811 -DSH_USE_PRJ_CFG -DARM_MATH_ARMV8MML -DUSE_STD_LIBRARY -DRTE_MODULE_RCC -DRTE_MODULE_FLASH-o ./objects/modbus.o -MD)
+I (..\Code\Common\SystemControl\CONFIG.H)(0x6A5DB17D)
+I (F:\MDK5\ARM\ARMCLANG\include\string.h)(0x603507D0)
+I (F:\MDK5\ARM\ARMCLANG\include\math.h)(0x603507CA)
+I (..\Code\Common\MotorLib\MotorCtrl_lib.h)(0x6A5DB17D)
+I (..\Code\Common\user\cfgapp.h)(0x6A5DB17D)
+I (..\Code\Common\SystemControl\standdefine.h)(0x6A5DB17D)
+I (..\Code\Common\SystemControl\DEFINE.H)(0x6A06C641)
+I (..\Code\Common\SystemControl\qmath.h)(0x6A5DB17D)
+I (F:\MDK5\Sinowealth\SH3xF2xx_DFP\2.5.0\Device\SH3xF2xx_SB0\Include\sh33f2811.h)(0x67723E96)
+I (RTE\_Target_1\RTE_Components.h)(0x6A5DCC8F)
+I (F:\MDK5\Sinowealth\SH3xF2xx_DFP\2.5.0\Device\SH3xF2xx_SB0\Include\sh3xf2xx_sb0.h)(0x683688DA)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm33.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h)(0x60D3E8E2)
+I (F:\MDK5\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armclang.h)(0x60D3E8E2)
+I (..\Code\SH3xF2xx\SH33F2811\CFG33F2811.h)(0x6A5DBED7)
+I (F:\MDK5\ARM\ARMCLANG\include\stdio.h)(0x603507D4)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_IQmath.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_lib.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_rcc.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_flash.h)(0x6A06C645)
+I (..\Code\SH3xF2xx\Common\SH32F2xx_Function.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\HFIEstimation.h)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\SmoEstimation.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\FluxWeaken.h)(0x6A06C641)
+I (..\Code\Common\MotorLib\HALL.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\Squartfunction.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\InitRPE.H)(0x6A5DB17D)
+I (..\Code\Common\MotorLib\HallStudy.h)(0x6A06C641)
+I (F:\MDK5\ARM\ARMCLANG\include\stdlib.h)(0x603507D0)
+I (..\Code\SH3xF2xx\SH33F2811\sinodbg.h)(0x6A06C642)
+I (..\Code\Common\MotorControl\motornorm.h)(0x6A06C641)
+I (..\Code\Common\SystemControl\ErrorProcess.h)(0x6A5DB17D)
+I (..\Code\Common\SystemControl\SystemProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\StartupProcess.H)(0x6A06C641)
+I (..\Code\Common\MotorControl\AngleProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\VoltageProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\CurrentProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\SpeedProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\MotorControl.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\OverloadProtect.h)(0x6A06C641)
+I (..\Code\Common\SystemControl\TimeProcess.h)(0x6A06C641)
+I (..\Code\Common\MotorControl\SingleSensor.H)(0x6A06C641)
+I (..\Code\Common\user\FanProcess.h)(0x6A06C642)
+I (..\Code\Common\MotorControl\MaxEfficiency.h)(0x6A06C641)
+I (..\Code\Common\MotorIdentLib\MotorIdent.h)(0x6A5DB17D)
+I (..\App\Bsp\Modbus\Modbus.h)(0x6A5DE101)
+I (F:\MDK5\ARM\ARMCLANG\include\stdarg.h)(0x603507D4)
+F (..\App\Bsp\JlinkRTT\RTT\SEGGER_port.c)(0x6A3DCD49)(-xc -std=c99 --target=arm-arm-none-eabi -march=armv8m.main+dsp -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -Os -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Code/SH3xF2xx/SH33F2811 -I ../Code/SH3xF2xx/Common -I ../Code/Common/MotorControl -I ../Code/Common/MotorLib -I ../Code/Common/SystemControl -I ../Code/Common/user -I ../Code/SH3xF2xx/Libraries/SH3xF2xx_sb0_StdPeriph_Driver/inc -I ../Code/Common/MotorIdentLib -I ../App/Bsp/KEY -I ../App/Bsp/LED -I ../App/Bsp/SYSTEM -I ../App/Bsp/JlinkRTT/RTT -I ../App/Bsp/Modbus-I./RTE/_Target_1-IF:/MDK5/ARM/CMSIS/5.8.0/CMSIS/Core/Include-IF:/MDK5/Sinowealth/SH3xF2xx_DFP/2.5.0/Device/SH3xF2xx_SB0/Include-D__UVISION_VERSION="536" -D_RTE_ -D_RTE_ -D_SH33F2811 -DSH_USE_PRJ_CFG -DARM_MATH_ARMV8MML -DUSE_STD_LIBRARY -DRTE_MODULE_RCC -DRTE_MODULE_FLASH-o ./objects/segger_port.o -MD)
+I (..\App\Bsp\JlinkRTT\RTT\SEGGER_port.h)(0x69E31CA6)
+I (..\App\Bsp\JlinkRTT\RTT\SEGGER_RTT.h)(0x669A65BE)
+I (..\App\Bsp\JlinkRTT\RTT\SEGGER_RTT_Conf.h)(0x669A65BE)
+I (F:\MDK5\ARM\ARMCLANG\include\stdlib.h)(0x603507D0)
+I (F:\MDK5\ARM\ARMCLANG\include\stdarg.h)(0x603507D4)
+I (F:\MDK5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+F (..\App\Bsp\JlinkRTT\RTT\SEGGER_RTT.c)(0x669A65BE)(-xc -std=c99 --target=arm-arm-none-eabi -march=armv8m.main+dsp -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -Os -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Code/SH3xF2xx/SH33F2811 -I ../Code/SH3xF2xx/Common -I ../Code/Common/MotorControl -I ../Code/Common/MotorLib -I ../Code/Common/SystemControl -I ../Code/Common/user -I ../Code/SH3xF2xx/Libraries/SH3xF2xx_sb0_StdPeriph_Driver/inc -I ../Code/Common/MotorIdentLib -I ../App/Bsp/KEY -I ../App/Bsp/LED -I ../App/Bsp/SYSTEM -I ../App/Bsp/JlinkRTT/RTT -I ../App/Bsp/Modbus-I./RTE/_Target_1-IF:/MDK5/ARM/CMSIS/5.8.0/CMSIS/Core/Include-IF:/MDK5/Sinowealth/SH3xF2xx_DFP/2.5.0/Device/SH3xF2xx_SB0/Include-D__UVISION_VERSION="536" -D_RTE_ -D_RTE_ -D_SH33F2811 -DSH_USE_PRJ_CFG -DARM_MATH_ARMV8MML -DUSE_STD_LIBRARY -DRTE_MODULE_RCC -DRTE_MODULE_FLASH-o ./objects/segger_rtt.o -MD)
+I (..\App\Bsp\JlinkRTT\RTT\SEGGER_RTT.h)(0x669A65BE)
+I (..\App\Bsp\JlinkRTT\RTT\SEGGER_RTT_Conf.h)(0x669A65BE)
+I (F:\MDK5\ARM\ARMCLANG\include\stdlib.h)(0x603507D0)
+I (F:\MDK5\ARM\ARMCLANG\include\stdarg.h)(0x603507D4)
+I (F:\MDK5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (F:\MDK5\ARM\ARMCLANG\include\string.h)(0x603507D0)
+F (..\App\Bsp\JlinkRTT\RTT\SEGGER_RTT_printf.c)(0x6A3DCD49)(-xc -std=c99 --target=arm-arm-none-eabi -march=armv8m.main+dsp -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -Os -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Code/SH3xF2xx/SH33F2811 -I ../Code/SH3xF2xx/Common -I ../Code/Common/MotorControl -I ../Code/Common/MotorLib -I ../Code/Common/SystemControl -I ../Code/Common/user -I ../Code/SH3xF2xx/Libraries/SH3xF2xx_sb0_StdPeriph_Driver/inc -I ../Code/Common/MotorIdentLib -I ../App/Bsp/KEY -I ../App/Bsp/LED -I ../App/Bsp/SYSTEM -I ../App/Bsp/JlinkRTT/RTT -I ../App/Bsp/Modbus-I./RTE/_Target_1-IF:/MDK5/ARM/CMSIS/5.8.0/CMSIS/Core/Include-IF:/MDK5/Sinowealth/SH3xF2xx_DFP/2.5.0/Device/SH3xF2xx_SB0/Include-D__UVISION_VERSION="536" -D_RTE_ -D_RTE_ -D_SH33F2811 -DSH_USE_PRJ_CFG -DARM_MATH_ARMV8MML -DUSE_STD_LIBRARY -DRTE_MODULE_RCC -DRTE_MODULE_FLASH-o ./objects/segger_rtt_printf.o -MD)
+I (..\App\Bsp\JlinkRTT\RTT\SEGGER_RTT.h)(0x669A65BE)
+I (..\App\Bsp\JlinkRTT\RTT\SEGGER_RTT_Conf.h)(0x669A65BE)
+I (F:\MDK5\ARM\ARMCLANG\include\stdlib.h)(0x603507D0)
+I (F:\MDK5\ARM\ARMCLANG\include\stdarg.h)(0x603507D4)
+I (F:\MDK5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
