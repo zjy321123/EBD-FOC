@@ -44,4 +44,5 @@
   ..\Code\Common\user\FanProcess.h \
   ..\Code\Common\MotorControl\MaxEfficiency.h \
   ..\Code\Common\MotorIdentLib\MotorIdent.h ..\App\Bsp\Modbus\Modbus.h \
+  ..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc\sh3xf2xx_sb0_uart.h \
   F:\MDK5\ARM\ARMCLANG\Bin\..\include\stdarg.h

@@ -864,7 +864,7 @@ extern void RetargetInit(void);
 //    <5=>AF5_SPI_TWI
 //    <6=>AF6_CAN_CMP_QEI
 //    <7=>AF7_Analog
-#define     CFG_PA0_AFR         0
+#define     CFG_PA0_AFR         4
 
 
 // <o> MODER_�˿�ģʽ����
@@ -958,13 +958,13 @@ extern void RetargetInit(void);
 //    <5=>AF5_SPI_TWI
 //    <6=>AF6_CAN_CMP_QEI
 //    <7=>AF7_Analog
-#define     CFG_PA2_AFR         0
+#define     CFG_PA2_AFR         4
 
 
 // <o> MODER_�˿�ģʽ����
 //    <0=>����
 //    <1=>��� 
-#define     CFG_PA2_MODER       0
+#define     CFG_PA2_MODER       1
 
 
 // <o> ODR_�˿������ƽ
@@ -980,7 +980,7 @@ extern void RetargetInit(void);
 
 
 // <q> IE_�˿�����ʹ��λ
-#define     CFG_PA2_IE          1
+#define     CFG_PA2_IE          0
 
 
 // <o> TTLEN_�˿�TTL��ƽѡ��Ĵ���
@@ -1097,13 +1097,13 @@ extern void RetargetInit(void);
 //    <5=>AF5_SPI_TWI
 //    <6=>AF6_CAN_CMP_QEI
 //    <7=>AF7_Analog
-#define     CFG_PA5_AFR         0
+#define     CFG_PA5_AFR         1
 
 
 // <o> MODER_�˿�ģʽ����
 //    <0=>����
 //    <1=>��� 
-#define     CFG_PA5_MODER       0
+#define     CFG_PA5_MODER       1
 
 
 // <o> ODR_�˿������ƽ
@@ -1113,7 +1113,7 @@ extern void RetargetInit(void);
 
 
 // <q> IE_�˿�����ʹ��λ
-#define     CFG_PA5_IE          1
+#define     CFG_PA5_IE          0
 
 
 // <o> PUPDR_�˿�����������

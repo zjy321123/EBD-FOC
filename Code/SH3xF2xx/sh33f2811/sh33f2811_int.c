@@ -191,11 +191,11 @@ void MCM_PWM_Handler(void)
 {
     //Mcm1Isr();
 //	  GPIOD_IOD->ODR ^= 0x8;			//CPL PD3
-	if (SystemMode == MODE_MOTORIDENT)		// MPI£¬Ôö¼ÓÖÐ¶Ï´¦Àí
+	if (SystemMode == MODE_MOTORIDENT)		// MPIï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ð¶Ï´ï¿½ï¿½ï¿½
 	{
 #if CFG_MPI_ENABLE  	
 		MPI_PWM_ISR();
- 		if (g_stMpiState!=STATE_MPI_LS)		// LsÊ¶±ðÊ±ÎÞ·¨·¢ËÍ¼à¿ØÊý¾Ý
+ 		if (g_stMpiState!=STATE_MPI_LS)		// LsÊ¶ï¿½ï¿½Ê±ï¿½Þ·ï¿½ï¿½ï¿½ï¿½Í¼ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 		{
 			sinodbg_sendproc();
 		}
@@ -277,7 +277,9 @@ void UART1_Handler(void)
 
 void UART2_Handler(void)
 {
-
+    extern void RS485_UART2_ISR(void);   /* Modbus.c:UART2 æ”¶å‘ä¸­æ–­å¤„ç† */
+    RS485_UART2_ISR();
+    __DSB();
 }
 
 

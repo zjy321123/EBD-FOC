@@ -1,7 +1,9 @@
 /******************************************************************************
  * @file    Modbus.h
  * @brief   RS485 串口收发驱动 (UART2: PA0=RX, PA2=TX, PA5=DE/EN)
- * @note    查询方式收发,带 485 方向(DE)自动控制,支持 printf 风格发送。
+ * @note    中断接收 + 查询发送,标准模式(不开 FIFO),带 485 方向(DE)自动控制。
+ *          接收:RIE 中断把字节搬入环形缓冲,主循环非阻塞读取。
+ *          发送:查询式(等 TI 逐字节写,等 TC 后切 DE),已验证可靠。
  *          RS485_Init() 必须在 Peripherals_InitCfg() 之后调用。
  * @author  zjy
  * @date    2026-07-20
@@ -26,6 +28,10 @@
 #define RS485_DEFAULT_BAUDRATE  115200U
 /* RS485_Printf 内部格式化缓冲区大小 */
 #define RS485_PRINTF_BUF_SIZE   128U
+
+/* 接收环形缓冲大小(字节)。单生产者单消费者,RI 中断(生产)与主循环(消费)共享。
+ * 发送为查询式,不用缓冲。 */
+#define RS485_RXBUF_SIZE        256U
 /* ========================================================================== */
 
 #ifdef __cplusplus
@@ -61,6 +67,11 @@ void     RS485_Printf(const char *fmt, ...);
 
 /** @brief 简单测试:非阻塞回环 + 周期性 Printf 心跳,放主循环里调用 */
 void     RS485_Test(void);
+
+/** @brief 1ms 时基 tick,由主循环 SysTick 块调用,供帧超时状态机使用 */
+void     RS485_1msTick(void);
+/** @brief UART2 中断服务程序(由 sh33f2811_int.c 的 UART2_Handler 转调) */
+void     RS485_UART2_ISR(void);
 
 #ifdef __cplusplus
 }

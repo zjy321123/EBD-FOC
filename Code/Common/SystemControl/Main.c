@@ -33,8 +33,7 @@ int main(void)
 
     CLOSE_PWM();
 
-    DelayUS(100); 
-
+    DelayUS(100);
     MCM_DEV->FLTWEN = 0x33CC;
     MCM_DEV->FLTCON.V32 = 0;
 #if (FLT_EN)
@@ -53,6 +52,7 @@ int main(void)
 								CLR_WDT();
 //				TOGGLE_ERRORLED_PIN();				
 				SysTick->CTRL &= (~SysTick_CTRL_COUNTFLAG_Msk);
+					RS485_1msTick();            /* 485 时基,供帧超时状态机使用 */
                 TimeProcess();
                 Control_task(); 
             }
