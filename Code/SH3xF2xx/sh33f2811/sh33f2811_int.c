@@ -14,7 +14,7 @@
 #include "sh33f2811.h"
 #include "Modbus.h"
 #include "pwm.h"
-#include "led.h"
+#include "foc_control.h"
 /** @addtogroup Template_Project
  * @{
  */
@@ -194,9 +194,14 @@ void ADC_Handler(void)
 {
     if ((ADC->ADINTF.V32 & ADC_ADINTF_ADIF_Msk) != 0U)
     {
-        /* CMP1 由硬件触发转换。LED1 边沿标记两路 ADC 序列完成。 */
+        /* ADDR0/1/2 是本次 CMP1 序列的槽位，分别存 U、V 和母线 ADC 码。 */
+        uint16_t u_raw = (uint16_t)(ADC->ADDR0 & ADC_ADDR0_ADDR0_Msk);
+        uint16_t v_raw = (uint16_t)(ADC->ADDR1 & ADC_ADDR1_ADDR1_Msk);
+        uint16_t bus_raw = (uint16_t)(ADC->ADDR2 & ADC_ADDR2_ADDR2_Msk);
+
         ADC->ADINTF.V32 = ADC_ADINTF_ADIFC_Msk;
-        // Led_Port_Toggle(LED_ID_1);测试采样时机
+        /* 更新 ADC 采样，零点累计由 1 ms 启动状态机处理。 */
+        SampleDrv_Update(&foc_motor.Sample, u_raw, v_raw, bus_raw);
     }
 
     __DSB();

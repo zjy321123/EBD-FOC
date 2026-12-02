@@ -3,6 +3,7 @@
 #include "led.h"
 #include "Modbus.h"
 #include "pwm.h"
+#include "foc_control.h"
 
 int main(void)
 {
@@ -11,8 +12,9 @@ int main(void)
     Led_Init();
     Key_Init();
     RS485_Init(RS485_DEFAULT_BAUDRATE);
+    Foc_SystemInit();
     PWM_Init();
-    PWM_Start();
+    PWM_Start(); /* 启动 MCM 采样时基，六路门极保持关断。 */
 
     for (;;)
     {
@@ -22,6 +24,7 @@ int main(void)
             CLR_WDT();
             RS485_1msTick();
             Led_Task_1ms();
+            Foc_Sys_Ctrl(&foc_motor);
         }
     }
 }

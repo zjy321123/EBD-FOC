@@ -1,0 +1,7 @@
+# Keil build output
+/Prj/Objects/
+/Prj/Listings/
+
+# Keil workspace state and J-Link log
+/Prj/*.uvguix.*
+/Prj/JLinkLog.txt

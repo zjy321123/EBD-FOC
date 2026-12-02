@@ -23,25 +23,66 @@ void PWM_Start(void)
     DelayUS(50U);
 #endif
 
-    /* 清除旧标志，首个真实归零点的中断负责切换到 PWM 输出。 */
+    /* 置 PWMOE 启动 0 -> PWMP -> 0 计数，手动关断状态继续保持。 */
+    MCM_OnOff(SH_ON);
+}
+
+bool PWM_HasFault(void)
+{
+    return (MCM->FLTCON.V32 & (MCM_FLTCON_FLT0STAT_Msk |
+                              MCM_FLTCON_FLT1STAT_Msk |
+                              MCM_FLTCON_FLT2STAT_Msk)) != 0U;
+}
+
+void PWM_ForceOutputsOff(void)
+{
+    uint32_t irq_state = __get_PRIMASK();
+    __disable_irq();
+    MCM_REG_UNLOCK;
+    MCM->PMANUALCON2.V32 = CFG_MCM_PMANUALCON2_INIT;
+    MCM->PMANUALCON1.V32 = CFG_MCM_PMANUALCON1_INIT;
+    MCM_REG_LOCK;
+    __set_PRIMASK(irq_state);
+}
+
+bool PWM_StartBootstrapCharge(void)
+{
+    uint32_t irq_state = __get_PRIMASK();
+    __disable_irq();
+    bool fault = PWM_HasFault();
+
+    /* 保持六路手动控制。先写关断电平，再允许下桥臂导通。 */
+    MCM_REG_UNLOCK;
+    MCM->PMANUALCON2.V32 = CFG_MCM_PMANUALCON2_INIT;
+    MCM->PMANUALCON1.V32 = CFG_MCM_PMANUALCON1_INIT;
+    if (!fault)
+    {
+        /* 位 [2:0] 为上桥臂，写 0 关断。位 [5:3] 为下桥臂，写 0 导通。 */
+        MCM->PMANUALCON2.V32 = 0U;
+    }
+    MCM_REG_LOCK;
+    __set_PRIMASK(irq_state);
+
+    return !fault;
+}
+
+void PWM_EnableOutputs(void)
+{
+    /* 清除旧归零标志，再等待下一次归零。 */
     MCM->PWMINTF.V32 = MCM_PWMINTF_PWMZIFC_Msk;
+    __DSB();
     NVIC_ClearPendingIRQ(MCM_PWM_IRQn);
     NVIC_EnableIRQ(MCM_PWM_IRQn);
-
-    /* 置 PWMOE，启动 0 -> PWMP -> 0 计数，手动关断状态继续保持。 */
-    MCM_OnOff(SH_ON);
 }
 
 void PWM_ZeroMatchISR(void)
 {
     if ((MCM->PWMINTF.V32 & MCM_PWMINTF_PWMZIF_Msk) != 0U)
     {
-        /* 首次归零已装入缓冲值。解锁寄存器，然后检查硬件故障锁存。 */
+        /* 到达归零点后，检查硬件故障锁存。 */
         MCM_REG_UNLOCK;
 
-        if ((MCM->FLTCON.V32 & (MCM_FLTCON_FLT0STAT_Msk |
-                              MCM_FLTCON_FLT1STAT_Msk |
-                              MCM_FLTCON_FLT2STAT_Msk)) == 0U)
+        if (!PWM_HasFault())
         {
             /* 清除六路手动模式位，把输出交给 MCM 的比较和死区逻辑。 */
             MCM->PMANUALCON1.V32 = 0U;

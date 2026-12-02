@@ -339,7 +339,7 @@
               <MiscControls></MiscControls>
               <Define>SH_USE_PRJ_CFG,ARM_MATH_ARMV8MML,USE_STD_LIBRARY,RTE_MODULE_RCC,RTE_MODULE_FLASH</Define>
               <Undefine></Undefine>
-              <IncludePath>..\Code\SH3xF2xx\SH33F2811;..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc;..\App\Bsp\KEY;..\App\Bsp\LED;..\App\Bsp\JlinkRTT\RTT;..\App\Bsp\Modbus;..\App\Bsp\PWM</IncludePath>
+              <IncludePath>../Code/SH3xF2xx/SH33F2811;../Code/SH3xF2xx/Libraries/SH3xF2xx_sb0_StdPeriph_Driver/inc;../App/Bsp/KEY;../App/Bsp/LED;../App/Bsp/JlinkRTT/RTT;../App/Bsp/Modbus;../App/Bsp/PWM;../App/Bsp/FOC</IncludePath>
             </VariousControls>
           </Cads>
           <Aads>
@@ -462,6 +462,26 @@
               <FileName>sh3xf2xx_sb0_mcm.c</FileName>
               <FileType>1</FileType>
               <FilePath>..\Code\SH3xF2xx\Libraries\SH3xF2xx_SB0_StdPeriph_Driver\src\sh3xf2xx_sb0_mcm.c</FilePath>
+            </File>
+          </Files>
+        </Group>
+        <Group>
+          <GroupName>Foc</GroupName>
+          <Files>
+            <File>
+              <FileName>foc_control.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\App\Bsp\FOC\foc_control.c</FilePath>
+            </File>
+            <File>
+              <FileName>foc_drv.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\App\Bsp\FOC\foc_drv.c</FilePath>
+            </File>
+            <File>
+              <FileName>sample_drv.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\App\Bsp\FOC\sample_drv.c</FilePath>
             </File>
           </Files>
         </Group>

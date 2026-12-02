@@ -5352,7 +5352,7 @@ extern void RetargetInit(void);
 //    <13=>13
 //    <14=>14
 //    <15=>15
-/* CMP1 从 SEQCH0 开始，按顺序采集 AN12 (U) 和 AN13 (V)。 */
+/* CMP1 从 SEQCH0 开始：AN12(U)、AN13(V)、AN4(母线)。电流通道优先。 */
 #define CFG_HARDCHSEL_PWMCMP1 0
 
 #define CFG_ADC_HARDCHSEL_INIT (((uint32_t)CFG_HARDCHSEL_ADTRG << 28) | (CFG_HARDCHSEL_TIM8SEL << 24) | (CFG_HARDCHSEL_PCA1SEL << 20) | (CFG_HARDCHSEL_PCA0SEL << 16) | (CFG_HARDCHSEL_PWMCMP4 << 12) | (CFG_HARDCHSEL_PWMCMP3 << 8) | (CFG_HARDCHSEL_PWMCMP2 << 4) | CFG_HARDCHSEL_PWMCMP1)
@@ -5508,7 +5508,7 @@ extern void RetargetInit(void);
 //    <13=>13
 //    <14=>14
 //    <15=>15
-#define CFG_HARDCHLH_PWMCMP1 1 /* 长度编码为通道数减 1，此处转换两路。 */
+#define CFG_HARDCHLH_PWMCMP1 2 /* 长度编码为通道数减 1，此处转换三路。 */
 //</h>
 #define CFG_ADC_HARDCHLH_INIT (((uint32_t)CFG_HARDCHLH_ADTRG << 28) | (CFG_HARDCHLH_TIM8SEL << 24) | (CFG_HARDCHLH_PCA1SEL << 20) | (CFG_HARDCHLH_PCA0SEL << 16) | (CFG_HARDCHLH_PWMCMP4 << 12) | (CFG_HARDCHLH_PWMCMP3 << 8) | (CFG_HARDCHLH_PWMCMP2 << 4) | CFG_HARDCHLH_PWMCMP1)
 
