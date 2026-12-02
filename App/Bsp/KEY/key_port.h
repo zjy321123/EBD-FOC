@@ -13,15 +13,15 @@
 
 /**
  * @brief  按键数量（与g_key_hw_table保持一致）
- * @note   KEY_ADDRESS(PA15) + KEY_ADAPTATION(PB0) = 2个独立按键
+ * @note   KEY_ADDRESS(PA15) = 1个独立按键
+ *         PB0 已让位给 MCM 故障保护(FLT)输入，不再作按键。
  */
-#define KEY_PORT_MAX 2U
+#define KEY_PORT_MAX 1U
 
 /**
  * @brief  按键编号索引（用于Key_Port_Read的id参数）
  */
 #define KEY_ID_ADDRESS     (0U) /**< KEY_ADDRESS    -> PA15 */
-#define KEY_ID_ADAPTATION  (1U) /**< KEY_ADAPTATION -> PB0  */
 
 /******************************************************************************
  * @brief   硬件相关接口声明（用户需在此文件内实现）

@@ -339,7 +339,7 @@
               <MiscControls></MiscControls>
               <Define>SH_USE_PRJ_CFG,ARM_MATH_ARMV8MML,USE_STD_LIBRARY,RTE_MODULE_RCC,RTE_MODULE_FLASH</Define>
               <Undefine></Undefine>
-              <IncludePath>..\Code\SH3xF2xx\SH33F2811;..\Code\SH3xF2xx\Common;..\Code\Common\MotorControl;..\Code\Common\MotorLib;..\Code\Common\SystemControl;..\Code\Common\user;..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc;..\Code\Common\MotorIdentLib;..\App\Bsp\KEY;..\App\Bsp\LED;..\App\Bsp\SYSTEM;..\App\Bsp\JlinkRTT\RTT;..\App\Bsp\Modbus</IncludePath>
+              <IncludePath>..\Code\SH3xF2xx\SH33F2811;..\Code\SH3xF2xx\Libraries\SH3xF2xx_sb0_StdPeriph_Driver\inc;..\App\Bsp\KEY;..\App\Bsp\LED;..\App\Bsp\JlinkRTT\RTT;..\App\Bsp\Modbus;..\App\Bsp\PWM</IncludePath>
             </VariousControls>
           </Cads>
           <Aads>
@@ -370,7 +370,7 @@
             <TextAddressRange>0x00000000</TextAddressRange>
             <DataAddressRange>0x20000000</DataAddressRange>
             <pXoBase></pXoBase>
-            <ScatterFile>.\SH33F2811SWMotor.sct</ScatterFile>
+            <ScatterFile>.\SH33F2811.sct</ScatterFile>
             <IncludeLibs></IncludeLibs>
             <IncludeLibsPath></IncludeLibsPath>
             <Misc></Misc>
@@ -384,14 +384,9 @@
           <GroupName>User</GroupName>
           <Files>
             <File>
-              <FileName>FanProcess.c</FileName>
-              <FileType>1</FileType>
-              <FilePath>..\Code\Common\user\FanProcess.c</FilePath>
-            </File>
-            <File>
               <FileName>Main.c</FileName>
               <FileType>1</FileType>
-              <FilePath>..\Code\Common\SystemControl\Main.c</FilePath>
+              <FilePath>..\App\Main.c</FilePath>
             </File>
             <File>
               <FileName>CFG33F2811.c</FileName>
@@ -401,138 +396,8 @@
           </Files>
         </Group>
         <Group>
-          <GroupName>Debug</GroupName>
-          <Files>
-            <File>
-              <FileName>sinodbg_libmstar_keil.lib</FileName>
-              <FileType>4</FileType>
-              <FilePath>..\Code\Common\Sinodebug\sinodbg_libmstar_keil.lib</FilePath>
-            </File>
-            <File>
-              <FileName>sinodbg_sh33f2xx.c</FileName>
-              <FileType>1</FileType>
-              <FilePath>..\Code\SH3xF2xx\SH33F2811\sinodbg_sh33f2xx.c</FilePath>
-            </File>
-            <File>
-              <FileName>sinodbg.h</FileName>
-              <FileType>5</FileType>
-              <FilePath>..\Code\SH3xF2xx\SH33F2811\sinodbg.h</FilePath>
-            </File>
-          </Files>
-        </Group>
-        <Group>
-          <GroupName>MotorCtrl</GroupName>
-          <Files>
-            <File>
-              <FileName>AngleProcess.c</FileName>
-              <FileType>1</FileType>
-              <FilePath>..\Code\Common\MotorControl\AngleProcess.c</FilePath>
-            </File>
-            <File>
-              <FileName>CurrentProcess.c</FileName>
-              <FileType>1</FileType>
-              <FilePath>..\Code\Common\MotorControl\CurrentProcess.c</FilePath>
-            </File>
-            <File>
-              <FileName>MotorControl.c</FileName>
-              <FileType>1</FileType>
-              <FilePath>..\Code\Common\MotorControl\MotorControl.c</FilePath>
-            </File>
-            <File>
-              <FileName>MotorNorm.c</FileName>
-              <FileType>1</FileType>
-              <FilePath>..\Code\Common\MotorControl\MotorNorm.c</FilePath>
-            </File>
-            <File>
-              <FileName>OverloadProtect.c</FileName>
-              <FileType>1</FileType>
-              <FilePath>..\Code\Common\MotorControl\OverloadProtect.c</FilePath>
-            </File>
-            <File>
-              <FileName>SingleSensor.C</FileName>
-              <FileType>1</FileType>
-              <FilePath>..\Code\Common\MotorControl\SingleSensor.C</FilePath>
-            </File>
-            <File>
-              <FileName>SpeedProcess.c</FileName>
-              <FileType>1</FileType>
-              <FilePath>..\Code\Common\MotorControl\SpeedProcess.c</FilePath>
-            </File>
-            <File>
-              <FileName>StartupProcess.c</FileName>
-              <FileType>1</FileType>
-              <FilePath>..\Code\Common\MotorControl\StartupProcess.c</FilePath>
-            </File>
-            <File>
-              <FileName>VoltageProcess.c</FileName>
-              <FileType>1</FileType>
-              <FilePath>..\Code\Common\MotorControl\VoltageProcess.c</FilePath>
-            </File>
-            <File>
-              <FileName>ErrorProcess.c</FileName>
-              <FileType>1</FileType>
-              <FilePath>..\Code\Common\SystemControl\ErrorProcess.c</FilePath>
-            </File>
-            <File>
-              <FileName>SystemProcess.c</FileName>
-              <FileType>1</FileType>
-              <FilePath>..\Code\Common\SystemControl\SystemProcess.c</FilePath>
-            </File>
-            <File>
-              <FileName>TimeProcess.c</FileName>
-              <FileType>1</FileType>
-              <FilePath>..\Code\Common\SystemControl\TimeProcess.c</FilePath>
-            </File>
-            <File>
-              <FileName>MaxEfficient.c</FileName>
-              <FileType>1</FileType>
-              <FilePath>..\Code\Common\MotorControl\MaxEfficient.c</FilePath>
-            </File>
-          </Files>
-        </Group>
-        <Group>
-          <GroupName>MotorCtrl_LIB</GroupName>
-          <Files>
-            <File>
-              <FileName>FluxWeaken.c</FileName>
-              <FileType>1</FileType>
-              <FilePath>..\Code\Common\MotorLib\FluxWeaken.c</FilePath>
-            </File>
-            <File>
-              <FileName>Hall.c</FileName>
-              <FileType>1</FileType>
-              <FilePath>..\Code\Common\MotorLib\Hall.c</FilePath>
-            </File>
-            <File>
-              <FileName>HallStudy.c</FileName>
-              <FileType>1</FileType>
-              <FilePath>..\Code\Common\MotorLib\HallStudy.c</FilePath>
-            </File>
-            <File>
-              <FileName>InitRPE.c</FileName>
-              <FileType>1</FileType>
-              <FilePath>..\Code\Common\MotorLib\InitRPE.c</FilePath>
-            </File>
-            <File>
-              <FileName>MotorCtrl_Libvar.c</FileName>
-              <FileType>1</FileType>
-              <FilePath>..\Code\Common\MotorLib\MotorCtrl_Libvar.c</FilePath>
-            </File>
-            <File>
-              <FileName>MotorCtrlArmStar_lib.lib</FileName>
-              <FileType>4</FileType>
-              <FilePath>..\Code\Common\MotorLib\MotorCtrlArmStar_lib.lib</FilePath>
-            </File>
-          </Files>
-        </Group>
-        <Group>
           <GroupName>SH33F2xx</GroupName>
           <Files>
-            <File>
-              <FileName>SH32F2xx_Function.c</FileName>
-              <FileType>1</FileType>
-              <FilePath>..\Code\SH3xF2xx\Common\SH32F2xx_Function.c</FilePath>
-            </File>
             <File>
               <FileName>sh33f2811_int.c</FileName>
               <FileType>1</FileType>
@@ -593,35 +458,10 @@
               <FileType>1</FileType>
               <FilePath>..\Code\SH3xF2xx\Libraries\SH3xF2xx_SB0_StdPeriph_Driver\src\sh3xf2xx_sb0_iwdt.c</FilePath>
             </File>
-          </Files>
-        </Group>
-        <Group>
-          <GroupName>MotorIdent_LIB</GroupName>
-          <Files>
             <File>
-              <FileName>MotorIdent_Func.c</FileName>
+              <FileName>sh3xf2xx_sb0_mcm.c</FileName>
               <FileType>1</FileType>
-              <FilePath>..\Code\Common\MotorIdentLib\MotorIdent_Func.c</FilePath>
-            </File>
-            <File>
-              <FileName>MotorIdent_ISR.c</FileName>
-              <FileType>1</FileType>
-              <FilePath>..\Code\Common\MotorIdentLib\MotorIdent_ISR.c</FilePath>
-            </File>
-            <File>
-              <FileName>MotorIdent_Main.c</FileName>
-              <FileType>1</FileType>
-              <FilePath>..\Code\Common\MotorIdentLib\MotorIdent_Main.c</FilePath>
-            </File>
-            <File>
-              <FileName>MotorIdent_Var.c</FileName>
-              <FileType>1</FileType>
-              <FilePath>..\Code\Common\MotorIdentLib\MotorIdent_Var.c</FilePath>
-            </File>
-            <File>
-              <FileName>mpilib_sh3xf260x.lib</FileName>
-              <FileType>4</FileType>
-              <FilePath>..\Code\Common\MotorIdentLib\mpilib_sh3xf260x.lib</FilePath>
+              <FilePath>..\Code\SH3xF2xx\Libraries\SH3xF2xx_SB0_StdPeriph_Driver\src\sh3xf2xx_sb0_mcm.c</FilePath>
             </File>
           </Files>
         </Group>
@@ -649,19 +489,14 @@
               <FilePath>..\App\Bsp\LED\led.c</FilePath>
             </File>
             <File>
-              <FileName>test.c</FileName>
-              <FileType>1</FileType>
-              <FilePath>..\App\Bsp\SYSTEM\test.c</FilePath>
-            </File>
-            <File>
-              <FileName>control.c</FileName>
-              <FileType>1</FileType>
-              <FilePath>..\App\Bsp\SYSTEM\control.c</FilePath>
-            </File>
-            <File>
               <FileName>Modbus.c</FileName>
               <FileType>1</FileType>
               <FilePath>..\App\Bsp\Modbus\Modbus.c</FilePath>
+            </File>
+            <File>
+              <FileName>pwm.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\App\Bsp\PWM\pwm.c</FilePath>
             </File>
           </Files>
         </Group>

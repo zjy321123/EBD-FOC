@@ -9,13 +9,13 @@
  * @date    2026-07-23
  ******************************************************************************/
 
-#include "CONFIG.H"
+#include "sh33f2811.h"
+#include "sh3xf2xx_sb0_rcc.h"
 #include "Modbus.h"
 #include "sh3xf2xx_sb0_uart.h"
 #include <stdio.h>
 #include <stdarg.h>
 #include <string.h>
-
 /* UART 标志位/中断宏使用标准库定义 (sh3xf2xx_sb0_uart.h):
  *   UART_FLAG_RI / UART_FLAG_TI / UART_FLAG_TC / UART_FLAG_RXOV / UART_FLAG_FE / UART_FLAG_PE
  *   UART_INT_RX  / UART_INT_TX  / UART_INT_TC
@@ -123,6 +123,7 @@ void RS485_DE_Rx(void)
 void RS485_1msTick(void)
 {
     s_tick_ms++;
+
 }
 
 static uint32_t ser_elapsed(uint32_t since)

@@ -13,14 +13,14 @@
 
 /**
  * @brief  LED数量（与g_led_hw_table保持一致）
- * @note   LED_POWER(PC13) + LED_STATUS(PA11) = 2个LED
+ * @note   LED_POWER(PC0) + LED_STATUS(PA11) = 2个LED
  */
 #define LED_PORT_MAX 2U
 
 /**
  * @brief  LED编号索引（用于Led_Port_Read的id参数 / 掩码位）
  */
-#define LED_ID_POWER  (0U) /**< LED_POWER  -> PC13 */
+#define LED_ID_POWER  (0U) /**< LED_POWER  -> PC0 / TP30 */
 #define LED_ID_STATUS (1U) /**< LED_STATUS -> PA11 */
 
 /******************************************************************************

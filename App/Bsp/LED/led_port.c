@@ -28,7 +28,7 @@ typedef struct
  * @brief  LED硬件映射表（按硬件修改active_level）
  */
 static const LedPortConfigType g_led_hw_table[LED_PORT_MAX] = {
-    {GPIOC, GPIO_Pin_13, 0U}, /* [LED_ID_POWER]  PC13 低电平点亮 */
+    {GPIOC, GPIO_Pin_0, 0U}, /* [LED_ID_POWER] PC0，V07 的 LED1 / TP30，低电平点亮 */
     {GPIOA, GPIO_Pin_11, 0U}, /* [LED_ID_STATUS] PA11 低电平点亮 */
 };
 

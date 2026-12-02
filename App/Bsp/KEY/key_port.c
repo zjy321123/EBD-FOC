@@ -30,8 +30,7 @@ typedef struct
  *         高电平按下时需外部下拉电阻，此处配置为NOPULL。
  */
 static const KeyPortConfigType g_key_hw_table[KEY_PORT_MAX] = {
-    {GPIOA, GPIO_Pin_15, 0U}, /* [KEY_ID_ADDRESS]    PA15 低电平按下 */
-    {GPIOB, GPIO_Pin_0,  0U}, /* [KEY_ID_ADAPTATION] PB0  低电平按下 */
+    {GPIOA, GPIO_Pin_15, 0U}, /* [KEY_ID_ADDRESS] PA15 低电平按下 */
 };
 
 /**
@@ -45,7 +44,7 @@ void Key_Init(void)
     GPIO_InitTypeDef gpio_init = {0};
 
     /* SB0平台GPIOA/B/C共用一个时钟使能位 */
-    RCC_AHBPeriphClockOnOff(RCC_AHB_GPIO, SH_ENABLE);
+    RCC_AHBPeriphClockOnOff(RCC_AHB_GPIO, SH_ON);
 
     gpio_init.GPIO_Mode = GPIO_Mode_IN;
     gpio_init.GPIO_OType = GPIO_OType_PP; /* 输入模式下不使用，保持有效值 */
