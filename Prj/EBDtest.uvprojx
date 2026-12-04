@@ -466,7 +466,7 @@
           </Files>
         </Group>
         <Group>
-          <GroupName>Foc</GroupName>
+          <GroupName>FocCrtl</GroupName>
           <Files>
             <File>
               <FileName>foc_control.c</FileName>
@@ -482,6 +482,16 @@
               <FileName>sample_drv.c</FileName>
               <FileType>1</FileType>
               <FilePath>..\App\Bsp\FOC\sample_drv.c</FilePath>
+            </File>
+            <File>
+              <FileName>foc_test.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\App\Bsp\FOC\foc_test.c</FilePath>
+            </File>
+            <File>
+              <FileName>hall.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\App\Bsp\FOC\hall.c</FilePath>
             </File>
           </Files>
         </Group>

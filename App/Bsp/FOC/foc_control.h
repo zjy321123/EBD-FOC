@@ -2,6 +2,7 @@
 #define __FOC_CONTROL_H
 #include "foc_drv.h"
 #include "sample_drv.h"
+#include "hall.h"
 /******************错误码*********************/
 typedef enum
 {
@@ -11,24 +12,27 @@ typedef enum
     POWER_VOLT_ERR,   // 欠压或过压
     OVER_CURRENT_ERR, // 过流
     TEMPERATURE_ERR,  // 温度过高
-    PWM_FAULT_ERR     // 启动时检测到 MCM 硬件故障
+    PWM_FAULT_ERR,    // 检测到 MCM 硬件故障
+    HALL_STUDY_ERR    // 霍尔自学习码序、边沿或扫角行程异常
 } MOTOR_ERROR_CODE;
 /******************运行状态*********************/
 typedef enum
 {
-    ADC_CALIB = 0,   // ADC校准
-    POWER_CHAGE,     // 高侧驱动自举电容预充电
-    READY,           // 准备就绪
-    MOTOR_ERROR,     // 故障报错
-    MOTOR_IDENTIFY,  // 参数辨识
-    MOTOR_SENSORUSE, // 有感控制
-    MOTOR_SENSORLESS // 无感控制
+    ADC_CALIB = 0,             // ADC校准
+    POWER_CHAGE,               // 高侧驱动自举电容预充电
+    READY,                     // 准备就绪
+    MOTOR_ERROR,               // 故障报错
+    MOTOR_IDENTIFY,            // 参数辨识
+    MOTOR_SENSORUSE,           // 有感控制
+    MOTOR_SENSORLESS,          // 无感控制
+    MOTOR_SOFT_ANGLE_OPEN_LOOP, // 软件电角度开环运行
+    MOTOR_CURRENT_OPEN_LOOP     // 电流开环运行
 } MOTOR_RUN_STATE;
 /******************电机控制指令*********************/
 typedef enum
 {
-    MOTOR_CTRL_FORWARD = 0,  // 正转
-    MOTOR_CTRL_REVERSE   // 反转
+    MOTOR_CTRL_CW = 0, // 正转
+    MOTOR_CTRL_CCW     // 反转
 } MOTOR_CTRL_DIR;
 /****************电机内部参数辨识状态*******************/
 typedef enum
@@ -46,6 +50,7 @@ typedef enum
     CURRENT_CLOSE_LOOP,           // 电流闭环
     SPEED_CURRENT_CLOSE_LOOP,     // 速度电流闭环
     POS_SPEED_CURRENT_CLOSE_LOOP, // 位置速度电流闭环
+    HALL_ANGLE_STUDY               // 霍尔边界角自学习
 } MOTOR_CTRL_MODE;
 
 /****************有感运行模式*******************/
@@ -71,7 +76,7 @@ typedef struct
 {
     MOTOR_RUN_STATE RunState; // 运行状态
     MOTOR_ERROR_CODE ErrorCode;
-    uint8_t RunMode;                     // 运行模式
+    uint8_t RunMode;   // 运行模式
     uint16_t ChargeMs; // 自举预充剩余时间 (ms)
 } MOTOR_STRUCT;
 
@@ -100,10 +105,12 @@ typedef struct
     MOTOR_STRUCT Motor;
     SAMPLE_STRUCT Sample;
     MOTOR_CTRL_MODE CtrMode; // 控制模式
-    // IDENTIFY_STRUCT Identify;
+    MOTOR_CTRL_DIR Dir;      // 控制方向
+    E_HALL_STRUCT Hall;      // 霍尔角度参数
+    IDENTIFY_STATE Identify_type; // 电机角度来源
     // E_ANGLE_STRUCT EAngle;
     // E_HALL_STRUCT HAangle;//HALL角度参数
-    // FOC_STRUCT Foc;
+    FOC_STRUCT FocCrtl;
     // PID_STRUCT IqPid;
     // PID_STRUCT IdPid;
     // PID_STRUCT SpdPid;
@@ -111,12 +118,14 @@ typedef struct
     // TSHAPEDACCDEC_STRUCT TAccDec;
 } MOTORCONTROL_STRUCT;
 
-extern FOC_STRUCT Foc;
-extern MOTORCONTROL_STRUCT foc_motor; // 采样结果统一存入 foc_motor.Sample
+extern FOC_STRUCT FocCrtl;
+extern MOTORCONTROL_STRUCT foc; // 采样结果统一存入 foc.Sample
 void Current_Open_Loop(void);
 void Foc_SystemInit(void);
 void Foc_Background_Process(void);
-/* 主循环每 1 ms 调用一次，推进上电校准与自举预充。 */
+/* 通过 foc 执行软件电角度开环，每 1 ms 调用一次。 */
+void Soft_Angel_Open_Loop(MOTOR_CTRL_MODE mode);
+/* 主循环每 1 ms 调用一次，推进上电校准、自举预充和运行控制。 */
 void Foc_Sys_Ctrl(MOTORCONTROL_STRUCT *PMotor);
 void Foc_Motor_Ctrl(MOTOR_CTRL_DIR cmd, MOTOR_RUN_STATE state, uint8_t mode);
 uint16_t Encoder_Data_Get(void);

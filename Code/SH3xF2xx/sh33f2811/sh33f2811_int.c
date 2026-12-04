@@ -14,7 +14,10 @@
 #include "sh33f2811.h"
 #include "Modbus.h"
 #include "pwm.h"
+#include "hall.h"
 #include "foc_control.h"
+#include "SEGGER_RTT.h"
+#include "foc_test.h"
 /** @addtogroup Template_Project
  * @{
  */
@@ -200,8 +203,13 @@ void ADC_Handler(void)
         uint16_t bus_raw = (uint16_t)(ADC->ADDR2 & ADC_ADDR2_ADDR2_Msk);
 
         ADC->ADINTF.V32 = ADC_ADINTF_ADIFC_Msk;
-        /* 更新 ADC 采样，零点累计由 1 ms 启动状态机处理。 */
-        SampleDrv_Update(&foc_motor.Sample, u_raw, v_raw, bus_raw);
+        // 更新 ADC 采样
+        SampleDrv_Update(&foc.Sample, u_raw, v_raw, bus_raw);
+        // 更新角度
+        Hall_Angle_Update(&foc.Hall);
+        // adc_sample_test(&foc);//采样类
+        // hall_angle_test(&foc); // 霍尔角度类
+        Foc_Dete_test(&foc); // FOC 测试类
     }
 
     __DSB();

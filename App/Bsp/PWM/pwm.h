@@ -2,12 +2,19 @@
 #define EBDTEST_PWM_H
 
 #include <stdbool.h>
+#include <stdint.h>
 
 /* 在 Peripherals_InitCfg() 后调用。配置 MCM，六路门极先保持关断。 */
 void PWM_Init(void);
 
 /* 启动 MCM 计数和 ADC 触发，校准期间保持门极关断。 */
 void PWM_Start(void);
+
+/* 读取中心对齐计数的峰值 PWMP。 */
+uint16_t PWM_GetPeriod(void);
+
+/* 写入 U、V、W 三相比较值，由硬件在归零点同步重载。 */
+void PWM_SetCompare(uint16_t u, uint16_t v, uint16_t w);
 
 /* 查询 MCM 故障锁存。 */
 bool PWM_HasFault(void);

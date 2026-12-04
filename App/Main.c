@@ -24,7 +24,7 @@ int main(void)
             CLR_WDT();
             RS485_1msTick();
             Led_Task_1ms();
-            Foc_Sys_Ctrl(&foc_motor);
+            Foc_Sys_Ctrl(&foc);
         }
     }
 }

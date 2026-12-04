@@ -27,6 +27,23 @@ void PWM_Start(void)
     MCM_OnOff(SH_ON);
 }
 
+uint16_t PWM_GetPeriod(void)
+{
+    return (uint16_t)MCM->PWMP;
+}
+
+void PWM_SetCompare(uint16_t u, uint16_t v, uint16_t w)
+{
+    uint32_t irq_state = __get_PRIMASK();
+    __disable_irq();
+    MCM_REG_UNLOCK;
+    MCM->PWM0D = u;
+    MCM->PWM1D = v;
+    MCM->PWM2D = w;
+    MCM_REG_LOCK;
+    __set_PRIMASK(irq_state);
+}
+
 bool PWM_HasFault(void)
 {
     return (MCM->FLTCON.V32 & (MCM_FLTCON_FLT0STAT_Msk |
@@ -38,7 +55,9 @@ void PWM_ForceOutputsOff(void)
 {
     uint32_t irq_state = __get_PRIMASK();
     __disable_irq();
+    NVIC_DisableIRQ(MCM_PWM_IRQn);
     MCM_REG_UNLOCK;
+    MCM->PWMINTEN.V32 &= ~MCM_PWMINTEN_PWMZIE_Msk;
     MCM->PMANUALCON2.V32 = CFG_MCM_PMANUALCON2_INIT;
     MCM->PMANUALCON1.V32 = CFG_MCM_PMANUALCON1_INIT;
     MCM_REG_LOCK;
@@ -68,11 +87,18 @@ bool PWM_StartBootstrapCharge(void)
 
 void PWM_EnableOutputs(void)
 {
+    uint32_t irq_state = __get_PRIMASK();
+    __disable_irq();
+    MCM_REG_UNLOCK;
+    MCM->PWMINTEN.V32 |= MCM_PWMINTEN_PWMZIE_Msk;
+    MCM_REG_LOCK;
+
     /* 清除旧归零标志，再等待下一次归零。 */
     MCM->PWMINTF.V32 = MCM_PWMINTF_PWMZIFC_Msk;
     __DSB();
     NVIC_ClearPendingIRQ(MCM_PWM_IRQn);
     NVIC_EnableIRQ(MCM_PWM_IRQn);
+    __set_PRIMASK(irq_state);
 }
 
 void PWM_ZeroMatchISR(void)
